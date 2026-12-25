@@ -1,0 +1,53 @@
+name: Retry unstarted tests
+
+# GitHub cancels a job that waits about 15 minutes for a machine, and the run
+# then fails although no test did. This starts such a run's missing jobs again.
+# A run in which anything else went wrong stays failed for a person to read.
+#
+# GitHub takes this file from the default branch and gives it a token that can
+# write, for a fork's pull request too. Never check out or run the tested
+# version's code here.
+on:
+  workflow_run:
+    workflows: [Tests]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  retry:
+    # A run that a person cancels ends as "cancelled", not "failure".
+    # Eight attempts are about two hours of waiting.
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 8
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ github.event.workflow_run.id }}
+      WORKFLOW_ID: ${{ github.event.workflow_run.workflow_id }}
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+      EVENT: ${{ github.event.workflow_run.event }}
+    steps:
+      - name: Start the jobs that never got a machine again
+        run: |
+          # A replaced version must not take a machine from the one that replaced it.
+          newest=$(gh api --method GET "repos/$GH_REPO/actions/workflows/$WORKFLOW_ID/runs" \
+            -f branch="$BRANCH" -f event="$EVENT" -F per_page=1 --jq '.workflow_runs[0].id')
+          if [ "$newest" != "$RUN_ID" ]; then
+            echo "Not retrying: run $newest is newer."
+            exit 0
+          fi
+
+          only_unstarted=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs?per_page=100" --jq '
+            [.jobs[] | select(.conclusion != "success" and .conclusion != "skipped")
+              | .conclusion == "cancelled" and (.runner_id // 0) == 0 and (.steps | length) == 0]
+            | length > 0 and all')
+          if [ "$only_unstarted" != true ]; then
+            echo "Not retrying: a job that had a machine did not pass."
+            exit 0
+          fi
+
+          gh run rerun "$RUN_ID" --failed

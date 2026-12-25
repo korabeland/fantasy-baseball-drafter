@@ -2,12 +2,27 @@ name: Tests
 
 on:
   push:
+    # These branches always come with a pull request, whose run tests the same
+    # version. Testing the push too would ask GitHub for twice as many Macs.
+    branches-ignore:
+      - "dependabot/**"
+      - "infinitary-batch/**"
   pull_request:
 
 jobs:
   test:
     name: ${{ matrix.os }} / Python ${{ matrix.python-version }}
-    runs-on: ${{ matrix.os }}
+    # GitHub often has no Apple silicon Mac to give (macos-latest) and cancels
+    # the job. Its Intel Macs are a separate, less crowded pool, and these tests
+    # do not depend on the processor. Even attempts ask for Apple silicon, in
+    # case the Intel pool is the empty one; retry-unstarted-tests.yml makes them.
+    # GitHub plans to retire macos-15-intel in autumn 2027.
+    runs-on: >-
+      ${{
+        matrix.os != 'macos' && matrix.os
+        || contains(fromJSON('[2, 4, 6, 8]'), github.run_attempt) && 'macos-latest'
+        || 'macos-15-intel'
+      }}
     strategy:
       fail-fast: false
       matrix:
@@ -16,9 +31,9 @@ jobs:
             python-version: "3.9"
           - os: ubuntu-latest
             python-version: "3.13"
-          - os: macos-latest
+          - os: macos
             python-version: "3.9"
-          - os: macos-latest
+          - os: macos
             python-version: "3.13"
           - os: windows-latest
             python-version: "3.9"
