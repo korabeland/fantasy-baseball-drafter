@@ -484,7 +484,7 @@ def main():
     print("  1. Copy sample/players.csv, replace rows with your players, and run:")
     print("     python import_data.py --csv my_players.csv --build")
     print("  2. Verify rankings: python research/verify_rankings.py")
-    print("  3. Run the draft CLI: python cli.py")
+    print("  3. Open the draft-day board: python board.py")
 
 
 if __name__ == "__main__":

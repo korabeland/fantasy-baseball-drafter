@@ -13,11 +13,8 @@ import sys
 from pathlib import Path
 
 from config_loader import LeagueConfig, DerivedConfig
-from models.draft_board import DraftBoard
-from models.player import Player
-from models.roster import Roster
+from models.draft import Draft, LeagueFiles
 
-PLAYERS_PATH = Path("data/ranked_players.json")
 STATE_PATH = Path("data/draft_state.json")
 CONFIG_PATH = Path("config/league_config.json")
 DERIVED_CONFIG_PATH = Path("config/derived_config.json")
@@ -34,11 +31,6 @@ def load_config():
     return config, derived
 
 
-def load_players():
-    with open(PLAYERS_PATH) as f:
-        return json.load(f)
-
-
 def get_draft_position():
     if STATE_PATH.exists():
         with open(STATE_PATH) as f:
@@ -51,30 +43,12 @@ def get_draft_position():
         return config.get("draft_position")
 
 
-def players_with_room(players, config, derived):
+def players_with_room():
     """Undrafted players I still have an open roster spot for."""
-    state = {}
-    if STATE_PATH.exists():
-        with open(STATE_PATH, encoding="utf-8") as f:
-            state = json.load(f)
-
-    board = DraftBoard([Player.from_dict(p) for p in players])
-    roster = Roster(config.roster_slots, derived.flex_eligibility_sets)
-    names = {p["name"] for p in players}
-    for pick in state.get("picks", []):
-        # A saved draft can name players a later import dropped.
-        if pick["name"] not in names:
-            continue
-        player = board.record_pick(pick["name"], pick["drafter"], pick["round"])
-        slot = roster.best_slot_for(player) if pick["drafter"] == "me" else None
-        if slot:
-            roster.add_player(player, slot)
-
-    picks_left = board.my_picks_left(roster.total_slots, state.get("current_round", 1))
-    return [
-        data for data, player in zip(players, board.players)
-        if not player.drafted and roster.has_room_for(player, picks_left)
-    ]
+    draft = Draft(LeagueFiles.in_folder())
+    roster = draft.roster
+    picks_left = draft.board.my_picks_left(roster.total_slots, draft.current_round)
+    return [p.to_dict() for p in draft.board.available() if roster.has_room_for(p, picks_left)]
 
 
 def pick_number_for_round(position, round_num, team_count):
@@ -358,14 +332,13 @@ def generate_cheat_sheet(target_round=None, position=None):
     total_rounds = config.total_draft_rounds - config.roster_slots.get("IL", 0)
     scarcity_deadlines = derived.scarcity_deadlines
 
-    players = load_players()
     draft_pos = position or get_draft_position()
 
     if not draft_pos:
         print("Error: Draft position not set. Run: draft_helper.py init <position>")
         sys.exit(1)
 
-    available = players_with_room(players, config, derived)
+    available = players_with_room()
     strategy = build_round_strategy(draft_pos, team_count, total_rounds, scarcity_deadlines, config.scoring_categories)
     bracket = classify_draft_position(draft_pos, team_count)
 
@@ -406,7 +379,7 @@ def generate_gameplan(position):
     team_count = config.team_count
     scarcity_deadlines = derived.scarcity_deadlines
 
-    available = players_with_room(load_players(), config, derived)
+    available = players_with_room()
     bracket = classify_draft_position(position, team_count)
 
     # Sort positions by scarcity deadline to determine opening priorities

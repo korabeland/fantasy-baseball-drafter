@@ -11,7 +11,7 @@ Every player, team, projection, and league setting in this folder is **invented*
 - `teams.json` — the 12 invented team abbreviations and names.
 - `league_config.json` — a 12-team snake draft sample league labeled as invented.
 - `derived_config.json` — computed settings matching `league_config.json`.
-- `ranked_players.json` — the pre-built sample pool used by `python demo.py`.
+- `ranked_players.json` — the pre-built sample pool that `python demo.py` opens on the draft-day board.
 - `generate_sample.py` — the fixed-seed (`2027`) recipe that produces these files.
 
 ## Spreadsheet columns

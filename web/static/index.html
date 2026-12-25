@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft board</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317402f'/%3E%3Cpath d='M16 6 26 16 16 26 6 16z' fill='%23f4c84a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/basecoat/basecoat-nova.cdn.min.css">
+<link rel="stylesheet" href="board.css">
+<script src="board.js" defer></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#search" hidden>Skip to recording a pick</a>
+
+<header class="top">
+  <div class="turn" id="turn" hidden>
+    <div>
+      <h1 id="turn-who"></h1>
+      <p id="turn-where"></p>
+    </div>
+    <ol class="round" id="round"></ol>
+    <div class="turn-next">
+      <p id="turn-next"></p>
+      <button type="button" class="btn on-dark" data-variant="outline" data-size="sm" id="fix">Fix pick number</button>
+    </div>
+  </div>
+  <p class="notice" id="invented" hidden></p>
+  <div class="warning" id="missed" hidden></div>
+  <p class="warning" id="stopped" role="alert" hidden></p>
+  <div class="warning" id="problem" role="alert" hidden></div>
+</header>
+
+<main>
+  <noscript><p class="warning">The board needs JavaScript, which is turned off in this browser.</p></noscript>
+
+  <section class="card start" id="start" aria-labelledby="start-title" hidden></section>
+
+  <div class="columns" id="board" hidden>
+    <div class="column">
+      <section class="card advice" id="advice" aria-label="Suggested pick"></section>
+
+      <section class="card" id="record" aria-labelledby="record-title">
+        <header>
+          <h2 id="record-title"></h2>
+          <div class="card-action">
+            <button type="button" class="btn" data-variant="outline" data-size="sm" id="undo">Undo last pick</button>
+          </div>
+        </header>
+        <section>
+          <p class="said" id="said" role="status"></p>
+          <div id="record-form">
+            <div class="find">
+              <div class="field">
+                <label for="search">Player name</label>
+                <input class="input" type="search" id="search" autocomplete="off" autocapitalize="words" spellcheck="false" aria-describedby="hint">
+              </div>
+              <div class="field">
+                <label for="position">Position</label>
+                <select class="select" id="position"></select>
+              </div>
+              <button type="button" class="btn" data-variant="outline" id="unlisted">Not on my list</button>
+            </div>
+            <p class="hint" id="hint" role="status"></p>
+            <div class="list" id="list" role="region" aria-label="Players left" tabindex="0">
+              <table class="table">
+                <thead><tr>
+                  <th scope="col">Rank</th>
+                  <th scope="col" id="player-column">Player</th>
+                  <th scope="col">Position</th>
+                  <th scope="col">Projected</th>
+                  <th scope="col"><span class="unseen">Record</span></th>
+                </tr></thead>
+                <tbody id="players"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="card" id="teams"></section>
+    </div>
+
+    <div class="column">
+      <section class="card" aria-labelledby="roster-title">
+        <header>
+          <h2 id="roster-title"></h2>
+          <div class="card-action"><select class="select" id="team" aria-label="Show the roster of"></select></div>
+        </header>
+        <section id="roster"></section>
+      </section>
+      <section class="card" id="categories" aria-label="Categories against target"></section>
+      <section class="card" id="scarce" aria-labelledby="scarce-title"></section>
+    </div>
+  </div>
+</main>
+
+<footer class="foot" id="foot" hidden>
+  <p id="league"></p>
+  <button type="button" class="btn" data-variant="outline" data-size="sm" id="restart">Start over</button>
+</footer>
+
+<dialog class="dialog" id="unlisted-dialog" aria-labelledby="unlisted-title">
+  <form method="dialog">
+    <header>
+      <h2 id="unlisted-title"></h2>
+      <p>The pick is counted and the draft moves on. Both boxes can stay empty.</p>
+    </header>
+    <section class="fields">
+      <div class="field">
+        <label for="unlisted-name">Player name</label>
+        <input class="input" type="text" id="unlisted-name" maxlength="80" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="unlisted-position">Position</label>
+        <select class="select" id="unlisted-position"></select>
+      </div>
+    </section>
+    <footer>
+      <button type="button" class="btn" data-variant="outline" data-close>Cancel</button>
+      <button type="submit" class="btn" id="unlisted-go">Count this pick</button>
+    </footer>
+  </form>
+</dialog>
+
+<dialog class="dialog" id="fix-dialog" aria-labelledby="fix-title">
+  <form method="dialog">
+    <header>
+      <h2 id="fix-title">Which pick is next?</h2>
+    </header>
+    <section class="fields">
+      <div class="field">
+        <label for="fix-number">Pick number</label>
+        <div class="stepper">
+          <button type="button" class="btn" data-variant="outline" id="fix-less">Earlier</button>
+          <input class="input" type="number" inputmode="numeric" id="fix-number" min="1" required aria-describedby="fix-effect">
+          <button type="button" class="btn" data-variant="outline" id="fix-more">Later</button>
+          <button type="button" class="btn" data-variant="outline" id="fix-mine"></button>
+        </div>
+      </div>
+      <p id="fix-effect" role="status"></p>
+    </section>
+    <footer>
+      <button type="button" class="btn" data-variant="outline" data-close>Cancel</button>
+      <button type="button" class="btn" data-variant="outline" id="fix-change"></button>
+      <button type="submit" class="btn" id="fix-go"></button>
+    </footer>
+  </form>
+</dialog>
+
+<dialog class="dialog" id="restart-dialog" aria-labelledby="restart-title">
+  <form method="dialog">
+    <header>
+      <h2 id="restart-title">Start the draft over?</h2>
+      <p id="restart-effect"></p>
+    </header>
+    <section class="fields">
+      <div class="field">
+        <label for="restart-position">Your pick in round 1</label>
+        <select class="select" id="restart-position"></select>
+      </div>
+    </section>
+    <footer>
+      <button type="button" class="btn" data-variant="outline" data-close>Cancel</button>
+      <button type="submit" class="btn" data-variant="destructive" id="restart-go">Start over</button>
+    </footer>
+  </form>
+</dialog>
+</body>
+</html>
