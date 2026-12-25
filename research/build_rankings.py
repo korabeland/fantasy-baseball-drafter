@@ -80,6 +80,13 @@ def resolve_of_positions(positions: list[str], player_name: str, of_mapping: dic
     return positions
 
 
+def _sum_stat(a: int | float, b: int | float) -> int | float:
+    # Rounding only float sums keeps integer totals exact while avoiding binary float drift.
+    if isinstance(a, float) or isinstance(b, float):
+        return round(a + b, 4)
+    return a + b
+
+
 def estimate_qs_rate(ip: float, gs: int, era: float) -> float:
     """Estimate quality start rate from projections."""
     if gs == 0:
@@ -388,7 +395,7 @@ def build_rankings():
             svh_map = {r["name"]: r for r in svh_data}
             print(f"  SV+H relievers: {len(svh_data)}")
         except FileNotFoundError:
-            print("  SV+H data: not found (skipping)")
+            print("  SV+H data: not found (using SV + HLD from projections)")
 
     # 4. Load OF position mapping (only if LF/CF/RF slots)
     of_mapping = {}
@@ -441,9 +448,19 @@ def build_rankings():
                     qs_rate = estimate_qs_rate(fg["IP"], fg["GS"], fg["ERA"])
                     projected_stats["QS_rate"] = round(qs_rate, 2)
                     projected_stats["proj_QS"] = round(qs_rate * fg["GS"])
+                if (
+                    has_svh
+                    and ("SV" in fg or "HLD" in fg)
+                    and ("RP" in positions or (fg.get("SV") or 0) > 0 or (fg.get("HLD") or 0) > 0)
+                ):
+                    sv = fg.get("SV") or 0
+                    hld = fg.get("HLD") or 0
+                    projected_stats["proj_SV"] = sv
+                    projected_stats["proj_HLD"] = hld
+                    projected_stats["proj_SVH"] = _sum_stat(sv, hld)
                 matched_fg += 1
 
-        # Merge SV+H data
+        # svh_relievers.json runs after projections so hand-curated totals and notes override CSV math.
         notes = ""
         if svh_map:
             svh_match = fuzzy_match(name, list(svh_map.keys()))
