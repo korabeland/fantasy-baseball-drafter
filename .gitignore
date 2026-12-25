@@ -8,6 +8,7 @@ config/league_config.json
 docs/my_cheat_sheet.md
 data/ranked_players.json
 data/raw/*.json
+build/
 __pycache__/
 *.pyc
 .claude/
