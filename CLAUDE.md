@@ -56,8 +56,12 @@ python draft_cheat_sheet.py         # Round-by-round cheat sheet
 python draft_cheat_sheet.py gameplan --position 6  # Opening gameplan
 python cli.py                       # Older terminal screen, separate log
 
+# Online sample page
+python web/online/build.py          # Build it into build/online (gitignored)
+
 # Tests
 python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p online_draft.py -v   # Plays a whole draft on the built page; needs Chrome and chromedriver
 ```
 
 ## Architecture
@@ -89,9 +93,15 @@ Strategic adjustments (optional) -+
 
 `web/view.py` turns the draft into what the page shows, `web/reasons.py` writes the reasons, and `web/app.py` carries out one action at a time. None of the three needs `web/server.py`, which serves them to this computer only and refuses requests from other websites. The page in `web/static/` loads nothing from the internet.
 
+`web/static/board.js` draws the page and `web/static/host.js` is its only way to the draft. The online sample page is this same page with `web/online/host.js` in its place, so keep anything that talks to the program out of `board.js`.
+
+### The Online Sample Page
+
+`web/online/build.py` puts the board, its Python and the sample league into `build/online`, and `.github/workflows/pages.yml` tests that folder and publishes it to GitHub Pages. In the reader's browser, `worker.js` starts Python (Pyodide) and `bridge.py` answers the page with the same `web/app.py`. The browser keeps the saved draft. Python there has no threads, no subprocesses and no network, so the code in `agents/`, `models/`, `web/app.py`, `web/view.py` and `web/reasons.py` must work without them.
+
 ### Agent System (runtime)
 
-The recommendation engine uses three agents via `Orchestrator`:
+The recommendation engine uses three agents via `Orchestrator`, one after another:
 - `RosterTrackerAgent` -- analyzes roster state, needs, category balance
 - `BoardManagerAgent` -- tracks available player pool and positional scarcity
 - `ValueAnalystAgent` -- scores candidates using weighted composite
@@ -112,6 +122,7 @@ All agents read their constants from `DerivedConfig` (no hardcoded values).
 | `board.py` | Opens the draft-day board for a league folder |
 | `demo.py` | Opens the board on the invented sample league |
 | `web/` | The board: its facts, reasons, local server and page |
+| `web/online/` | The online sample page: its build, and what replaces the local program in a browser |
 | `web/static/vendor/basecoat/` | Bundled Basecoat style file, unchanged (version and checksum in its README) |
 | `models/draft.py` | The draft and its saved file, shared by the board and `draft_helper.py` |
 | `draft_helper.py` | Typed commands for the Claude Code workflow |

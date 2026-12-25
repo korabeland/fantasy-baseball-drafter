@@ -1,5 +1,3 @@
-from concurrent.futures import ThreadPoolExecutor
-
 from models.roster import Roster
 from models.draft_board import DraftBoard
 from config_loader import LeagueConfig, DerivedConfig
@@ -9,7 +7,10 @@ from .value_analyst import ValueAnalystAgent, Recommendation
 
 
 class Orchestrator:
-    """Runs all three agents in parallel and synthesizes recommendations."""
+    """Runs the three agents one after another and synthesizes recommendations.
+
+    No threads: the online sample page runs this in a browser, where Python cannot start one.
+    """
 
     def __init__(self, config: LeagueConfig, derived_config: DerivedConfig):
         self.config = config
@@ -20,18 +21,11 @@ class Orchestrator:
 
     def recommend(self, roster: Roster, board: DraftBoard, current_round: int = 1) -> list[Recommendation]:
         """Run agents and return pick recommendations."""
-        with ThreadPoolExecutor(max_workers=2) as pool:
-            roster_future = pool.submit(self.roster_agent.analyze, roster)
-            board_future = pool.submit(self.board_agent.analyze, board)
-
-        roster_analysis = roster_future.result()
-        board_analysis = board_future.result()
-
         recommendations = self.value_agent.analyze(
             board=board,
             roster=roster,
-            roster_analysis=roster_analysis,
-            board_analysis=board_analysis,
+            roster_analysis=self.roster_agent.analyze(roster),
+            board_analysis=self.board_agent.analyze(board),
             picks_left=board.my_picks_left(roster.total_slots, current_round),
         )
 

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import socket
 import subprocess
@@ -73,6 +74,16 @@ class TestDraftBoard(unittest.TestCase):
             shown = board.board()
             self.assertEqual((shown["turn"]["number"], shown["turn"]["mine"]), (14, True))
             self.assertEqual(self._names(shown)[11:], ["Not A Listed Player", "Another Unlisted Player"])
+
+    def test_the_page_can_load_every_file_it_names(self) -> None:
+        """The program lists the files it serves by hand. The page stays blank when one is left out."""
+        with self._open() as board:
+            _, page = board.ask("GET", "/")
+            named = re.findall(r'(?:src|href)="([^":#]+)"', page.decode("utf-8"))
+            self.assertIn("board.js", named)
+            for name in named:
+                with self.subTest(name):
+                    self.assertEqual(board.ask("GET", f"/{name}")[0], 200)
 
     def test_other_websites_and_computers_are_refused(self) -> None:
         with self._open() as board:

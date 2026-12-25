@@ -23,7 +23,10 @@ html { scroll-behavior: auto; scroll-padding-bottom: 12px; }
 body { margin: 0; background: var(--page); color: #101512; font-size: 14px; line-height: 1.45; }
 p { margin: 0; }
 abbr { text-decoration: none; }
+p a { text-decoration: underline; text-underline-offset: 2px; }
 .muted { color: var(--quiet); font-weight: 400; }
+.progress { height: 5px; background: #d5dcd8; }
+.progress > span { background: var(--field); }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 :is(a, button, input, select, [tabindex]):focus-visible {
@@ -128,8 +131,7 @@ main { padding: 18px 24px 0; }
 .spots b { font-weight: 600; }
 .gaps > div { display: grid; grid-template-columns: 112px 1fr; align-items: center; gap: 10px; padding: 5px 0; border-top: 1px solid #e6eae8; }
 .gaps dd { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; margin: 0; }
-.gaps .progress { height: 5px; min-width: 48px; background: #d5dcd8; }
-.gaps .progress > span { background: var(--field); }
+.gaps .progress { min-width: 48px; }
 .figures { min-width: 82px; text-align: right; font-size: 13px; font-variant-numeric: tabular-nums; }
 
 #scarce :is(th, td) { padding: 6px 4px; white-space: normal; }
@@ -184,4 +186,10 @@ main { padding: 18px 24px 0; }
   .list :is(th, td) { padding-inline: 4px; }
   .list :is(th, td):first-child { width: 38px; }
   .list td:nth-child(2) { white-space: normal; }
+}
+
+/* Fingers need larger targets, and two quick taps on a button must not zoom the page. */
+@media (pointer: coarse) {
+  .btn, .input, .select, #team { min-height: 44px; }
+  .btn { min-width: 44px; touch-action: manipulation; }
 }
