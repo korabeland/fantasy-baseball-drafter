@@ -116,33 +116,21 @@ class DraftHelper:
         picks_before_us = next_pick_number - len(self.board.draft_log)
         adp_cutoff = next_pick_number - int(picks_before_us * 0.7)
 
+        picks_left = self.board.my_picks_left(self.roster.total_slots, self.current_round)
+
         scored = []
         for p in available:
-            if p.overall_rank < adp_cutoff:
+            if p.overall_rank < adp_cutoff or not self.roster.has_room_for(p, picks_left):
                 continue
 
-            fills_need = False
-            need_level = "none"
-            for pos in p.positions:
-                if pos in critical or any(
-                    pos in self.roster.slots[n].position
-                    for n in critical
-                    if n in self.roster.slots
-                ):
-                    fills_need = True
-                    need_level = "critical"
-                    break
-            if not fills_need:
-                test_slot = self.roster.best_slot_for(p)
-                if test_slot and test_slot not in ("BN",):
-                    fills_need = True
-                    need_level = "moderate"
+            if any(pos in critical for pos in p.positions):
+                need_level = "critical"
+            elif self.roster.starting_spots_for(p):
+                need_level = "moderate"
+            else:
+                need_level = "none"
 
-            scored.append({
-                "player": p,
-                "fills_need": fills_need,
-                "need_level": need_level,
-            })
+            scored.append({"player": p, "need_level": need_level})
 
         def sort_key(s):
             need_priority = {"critical": 0, "moderate": 1, "none": 2}
@@ -167,7 +155,7 @@ class DraftHelper:
             return
 
         orchestrator = Orchestrator(self.config, self.derived)
-        recommendations = orchestrator.recommend(self.roster, self.board)
+        recommendations = orchestrator.recommend(self.roster, self.board, self.current_round)
 
         if not recommendations:
             print("No recommendations available.")

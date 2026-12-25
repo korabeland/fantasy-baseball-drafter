@@ -18,7 +18,7 @@ class Orchestrator:
         self.board_agent = BoardManagerAgent(derived_config)
         self.value_agent = ValueAnalystAgent(derived_config)
 
-    def recommend(self, roster: Roster, board: DraftBoard) -> list[Recommendation]:
+    def recommend(self, roster: Roster, board: DraftBoard, current_round: int = 1) -> list[Recommendation]:
         """Run agents and return pick recommendations."""
         with ThreadPoolExecutor(max_workers=2) as pool:
             roster_future = pool.submit(self.roster_agent.analyze, roster)
@@ -32,6 +32,7 @@ class Orchestrator:
             roster=roster,
             roster_analysis=roster_analysis,
             board_analysis=board_analysis,
+            picks_left=board.my_picks_left(roster.total_slots, current_round),
         )
 
         return recommendations

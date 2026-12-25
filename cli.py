@@ -124,7 +124,7 @@ def run_cli(
                     print(f"  Drafted: {player.name} ({'/'.join(player.positions)}) [no open slot!]")
 
             elif cmd == "rec":
-                recommendations = orchestrator.recommend(roster, board)
+                recommendations = orchestrator.recommend(roster, board, current_round)
                 print("-" * 50)
                 print(orchestrator.display_recommendations(recommendations))
                 print("-" * 50)

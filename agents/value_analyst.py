@@ -49,19 +49,20 @@ class ValueAnalystAgent:
         roster: Roster,
         roster_analysis: dict,
         board_analysis: dict,
+        picks_left: int,
     ) -> list[Recommendation]:
         """Score candidates and produce ranked recommendations."""
         weights = self._adjust_weights(board_analysis)
-        candidates = board.best_available(30)
-        needs = set(roster_analysis["needs"])
+        candidates = [p for p in board.available() if roster.has_room_for(p, picks_left)][:30]
         urgency = roster_analysis["urgency"]
         scarcity = board_analysis["scarcity"]
         weak_categories = roster_analysis.get("weak_categories", [])
 
         scored = []
         for player in candidates:
-            score = self._score_player(player, needs, urgency, scarcity, weights, roster_analysis)
-            rationale = self._build_rationale(player, needs, urgency, scarcity, weak_categories)
+            spots = roster.starting_spots_for(player)
+            score = self._score_player(player, spots, urgency, scarcity, weights, roster_analysis)
+            rationale = self._build_rationale(player, spots, urgency, scarcity, weak_categories)
             scored.append(Recommendation(player=player, score=score, rationale=rationale))
 
         scored.sort(key=lambda r: r.score, reverse=True)
@@ -75,7 +76,7 @@ class ValueAnalystAgent:
     def _score_player(
         self,
         player: Player,
-        needs: set[str],
+        spots: list[str],
         urgency: dict[str, str],
         scarcity: dict[str, dict],
         weights: dict[str, float],
@@ -91,15 +92,16 @@ class ValueAnalystAgent:
                 scarcity_score = max(scarcity_score, pct_gone)
 
         need_score = 0.0
-        for pos in player.positions:
-            if pos in needs:
-                level = urgency.get(pos, "low")
-                if level == "critical":
-                    need_score = max(need_score, 100.0)
-                elif level == "moderate":
-                    need_score = max(need_score, 60.0)
-                else:
-                    need_score = max(need_score, 30.0)
+        for pos in spots:
+            level = urgency.get(pos, "low")
+            # Many players fit a flexible spot, so an empty one never outweighs an
+            # empty spot that needs this exact position.
+            if level == "critical" and pos in player.positions:
+                need_score = max(need_score, 100.0)
+            elif level in ("critical", "moderate"):
+                need_score = max(need_score, 60.0)
+            else:
+                need_score = max(need_score, 30.0)
 
         tier_score = 0.0
         for pos in player.positions:
@@ -181,7 +183,7 @@ class ValueAnalystAgent:
     def _build_rationale(
         self,
         player: Player,
-        needs: set[str],
+        spots: list[str],
         urgency: dict[str, str],
         scarcity: dict[str, dict],
         weak_categories: list[str] | None = None,
@@ -189,13 +191,11 @@ class ValueAnalystAgent:
         """Build a one-line rationale for recommending this player."""
         parts = []
 
-        fills = [p for p in player.positions if p in needs]
-        if fills:
-            levels = [urgency.get(p, "low") for p in fills]
-            if "critical" in levels:
-                parts.append(f"fills critical need at {'/'.join(fills)}")
-            else:
-                parts.append(f"fills {'/'.join(fills)}")
+        exact = [p for p in player.positions if p in spots]
+        if any(urgency.get(p) == "critical" for p in exact):
+            parts.append(f"fills critical need at {'/'.join(exact)}")
+        elif spots:
+            parts.append(f"fills {'/'.join(exact or spots)}")
 
         for pos in player.positions:
             if pos in scarcity and scarcity[pos]["pct_gone"] > 40:

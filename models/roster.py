@@ -123,6 +123,21 @@ class Roster:
 
         return None
 
+    def starting_spots_for(self, player: Player) -> list[str]:
+        """Open starting spots this player could fill, flexible ones included."""
+        return [pos for pos in self.needs() if self._can_fill_slot(player, pos)]
+
+    def has_room_for(self, player: Player, picks_left: int) -> bool:
+        """Whether drafting this player still lets every starting spot be filled.
+
+        Once the picks left only just cover the empty starting spots, a bench
+        player would cost one of them.
+        """
+        if self.starting_spots_for(player):
+            return True
+        open_starting = sum(self.slots[pos].remaining for pos in self.needs())
+        return self.best_slot_for(player) is not None and picks_left > open_starting
+
     def needs(self) -> list[str]:
         """Return positions that still have open required slots (excluding BN and IL)."""
         return [
