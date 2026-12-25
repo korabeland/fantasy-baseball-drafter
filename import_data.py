@@ -159,7 +159,9 @@ def parse_projections_csv(filepath: Path) -> tuple[dict, list[dict]]:
                         raw = _get_cell(row, cols, stat)
                     if raw != "":
                         pitcher[stat] = _parse_number(raw, line_num, stat)
-                    elif stat in ("IP", "GS", "ERA", "WHIP"):
+                    elif stat in ("IP", "GS", "ERA", "WHIP") or (
+                        stat in ("SV", "HLD") and stat.lower() in cols
+                    ):
                         pitcher[stat] = 0
                 pitchers.append(pitcher)
             else:
