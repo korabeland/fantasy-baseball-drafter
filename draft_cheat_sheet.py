@@ -8,44 +8,18 @@ Called via: python draft_cheat_sheet.py [round] [--position N]
 
 from __future__ import annotations
 
-import json
 import sys
-from pathlib import Path
 
-from config_loader import LeagueConfig, DerivedConfig
-from models.draft import Draft, LeagueFiles
-
-STATE_PATH = Path("data/draft_state.json")
-CONFIG_PATH = Path("config/league_config.json")
-DERIVED_CONFIG_PATH = Path("config/derived_config.json")
+from models.draft import Draft, LeagueFiles, SavedDraftError
 
 # Position groups for eligibility checking
 HITTER_POSITIONS = {"C", "1B", "2B", "3B", "SS", "LF", "CF", "RF", "OF"}
 PITCHER_POSITIONS = {"SP", "RP"}
 
 
-def load_config():
-    """Load league and derived configs."""
-    config = LeagueConfig(CONFIG_PATH)
-    derived = DerivedConfig(DERIVED_CONFIG_PATH)
-    return config, derived
-
-
-def get_draft_position():
-    if STATE_PATH.exists():
-        with open(STATE_PATH) as f:
-            state = json.load(f)
-            pos = state.get("draft_position")
-            if pos:
-                return pos
-    with open(CONFIG_PATH) as f:
-        config = json.load(f)
-        return config.get("draft_position")
-
-
-def players_with_room():
+def players_with_room(draft: Draft | None = None):
     """Undrafted players I still have an open roster spot for."""
-    draft = Draft(LeagueFiles.in_folder())
+    draft = draft or Draft(LeagueFiles.in_folder())
     roster = draft.roster
     picks_left = draft.board.my_picks_left(roster.total_slots, draft.current_round)
     return [p.to_dict() for p in draft.board.available() if roster.has_room_for(p, picks_left)]
@@ -327,18 +301,19 @@ def _print_player(label, p):
 
 
 def generate_cheat_sheet(target_round=None, position=None):
-    config, derived = load_config()
+    draft = Draft(LeagueFiles.in_folder())
+    config, derived = draft.config, draft.derived
     team_count = config.team_count
     total_rounds = config.total_draft_rounds - config.roster_slots.get("IL", 0)
     scarcity_deadlines = derived.scarcity_deadlines
 
-    draft_pos = position or get_draft_position()
+    draft_pos = position or draft.position
 
     if not draft_pos:
         print("Error: Draft position not set. Run: draft_helper.py init <position>")
         sys.exit(1)
 
-    available = players_with_room()
+    available = players_with_room(draft)
     strategy = build_round_strategy(draft_pos, team_count, total_rounds, scarcity_deadlines, config.scoring_categories)
     bracket = classify_draft_position(draft_pos, team_count)
 
@@ -373,14 +348,20 @@ def generate_cheat_sheet(target_round=None, position=None):
         print()
 
 
-def generate_gameplan(position):
+def generate_gameplan(position=None):
     """Generate a 4-round opening sequence based on draft position and scarcity."""
-    config, derived = load_config()
+    draft = Draft(LeagueFiles.in_folder())
+    config, derived = draft.config, draft.derived
     team_count = config.team_count
     scarcity_deadlines = derived.scarcity_deadlines
 
-    available = players_with_room()
-    bracket = classify_draft_position(position, team_count)
+    draft_pos = position or draft.position
+    if not draft_pos:
+        print("Error: Draft position required. Use: draft_cheat_sheet.py gameplan --position N")
+        sys.exit(1)
+
+    available = players_with_room(draft)
+    bracket = classify_draft_position(draft_pos, team_count)
 
     # Sort positions by scarcity deadline to determine opening priorities
     urgent = sorted(
@@ -415,12 +396,12 @@ def generate_gameplan(position):
     sequence = sequence[:4]
 
     print(f"{'='*60}")
-    print(f"  OPENING GAMEPLAN -- Pick {position} ({bracket.upper()})")
+    print(f"  OPENING GAMEPLAN -- Pick {draft_pos} ({bracket.upper()})")
     print(f"{'='*60}")
     print()
 
     for rnd_idx, (ptype, rationale) in enumerate(sequence, 1):
-        pick_num = pick_number_for_round(position, rnd_idx, team_count)
+        pick_num = pick_number_for_round(draft_pos, rnd_idx, team_count)
         candidates = find_candidates(available, ptype, pick_num)
 
         pos_label = category_label(ptype)
@@ -439,7 +420,7 @@ def generate_gameplan(position):
     print()
 
 
-if __name__ == "__main__":
+def main():
     target_round = None
     pos_override = None
     mode = "cheatsheet"
@@ -457,12 +438,18 @@ if __name__ == "__main__":
             target_round = int(args[i])
             i += 1
 
-    if mode == "gameplan":
-        if not pos_override:
-            pos_override = get_draft_position()
-        if not pos_override:
-            print("Error: Draft position required. Use: draft_cheat_sheet.py gameplan --position N")
-            sys.exit(1)
-        generate_gameplan(pos_override)
-    else:
-        generate_cheat_sheet(target_round, pos_override)
+    try:
+        if mode == "gameplan":
+            generate_gameplan(pos_override)
+        else:
+            generate_cheat_sheet(target_round, pos_override)
+    except FileNotFoundError as e:
+        print(f"Error loading data: {e}")
+        sys.exit(1)
+    except SavedDraftError as e:
+        print(f"Error: {e} Start over with: draft_helper.py init <position>")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import socket
@@ -36,12 +37,17 @@ class TestDraftBoard(unittest.TestCase):
     def _open(self) -> OpenBoard:
         return OpenBoard(REPO_ROOT / "board.py", "--league", str(self.league))
 
+    def _run(self, script: str, *words: str, check: bool = True) -> subprocess.CompletedProcess[str]:
+        """Run one project CLI script in the league's folder."""
+        env = {**os.environ, "PYTHONUTF8": "1"}
+        return subprocess.run(
+            [sys.executable, str(REPO_ROOT / script), *words],
+            cwd=str(self.league), check=check, capture_output=True, text=True, encoding="utf-8", env=env, timeout=30,
+        )
+
     def _type(self, *words: str) -> None:
         """Run one draft_helper.py command in the league's folder."""
-        subprocess.run(
-            [sys.executable, str(REPO_ROOT / "draft_helper.py"), *words],
-            cwd=str(self.league), check=True, capture_output=True, timeout=30,
-        )
+        self._run("draft_helper.py", *words)
 
     def _names(self, board: dict) -> list[str]:
         return [pick["name"] for pick in board["log"]]
@@ -109,6 +115,77 @@ class TestDraftBoard(unittest.TestCase):
             if address:
                 with self.subTest("another computer on the same network"), self.assertRaises(OSError):
                     socket.create_connection((address, board.port), timeout=3).close()
+
+    def test_typed_commands_work_after_importing_a_new_player_list(self) -> None:
+        """Intent: after importing a new player list that drops saved picks, init and every typed
+        draft command keep working instead of stopping with a Python error.
+        """
+        old_rival_1, old_rival_2, old_mine = (p["name"] for p in self.players[:3])
+        self._run("draft_helper.py", "init", "6")
+        self._run("draft_helper.py", "pick", old_rival_1, old_rival_2)
+        self._run("draft_helper.py", "me", old_mine)
+
+        rows = ["rank,name,team,positions,R,HR,RBI,SB,AVG,OBP,IP,GS,K,ERA,WHIP,SV,HLD,W"]
+        for i in range(1, 21):
+            rows.append(f"{i},New Hitter {i},NWT,OF,85,25,80,10,0.275,0.345,,,,,,,,")
+        for i in range(21, 31):
+            rows.append(f"{i},New Pitcher {i},NWT,SP,,,,,,,180,30,190,3.40,1.15,0,0,12")
+        csv_path = self.league / "new_players.csv"
+        csv_path.write_text("\n".join(rows) + "\n", encoding="utf-8")
+        self._run("import_data.py", "--csv", str(csv_path), "--build")
+
+        for script, args in (
+            ("draft_helper.py", ("status",)),
+            ("draft_helper.py", ("roster",)),
+            ("draft_helper.py", ("board",)),
+            ("draft_helper.py", ("rec",)),
+            ("draft_helper.py", ("resume",)),
+            ("draft_helper.py", ("round", "2")),
+            ("draft_helper.py", ("pick", "New Hitter 1")),
+            ("draft_helper.py", ("me", "New Hitter 2")),
+            ("draft_helper.py", ("undo", "1")),
+            ("draft_cheat_sheet.py", ("1",)),
+            ("draft_cheat_sheet.py", ("gameplan", "--position", "6")),
+        ):
+            with self.subTest(script=script, args=args):
+                proc = self._run(script, *args)
+                self.assertNotIn("Traceback", proc.stdout + proc.stderr)
+                if script == "draft_helper.py" and args == ("rec",):
+                    self.assertIn("New Hitter", proc.stdout)
+                if script == "draft_helper.py" and args == ("resume",):
+                    self.assertIn(f"{old_mine} (not on list)", proc.stdout)
+
+        reset = self._run("draft_helper.py", "init", "6")
+        self.assertIn("Players loaded: 30", reset.stdout)
+        status = self._run("draft_helper.py", "status")
+        self.assertIn("Picks: 0 total, 0 mine", status.stdout)
+
+    def test_init_starts_over_and_typed_commands_explain_unreadable_saved_draft(self) -> None:
+        """Intent: when data/draft_state.json cannot be read or does not fit the league, init
+        still starts over and other typed commands explain what to do without a Python traceback.
+        """
+        state_path = self.league / "data" / "draft_state.json"
+        for case, raw in (
+            ("position past team count", json.dumps({"draft_position": 14, "current_round": 1, "picks": []})),
+            ("missing picks list", json.dumps({"draft_position": 6, "current_round": 1})),
+            ("damaged json", "{not json"),
+        ):
+            with self.subTest(case=case):
+                state_path.write_text(raw, encoding="utf-8")
+                for script, args in (
+                    ("draft_helper.py", ("status",)),
+                    ("draft_cheat_sheet.py", ("1",)),
+                    ("draft_cheat_sheet.py", ("gameplan", "--position", "6")),
+                ):
+                    proc = self._run(script, *args, check=False)
+                    self.assertNotEqual(proc.returncode, 0, f"{script} {args} unexpectedly succeeded")
+                    self.assertNotIn("Traceback", proc.stdout + proc.stderr)
+                    self.assertIn("draft_helper.py init <position>", proc.stdout)
+
+                reset = self._run("draft_helper.py", "init", "6")
+                self.assertIn("Draft initialized. Position: 6/12", reset.stdout)
+                self._run("draft_helper.py", "status")
+                self._run("draft_cheat_sheet.py", "1")
 
 
 def _address_other_computers_use() -> str | None:
