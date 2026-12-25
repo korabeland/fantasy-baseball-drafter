@@ -19,7 +19,7 @@
   --muted-foreground: var(--quiet);
 }
 
-html { scroll-behavior: auto; }
+html { scroll-behavior: auto; scroll-padding-bottom: 12px; }
 body { margin: 0; background: var(--page); color: #101512; font-size: 14px; line-height: 1.45; }
 p { margin: 0; }
 abbr { text-decoration: none; }
@@ -159,9 +159,13 @@ main { padding: 18px 24px 0; }
 .stepper .input { width: 92px; }
 #fix-effect { min-height: 42px; }
 
-@media (max-width: 1000px) {
+@media (max-width: 1240px) {
   .turn { grid-template-columns: 1fr auto; gap: 10px 20px; }
   .round { order: 3; grid-column: 1 / -1; }
+}
+
+@media (max-width: 1000px) {
+  .round { grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); }
   .columns { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -170,7 +174,6 @@ main { padding: 18px 24px 0; }
   .turn, .notice, .warning { padding-inline: 16px; }
   main { padding: 14px 16px 0; }
   .foot { padding-inline: 16px; }
-  .round { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
   .best { grid-template-columns: minmax(0, 1fr); }
   .best h2 { font-size: 32px; }
   .best dl { grid-auto-flow: column; justify-content: space-between; padding: 12px 0 0; border-left: 0; border-top: 1px solid #dfe4e1; }
