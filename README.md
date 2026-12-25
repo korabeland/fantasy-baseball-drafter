@@ -8,7 +8,9 @@ A configurable fantasy baseball draft assistant for **snake drafts**. It runs wi
 
 ## Try the Sample Draft
 
-From a fresh download, run one command:
+**In your browser, with nothing to install:** [open the sample draft](https://korabeland.github.io/fantasy-baseball-drafter/). It is the same board with the same advice, and it works on a phone. The first visit downloads about 6 MB. There is no account and no tracking, and your draft stays in your browser. It has the invented sample league only, so use the board on your computer to draft with your own players.
+
+**On your computer:** from a fresh download, run one command:
 
 ```bash
 python demo.py
@@ -125,6 +127,7 @@ python draft_cheat_sheet.py gameplan --position 6 # Opening 4 rounds
 
 ```text
 sample/  -->  python demo.py (the board on an invented league, isolated from yours)
+        -->  python web/online/build.py  -->  the same board as a web page, on GitHub Pages
 
 setup.py  -->  config/league_config.json  -->  config/derived_config.json (gitignored)
                                                         |
@@ -146,6 +149,25 @@ Run the test suite on macOS, Windows, or Linux with Python 3.9 or later:
 python -m unittest discover -s tests -v
 ```
 
+## Online Sample Page
+
+The online page runs this project's own Python in the reader's browser, with [Pyodide](https://pyodide.org). Build it, then open <http://localhost:8000>:
+
+```bash
+python web/online/build.py                          # Writes build/online and downloads Pyodide once
+python -m http.server --directory build/online
+```
+
+This test plays a whole draft on the built page and compares its advice with the board on your computer at every pick. It needs Chrome and a matching [chromedriver](https://googlechromelabs.github.io/chrome-for-testing/):
+
+```bash
+python -m unittest discover -s tests -p online_draft.py -v
+```
+
+GitHub builds, tests and publishes the page after each change to the main branch. To publish one from a fork, choose **GitHub Actions** as the source under **Settings > Pages**.
+
 ## Bundled Component
 
 The board's buttons, boxes and tables use [Basecoat](https://basecoatui.com) 1.4.5 (MIT License). Its style file is included in `web/static/vendor/basecoat/`, with its license and checksum, so the board loads nothing from the internet.
+
+The online page also carries Pyodide and Python, which are not part of this repository. Its own Licenses page names them.
