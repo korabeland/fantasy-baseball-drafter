@@ -80,6 +80,14 @@ class DraftBoard:
         self.draft_log.append(pick)
         return player
 
+    def my_picks_left(self, rounds: int, current_round: int = 1) -> int:
+        """Picks I still have to make, including this round's until I make it."""
+        my_rounds = [pick.round_number for pick in self.draft_log if pick.drafter == "me"]
+        rounds_done = current_round if current_round in my_rounds else current_round - 1
+        # A pick nobody entered is missing from the log, and a round nobody advanced
+        # is too low. Neither can run ahead of the draft, so trust the larger.
+        return rounds - max(len(my_rounds), rounds_done)
+
     def available(self, position: str | None = None) -> list[Player]:
         """Return available (undrafted) players, optionally filtered by position."""
         pool = [p for p in self.players if not p.drafted]
