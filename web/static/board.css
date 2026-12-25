@@ -185,3 +185,9 @@ main { padding: 18px 24px 0; }
   .list :is(th, td):first-child { width: 38px; }
   .list td:nth-child(2) { white-space: normal; }
 }
+
+/* Fingers need larger targets, and two quick taps on a button must not zoom the page. */
+@media (pointer: coarse) {
+  .btn, .input, .select, #team { min-height: 44px; }
+  .btn { min-width: 44px; touch-action: manipulation; }
+}

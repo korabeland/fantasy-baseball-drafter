@@ -12,6 +12,7 @@ const view = { chosen: null, filling: null, team: null };
 const $ = (id) => document.getElementById(id);
 const key = (player) => `${player.name}|${player.team}`;
 const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N} ]/gu, "").toLowerCase().trim();
+const touch = matchMedia("(pointer: coarse)");
 const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 class Html {
@@ -28,6 +29,11 @@ function html(parts, ...values) {
     return String(value).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   };
   return new Html(parts.reduce((text, part, i) => text + safe(values[i - 1]) + part));
+}
+
+/** Where the focus waits between picks. On a touch screen the search box would raise the keyboard over the board. */
+function rest() {
+  $(touch.matches ? "list" : "search").focus({ preventScroll: true });
 }
 
 function put(id, content) {
@@ -255,7 +261,7 @@ function drawHint(typed) {
     hint = board.players.length ? "Nobody is left at that position." : "Your player list has run out. Use Not on my list for each pick that is left.";
   } else {
     const picksLeft = board.order.length - board.log.length;
-    hint = "Type a name, or press the down arrow to choose from the list."
+    hint = (touch.matches ? "Type a name, or choose from the list." : "Type a name, or press the down arrow to choose from the list.")
       + (board.players.length < picksLeft ? ` Your list has ${count(board.players.length, "player")} for ${picksLeft} picks, so it will run out.` : "");
   }
   $("hint").textContent = hint;
@@ -369,7 +375,7 @@ async function record(number, choice) {
     if (target()) {
       drawPlayers();
       $("list").scrollTop = 0;
-      $("search").focus({ preventScroll: true });
+      rest();
     }
   }
 }
@@ -493,7 +499,7 @@ document.addEventListener("click", (event) => {
     // The next player slides under the pointer, so a double click would record two.
     if (event.detail < 2) record(Number(pick), take(name));
   } else if (start) {
-    act({ action: "start", position: Number(start) }).then((done) => done && $("search").focus({ preventScroll: true }));
+    act({ action: "start", position: Number(start) }).then((done) => done && rest());
   } else if (close !== undefined) {
     button.closest("dialog").close();
   } else if (button.id === "fill") {
@@ -589,4 +595,4 @@ new ResizeObserver(() => {
 
 document.addEventListener("visibilitychange", check);
 setInterval(check, CHECK_EVERY);
-check().then(() => board?.phase === "drafting" && $("search").focus({ preventScroll: true }));
+check().then(() => board?.phase === "drafting" && !touch.matches && rest());
