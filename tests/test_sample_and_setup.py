@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -15,16 +16,17 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from open_board import OpenBoard
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
-def _run(args: list[str], cwd: Path, stdin_text: str | None = None) -> subprocess.CompletedProcess:
+def _run(args: list[str], cwd: Path) -> subprocess.CompletedProcess:
     env = os.environ.copy()
     env["PYTHONUTF8"] = "1"
     return subprocess.run(
         [sys.executable] + args,
         cwd=str(cwd),
-        input=stdin_text,
         text=True,
         capture_output=True,
         env=env,
@@ -38,7 +40,7 @@ def _copy_repo_for_fresh_test(dst: Path) -> Path:
     shutil.copytree(
         REPO_ROOT,
         target,
-        ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc", ".claude"),
+        ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc", ".claude", "*draft_state.json"),
     )
     return target
 
@@ -62,10 +64,17 @@ class TestDemoFromFreshCopy(unittest.TestCase):
             (config_dir / "league_config.json").write_text(json.dumps(personal_league), encoding="utf-8")
             (data_dir / "draft_state.json").write_text(json.dumps(personal_state), encoding="utf-8")
 
-            proc = _run(["demo.py"], cwd=fresh, stdin_text="board\nrec\nquit\n")
-            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
-            self.assertIn("invented", (proc.stdout + proc.stderr).lower())
-            self.assertIn("Best available", proc.stdout)
+            with OpenBoard(demo_script) as demo:
+                self.assertIn("invented", demo.printed.lower())
+                page = demo.ask("GET", "/")[1].decode("utf-8")
+                # Everything the page loads comes with the download, so it works without internet.
+                for file in re.findall(r'(?:src|href)="([^#"]+)"', page):
+                    if not file.startswith("data:"):
+                        self.assertEqual(demo.ask("GET", f"/{file}")[0], 200, file)
+                shown = demo.board()
+                self.assertTrue(shown["invented"], "the page would not say that its players are invented")
+                shown = demo.click("record", pick=1, player=shown["players"][0])
+                self.assertEqual(shown["turn"]["number"], 2)
 
             # Personal league files must be untouched.
             self.assertEqual(

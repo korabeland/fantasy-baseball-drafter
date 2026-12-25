@@ -58,6 +58,10 @@ class LeagueConfig:
         self._data["draft_position"] = value
 
     @property
+    def league_name(self) -> str:
+        return self._data.get("league_name", "")
+
+    @property
     def my_team_name(self) -> str:
         return self._data.get("my_team_name", "My Team")
 
