@@ -19,7 +19,7 @@
   --muted-foreground: var(--quiet);
 }
 
-html { scroll-padding-top: 110px; }
+html { scroll-behavior: auto; }
 body { margin: 0; background: var(--page); color: #101512; font-size: 14px; line-height: 1.45; }
 p { margin: 0; }
 abbr { text-decoration: none; }
@@ -30,6 +30,7 @@ abbr { text-decoration: none; }
   outline: 3px solid var(--field);
   outline-offset: 2px;
   box-shadow: none;
+  transition: none;
 }
 .turn :focus-visible { outline-color: var(--lamp); }
 
@@ -71,7 +72,8 @@ main { padding: 18px 24px 0; }
 .columns { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 18px; align-items: start; }
 .columns[hidden] { display: none; }
 .column { display: grid; gap: 18px; min-width: 0; }
-.card h2 { font-size: 15px; font-weight: 600; }
+.card :is(h1, h2) { font-size: 15px; font-weight: 600; }
+.start h1 { margin: 0; font-size: 20px; }
 .card > header { align-items: center; }
 
 .start { max-width: 620px; margin: 24px auto; }

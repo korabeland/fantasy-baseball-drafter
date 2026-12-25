@@ -78,7 +78,7 @@ function show(next) {
     ? `Sample league. All ${board.listSize} players are invented. Add your own players to use this for a real draft.`
     : "Sample league. Every player is invented.";
   if (!running) {
-    $("missed").hidden = true;
+    $("missed").hidden = $("skip").hidden = true;
     drawStart();
     return;
   }
@@ -97,7 +97,7 @@ function show(next) {
 function drawStart() {
   const erases = board.recorded ? ` This erases the ${count(board.recorded, "pick")} recorded without it.` : "";
   put("start", html`
-    <header><h2 id="start-title">${board.phase === "broken" ? "The saved draft cannot be used" : "Which pick do you have in round 1?"}</h2></header>
+    <header><h1 id="start-title">${board.phase === "broken" ? "The saved draft cannot be used" : "Which pick do you have in round 1?"}</h1></header>
     <section>
       ${board.phase === "broken" && html`<p>${board.message}</p><p>To start over, choose your pick in round 1.</p>`}
       ${board.phase === "start" && html`<p>The order turns around each round, so this sets every pick you have.${erases}</p>`}
@@ -197,7 +197,7 @@ function drawRecord() {
   const filling = view.filling !== null;
   $("undo").textContent = filling ? "Cancel" : "Undo last pick";
   $("undo").disabled = !filling && !board.log.length;
-  $("record-form").hidden = !number;
+  $("record-form").hidden = $("skip").hidden = !number;
   $("record-title").textContent = !number ? "Every pick is recorded"
     : filling ? (isMine(number) ? `Who did you pick at ${number}?` : `Who did Team ${teamOf(number)} pick at ${number}?`)
     : isMine(number) ? "Who are you picking?" : `Who did Team ${teamOf(number)} pick?`;
@@ -592,6 +592,14 @@ $("restart-dialog").addEventListener("submit", () => {
   view.team = null;
   act({ action: "start", position: Number($("restart-position").value) });
 });
+
+// The top bar stays put and grows with its notices, so a control reached by Tab would scroll
+// to a place behind it unless the page keeps that much room free.
+new ResizeObserver(() => {
+  const bar = document.querySelector(".top");
+  const covered = getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0;
+  document.documentElement.style.scrollPaddingTop = `${covered + 12}px`;
+}).observe(document.querySelector(".top"));
 
 document.addEventListener("visibilitychange", check);
 setInterval(check, CHECK_EVERY);

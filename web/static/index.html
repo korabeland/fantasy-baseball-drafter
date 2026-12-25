@@ -10,10 +10,10 @@
 <script src="board.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#search">Skip to recording a pick</a>
+<a class="skip" id="skip" href="#search" hidden>Skip to recording a pick</a>
 
-<div class="top">
-  <header class="turn" id="turn" hidden>
+<header class="top">
+  <div class="turn" id="turn" hidden>
     <div>
       <h1 id="turn-who"></h1>
       <p id="turn-where"></p>
@@ -23,16 +23,16 @@
       <p id="turn-next"></p>
       <button type="button" class="btn on-dark" data-variant="outline" data-size="sm" id="fix">Fix pick number</button>
     </div>
-  </header>
+  </div>
   <p class="notice" id="invented" hidden></p>
   <div class="warning" id="missed" hidden></div>
   <p class="warning" id="stopped" role="alert" hidden></p>
   <div class="warning" id="problem" role="alert" hidden></div>
-</div>
-
-<noscript><p class="warning">The board needs JavaScript, which is turned off in this browser.</p></noscript>
+</header>
 
 <main>
+  <noscript><p class="warning">The board needs JavaScript, which is turned off in this browser.</p></noscript>
+
   <section class="card start" id="start" aria-labelledby="start-title" hidden></section>
 
   <div class="columns" id="board" hidden>
@@ -77,7 +77,7 @@
         </section>
       </section>
 
-      <section class="card" id="teams" aria-labelledby="teams-title"></section>
+      <section class="card" id="teams"></section>
     </div>
 
     <div class="column">
