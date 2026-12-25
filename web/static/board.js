@@ -2,25 +2,9 @@
 
 const CHECK_EVERY = 2000;
 
-// The only code that talks to Python. Another host replaces these two functions.
-const server = {
-  /** The board, or null when nothing changed since that version. */
-  async read(version) {
-    const answer = await fetch(`api/board?version=${encodeURIComponent(version)}`, { cache: "no-store" });
-    return answer.status === 204 ? null : { status: answer.status, body: await answer.json() };
-  },
-  async act(request) {
-    const answer = await fetch("api/board", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(request),
-    });
-    return { status: answer.status, body: await answer.json() };
-  },
-};
-
 let board = null;
 let busy = false;
+let checking = false;
 let players = [];
 // What this window is looking at. None of it is part of the draft.
 const view = { chosen: null, filling: null, team: null };
@@ -28,6 +12,7 @@ const view = { chosen: null, filling: null, team: null };
 const $ = (id) => document.getElementById(id);
 const key = (player) => `${player.name}|${player.team}`;
 const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N} ]/gu, "").toLowerCase().trim();
+const touch = matchMedia("(pointer: coarse)");
 const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 class Html {
@@ -44,6 +29,11 @@ function html(parts, ...values) {
     return String(value).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   };
   return new Html(parts.reduce((text, part, i) => text + safe(values[i - 1]) + part));
+}
+
+/** Where the focus waits between picks. On a touch screen the search box would raise the keyboard over the board. */
+function rest() {
+  $(touch.matches ? "list" : "search").focus({ preventScroll: true });
 }
 
 function put(id, content) {
@@ -74,9 +64,9 @@ function show(next) {
   $("start").hidden = running;
   $("board").hidden = $("turn").hidden = $("foot").hidden = !running;
   $("invented").hidden = !board.invented;
-  $("invented").textContent = board.listSize
-    ? `Sample league. All ${board.listSize} players are invented. Add your own players to use this for a real draft.`
-    : "Sample league. Every player is invented.";
+  put("invented", board.listSize
+    ? html`Sample league. All ${board.listSize} players are invented. ${host.ownPlayers()}`
+    : "Sample league. Every player is invented.");
   if (!running) {
     $("missed").hidden = $("skip").hidden = true;
     drawStart();
@@ -271,7 +261,7 @@ function drawHint(typed) {
     hint = board.players.length ? "Nobody is left at that position." : "Your player list has run out. Use Not on my list for each pick that is left.";
   } else {
     const picksLeft = board.order.length - board.log.length;
-    hint = "Type a name, or press the down arrow to choose from the list."
+    hint = (touch.matches ? "Type a name, or choose from the list." : "Type a name, or press the down arrow to choose from the list.")
       + (board.players.length < picksLeft ? ` Your list has ${count(board.players.length, "player")} for ${picksLeft} picks, so it will run out.` : "");
   }
   $("hint").textContent = hint;
@@ -358,7 +348,7 @@ async function act(request) {
   problem("");
   let answer;
   try {
-    answer = await server.act({ ...request, version: board.version });
+    answer = await host.act({ ...request, version: board.version });
   } catch {
     stopped(true);
     return false;
@@ -385,7 +375,7 @@ async function record(number, choice) {
     if (target()) {
       drawPlayers();
       $("list").scrollTop = 0;
-      $("search").focus({ preventScroll: true });
+      rest();
     }
   }
 }
@@ -397,15 +387,15 @@ function take(name) {
 
 function stopped(isStopped) {
   $("stopped").hidden = !isStopped;
-  $("stopped").textContent = isStopped
-    ? `The board has stopped. Your draft is saved. To go on, run: ${board?.restart || "the same command as before"}`
-    : "";
+  $("stopped").textContent = isStopped ? host.stopped(board?.restart) : "";
 }
 
 async function check() {
-  if (busy || document.hidden) return;
+  // The first answer online waits for a download, which can outlast several checks.
+  if (busy || checking || document.hidden) return;
+  checking = true;
   try {
-    const answer = await server.read(board?.version ?? "");
+    const answer = await host.read(board?.version ?? "");
     stopped(false);
     // A click may have been answered while this was on its way.
     if (!answer || busy) return;
@@ -421,6 +411,8 @@ async function check() {
     if (board.log) $("said").textContent = before ? `The draft changed outside this page. ${latest()}` : latest();
   } catch {
     stopped(true);
+  } finally {
+    checking = false;
   }
 }
 
@@ -507,7 +499,7 @@ document.addEventListener("click", (event) => {
     // The next player slides under the pointer, so a double click would record two.
     if (event.detail < 2) record(Number(pick), take(name));
   } else if (start) {
-    act({ action: "start", position: Number(start) }).then((done) => done && $("search").focus({ preventScroll: true }));
+    act({ action: "start", position: Number(start) }).then((done) => done && rest());
   } else if (close !== undefined) {
     button.closest("dialog").close();
   } else if (button.id === "fill") {
@@ -603,4 +595,4 @@ new ResizeObserver(() => {
 
 document.addEventListener("visibilitychange", check);
 setInterval(check, CHECK_EVERY);
-check().then(() => board?.phase === "drafting" && $("search").focus({ preventScroll: true }));
+check().then(() => board?.phase === "drafting" && !touch.matches && rest());
