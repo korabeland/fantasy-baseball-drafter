@@ -6,6 +6,10 @@ from pathlib import Path
 from .player import Player, DraftPick
 
 
+class PlayerNotFoundError(ValueError):
+    """No player in the ranked list matches the name."""
+
+
 class DraftBoard:
     """Manages the full player pool and draft history."""
 
@@ -29,39 +33,9 @@ class DraftBoard:
         with open(path, "w", encoding="utf-8") as f:
             json.dump([pick.to_dict() for pick in self.draft_log], f, indent=2)
 
-    def save_state(self, path: str | Path, draft_position: int | None = None, current_round: int = 1) -> None:
-        """Save minimal draft state for replay."""
-        path = Path(path)
-        picks = [
-            {"name": pick.player.name, "drafter": pick.drafter, "round": pick.round_number}
-            for pick in self.draft_log
-        ]
-        state = {
-            "draft_position": draft_position,
-            "current_round": current_round,
-            "picks": picks,
-        }
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(state, f, indent=2)
-
-    def load_state(self, path: str | Path) -> dict:
-        """Load and replay draft state from a saved state file."""
-        path = Path(path)
-        with open(path, "r", encoding="utf-8") as f:
-            state = json.load(f)
-
-        for pick_data in state["picks"]:
-            self.record_pick(
-                player_name=pick_data["name"],
-                drafter=pick_data["drafter"],
-                round_number=pick_data["round"],
-            )
-
-        return state
-
     def record_pick(self, player_name: str, drafter: str, round_number: int) -> Player:
         """Record a draft pick -- marks player as drafted and logs it."""
-        player = self._find_player(player_name)
+        player = self.find_player(player_name)
         if player.drafted:
             raise ValueError(f"{player.name} has already been drafted (by {player.drafted_by})")
 
@@ -132,13 +106,14 @@ class DraftBoard:
             "tier_drop_off": tier_drop_off,
         }
 
-    def _find_player(self, name: str) -> Player:
+    def find_player(self, name: str) -> Player:
         """Find a player by name with case-insensitive matching."""
         name_lower = name.strip().lower()
 
-        for p in self.players:
-            if p.name.lower() == name_lower:
-                return p
+        # Two players can share a name, so the one still available comes first.
+        same_name = [p for p in self.players if p.name.lower() == name_lower]
+        if same_name:
+            return next((p for p in same_name if not p.drafted), same_name[0])
 
         matches = [p for p in self.players if name_lower in p.name.lower()]
         if len(matches) == 1:
@@ -147,4 +122,4 @@ class DraftBoard:
             names = ", ".join(m.name for m in matches[:5])
             raise ValueError(f"Ambiguous name '{name}'. Matches: {names}")
 
-        raise ValueError(f"Player not found: '{name}'")
+        raise PlayerNotFoundError(f"Player not found: '{name}'")
