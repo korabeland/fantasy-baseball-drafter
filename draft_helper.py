@@ -4,6 +4,8 @@ Each invocation loads state from disk, executes a command, saves state, prints o
 Called via: python draft_helper.py <command> [args]
 """
 
+from __future__ import annotations
+
 import argparse
 import sys
 from pathlib import Path

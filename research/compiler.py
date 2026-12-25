@@ -4,6 +4,8 @@ Provides helpers for compiling player rankings from free sources
 into a unified ranked_players.json that the draft-day system consumes.
 """
 
+from __future__ import annotations
+
 import json
 from pathlib import Path
 

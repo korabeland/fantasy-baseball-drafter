@@ -1,2 +1,1 @@
-pandas
-numpy
+# No third-party packages required. Uses only the Python 3.9+ standard library.

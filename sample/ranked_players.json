@@ -1,0 +1,9792 @@
+[
+  {
+    "name": "Wendell Trevanion",
+    "team": "SUM",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 1,
+    "positional_rank": {
+      "RF": 1,
+      "OF": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 111,
+      "HR": 46,
+      "RBI": 119,
+      "SB": 24,
+      "AVG": 0.286,
+      "OBP": 0.376
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rafael Starling",
+    "team": "IRN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 2,
+    "positional_rank": {
+      "SS": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 103,
+      "HR": 20,
+      "RBI": 92,
+      "SB": 61,
+      "AVG": 0.275,
+      "OBP": 0.355
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Clemente Tamarack",
+    "team": "MES",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 3,
+    "positional_rank": {
+      "2B": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 103,
+      "HR": 25,
+      "RBI": 97,
+      "SB": 39,
+      "AVG": 0.303,
+      "OBP": 0.39
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ramiro Palomares",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 4,
+    "positional_rank": {
+      "SP": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "IP": 195.3,
+      "GS": 33,
+      "K": 228,
+      "ERA": 2.83,
+      "WHIP": 1.03,
+      "SV": 0,
+      "HLD": 0,
+      "W": 16,
+      "QS_rate": 0.55,
+      "proj_QS": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Joaquin Winterbourne",
+    "team": "SUM",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 5,
+    "positional_rank": {
+      "OF": 2,
+      "CF": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 108,
+      "HR": 37,
+      "RBI": 104,
+      "SB": 23,
+      "AVG": 0.283,
+      "OBP": 0.354
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Arlo Castellan",
+    "team": "IRN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 6,
+    "positional_rank": {
+      "SP": 2
+    },
+    "tier": 1,
+    "projected_stats": {
+      "IP": 208,
+      "GS": 36,
+      "K": 236,
+      "ERA": 2.99,
+      "WHIP": 1.06,
+      "SV": 0,
+      "HLD": 0,
+      "W": 15,
+      "QS_rate": 0.4,
+      "proj_QS": 14
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dashiell Silverlake",
+    "team": "CAP",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 7,
+    "positional_rank": {
+      "SS": 2
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 102,
+      "HR": 50,
+      "RBI": 120,
+      "SB": 5,
+      "AVG": 0.273,
+      "OBP": 0.356
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Arlo Valderrama",
+    "team": "CAP",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 8,
+    "positional_rank": {
+      "OF": 3,
+      "LF": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 106,
+      "HR": 25,
+      "RBI": 102,
+      "SB": 12,
+      "AVG": 0.294,
+      "OBP": 0.371
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Olin Wainscott",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 9,
+    "positional_rank": {
+      "SP": 3
+    },
+    "tier": 1,
+    "projected_stats": {
+      "IP": 188.1,
+      "GS": 33,
+      "K": 211,
+      "ERA": 2.77,
+      "WHIP": 1.11,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Maxim Zambrana",
+    "team": "CAP",
+    "positions": [
+      "SS",
+      "3B"
+    ],
+    "overall_rank": 10,
+    "positional_rank": {
+      "SS": 3,
+      "3B": 1
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 108,
+      "HR": 22,
+      "RBI": 84,
+      "SB": 38,
+      "AVG": 0.271,
+      "OBP": 0.355
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Okonjo",
+    "team": "IRN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 11,
+    "positional_rank": {
+      "3B": 2
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 108,
+      "HR": 40,
+      "RBI": 111,
+      "SB": 19,
+      "AVG": 0.272,
+      "OBP": 0.349
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Bexley",
+    "team": "DEL",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 12,
+    "positional_rank": {
+      "OF": 4,
+      "CF": 2
+    },
+    "tier": 1,
+    "projected_stats": {
+      "R": 109,
+      "HR": 38,
+      "RBI": 104,
+      "SB": 10,
+      "AVG": 0.271,
+      "OBP": 0.351
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Ashdown",
+    "team": "SUM",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 13,
+    "positional_rank": {
+      "2B": 2
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 97,
+      "HR": 35,
+      "RBI": 82,
+      "SB": 21,
+      "AVG": 0.284,
+      "OBP": 0.375
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Montclair",
+    "team": "PRA",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 14,
+    "positional_rank": {
+      "1B": 1
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 99,
+      "HR": 44,
+      "RBI": 113,
+      "SB": 17,
+      "AVG": 0.277,
+      "OBP": 0.357
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Balderas",
+    "team": "IRN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 15,
+    "positional_rank": {
+      "OF": 5,
+      "LF": 2
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 108,
+      "HR": 51,
+      "RBI": 108,
+      "SB": 5,
+      "AVG": 0.269,
+      "OBP": 0.347
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Alderete",
+    "team": "BAY",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 16,
+    "positional_rank": {
+      "2B": 3
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 102,
+      "HR": 45,
+      "RBI": 103,
+      "SB": 7,
+      "AVG": 0.272,
+      "OBP": 0.353
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hal Pennywhistle",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 17,
+    "positional_rank": {
+      "SP": 4
+    },
+    "tier": 2,
+    "projected_stats": {
+      "IP": 173.9,
+      "GS": 30,
+      "K": 199,
+      "ERA": 2.88,
+      "WHIP": 1.09,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Bramwell",
+    "team": "SUM",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 18,
+    "positional_rank": {
+      "3B": 3
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 96,
+      "HR": 26,
+      "RBI": 90,
+      "SB": 18,
+      "AVG": 0.303,
+      "OBP": 0.378
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wendell Bonaventura",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 19,
+    "positional_rank": {
+      "SP": 5
+    },
+    "tier": 2,
+    "projected_stats": {
+      "IP": 188.9,
+      "GS": 33,
+      "K": 199,
+      "ERA": 2.96,
+      "WHIP": 1.08,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Calder Chilcott",
+    "team": "SUM",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 20,
+    "positional_rank": {
+      "2B": 4
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 89,
+      "HR": 41,
+      "RBI": 100,
+      "SB": 18,
+      "AVG": 0.266,
+      "OBP": 0.349
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Northcote",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 21,
+    "positional_rank": {
+      "SP": 6
+    },
+    "tier": 2,
+    "projected_stats": {
+      "IP": 184.3,
+      "GS": 32,
+      "K": 192,
+      "ERA": 3.22,
+      "WHIP": 1.09,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Dandridge",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 22,
+    "positional_rank": {
+      "SP": 7
+    },
+    "tier": 2,
+    "projected_stats": {
+      "IP": 188.4,
+      "GS": 34,
+      "K": 197,
+      "ERA": 3.27,
+      "WHIP": 1.07,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.4,
+      "proj_QS": 14
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Oscar Carrizo",
+    "team": "IRN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 23,
+    "positional_rank": {
+      "OF": 6,
+      "LF": 3
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 86,
+      "HR": 27,
+      "RBI": 87,
+      "SB": 15,
+      "AVG": 0.293,
+      "OBP": 0.377
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Benicio Huckaby",
+    "team": "BAY",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 24,
+    "positional_rank": {
+      "2B": 5
+    },
+    "tier": 2,
+    "projected_stats": {
+      "R": 106,
+      "HR": 24,
+      "RBI": 77,
+      "SB": 13,
+      "AVG": 0.287,
+      "OBP": 0.38
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ignacio Blackthorn",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 25,
+    "positional_rank": {
+      "SP": 8
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 208,
+      "GS": 35,
+      "K": 219,
+      "ERA": 3.38,
+      "WHIP": 1.11,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.55,
+      "proj_QS": 19
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Garrison",
+    "team": "IRN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 26,
+    "positional_rank": {
+      "SS": 4
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 96,
+      "HR": 35,
+      "RBI": 88,
+      "SB": 20,
+      "AVG": 0.271,
+      "OBP": 0.364
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Starling",
+    "team": "SUM",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 27,
+    "positional_rank": {
+      "2B": 6
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 85,
+      "HR": 26,
+      "RBI": 89,
+      "SB": 12,
+      "AVG": 0.293,
+      "OBP": 0.371
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Barrowclough",
+    "team": "HBR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 28,
+    "positional_rank": {
+      "OF": 7,
+      "CF": 3
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 99,
+      "HR": 29,
+      "RBI": 98,
+      "SB": 12,
+      "AVG": 0.293,
+      "OBP": 0.377
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Amos Somerfield",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 29,
+    "positional_rank": {
+      "SP": 9
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 208,
+      "GS": 37,
+      "K": 215,
+      "ERA": 3.65,
+      "WHIP": 1.08,
+      "SV": 0,
+      "HLD": 0,
+      "W": 14,
+      "QS_rate": 0.4,
+      "proj_QS": 15
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Omari Hartsfield",
+    "team": "SUM",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 30,
+    "positional_rank": {
+      "RF": 2,
+      "OF": 8
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 90,
+      "HR": 31,
+      "RBI": 84,
+      "SB": 18,
+      "AVG": 0.286,
+      "OBP": 0.353
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Wainscott",
+    "team": "NOR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 31,
+    "positional_rank": {
+      "OF": 9,
+      "LF": 4
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 92,
+      "HR": 47,
+      "RBI": 114,
+      "SB": 6,
+      "AVG": 0.26,
+      "OBP": 0.342
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Bastian Inglewood",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 32,
+    "positional_rank": {
+      "SP": 10
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 184.8,
+      "GS": 31,
+      "K": 193,
+      "ERA": 3.27,
+      "WHIP": 1.04,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.55,
+      "proj_QS": 17
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Isidro Thistlewood",
+    "team": "LAN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 33,
+    "positional_rank": {
+      "RF": 3,
+      "OF": 10
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 96,
+      "HR": 39,
+      "RBI": 103,
+      "SB": 6,
+      "AVG": 0.267,
+      "OBP": 0.347
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Ravenscroft",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 34,
+    "positional_rank": {
+      "SP": 11
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 186.2,
+      "GS": 32,
+      "K": 185,
+      "ERA": 3.33,
+      "WHIP": 1.09,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.55,
+      "proj_QS": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Chilcott",
+    "team": "MES",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 35,
+    "positional_rank": {
+      "1B": 2
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 100,
+      "HR": 21,
+      "RBI": 81,
+      "SB": 30,
+      "AVG": 0.281,
+      "OBP": 0.364
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cormac Inglewood",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 36,
+    "positional_rank": {
+      "SP": 12
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 182.1,
+      "GS": 32,
+      "K": 202,
+      "ERA": 3.31,
+      "WHIP": 1.11,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Huckaby",
+    "team": "PRA",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 37,
+    "positional_rank": {
+      "RF": 4,
+      "OF": 11
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 94,
+      "HR": 35,
+      "RBI": 90,
+      "SB": 12,
+      "AVG": 0.275,
+      "OBP": 0.357
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lachlan Kettleman",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 38,
+    "positional_rank": {
+      "SP": 13
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 182.5,
+      "GS": 32,
+      "K": 196,
+      "ERA": 3.46,
+      "WHIP": 1.1,
+      "SV": 0,
+      "HLD": 0,
+      "W": 14,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Whitlock",
+    "team": "BAY",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 39,
+    "positional_rank": {
+      "SS": 5
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 80,
+      "HR": 20,
+      "RBI": 73,
+      "SB": 47,
+      "AVG": 0.265,
+      "OBP": 0.349
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Tamarack",
+    "team": "IRN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 40,
+    "positional_rank": {
+      "3B": 4
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 94,
+      "HR": 42,
+      "RBI": 102,
+      "SB": 6,
+      "AVG": 0.27,
+      "OBP": 0.346
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Maxim Isherwood",
+    "team": "MES",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 41,
+    "positional_rank": {
+      "1B": 3
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 91,
+      "HR": 52,
+      "RBI": 94,
+      "SB": 9,
+      "AVG": 0.273,
+      "OBP": 0.364
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Nehemiah Waverly",
+    "team": "SUM",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 42,
+    "positional_rank": {
+      "1B": 4
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 88,
+      "HR": 16,
+      "RBI": 90,
+      "SB": 41,
+      "AVG": 0.27,
+      "OBP": 0.346
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Foxworth",
+    "team": "IRN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 43,
+    "positional_rank": {
+      "SP": 14
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 176.0,
+      "GS": 30,
+      "K": 194,
+      "ERA": 3.21,
+      "WHIP": 1.1,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.55,
+      "proj_QS": 16
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Beckett Rookwood",
+    "team": "NOR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 44,
+    "positional_rank": {
+      "OF": 12,
+      "CF": 4
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 86,
+      "HR": 33,
+      "RBI": 88,
+      "SB": 19,
+      "AVG": 0.266,
+      "OBP": 0.34
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Goldfinch",
+    "team": "LAN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 45,
+    "positional_rank": {
+      "OF": 13,
+      "CF": 5
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 76,
+      "HR": 18,
+      "RBI": 66,
+      "SB": 43,
+      "AVG": 0.28,
+      "OBP": 0.368
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Ibarrola",
+    "team": "PIN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 46,
+    "positional_rank": {
+      "RF": 5,
+      "OF": 14
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 97,
+      "HR": 25,
+      "RBI": 84,
+      "SB": 17,
+      "AVG": 0.268,
+      "OBP": 0.35
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Thackeray",
+    "team": "DEL",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 47,
+    "positional_rank": {
+      "C": 1
+    },
+    "tier": 3,
+    "projected_stats": {
+      "R": 99,
+      "HR": 39,
+      "RBI": 97,
+      "SB": 20,
+      "AVG": 0.264,
+      "OBP": 0.344
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Nightingale",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 48,
+    "positional_rank": {
+      "SP": 15
+    },
+    "tier": 3,
+    "projected_stats": {
+      "IP": 181.7,
+      "GS": 29,
+      "K": 196,
+      "ERA": 3.13,
+      "WHIP": 1.15,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.7,
+      "proj_QS": 20
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Quintrell",
+    "team": "PRA",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 49,
+    "positional_rank": {
+      "OF": 15,
+      "LF": 5
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 84,
+      "HR": 19,
+      "RBI": 79,
+      "SB": 39,
+      "AVG": 0.271,
+      "OBP": 0.356
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Roman Greenhalgh",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 50,
+    "positional_rank": {
+      "SP": 16
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 160.6,
+      "GS": 29,
+      "K": 185,
+      "ERA": 3.66,
+      "WHIP": 1.11,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Arrowood",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 51,
+    "positional_rank": {
+      "SP": 17
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 177.3,
+      "GS": 32,
+      "K": 177,
+      "ERA": 3.56,
+      "WHIP": 1.15,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.4,
+      "proj_QS": 13
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Oscar Alderete",
+    "team": "RIV",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 52,
+    "positional_rank": {
+      "3B": 5
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 98,
+      "HR": 30,
+      "RBI": 87,
+      "SB": 21,
+      "AVG": 0.258,
+      "OBP": 0.346
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Arlo Whitlock",
+    "team": "BAY",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 53,
+    "positional_rank": {
+      "OF": 16,
+      "LF": 6
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 88,
+      "HR": 33,
+      "RBI": 84,
+      "SB": 16,
+      "AVG": 0.261,
+      "OBP": 0.342
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lachlan Redfern",
+    "team": "PIN",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 54,
+    "positional_rank": {
+      "1B": 5
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 96,
+      "HR": 37,
+      "RBI": 91,
+      "SB": 9,
+      "AVG": 0.265,
+      "OBP": 0.337
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Lamplighter",
+    "team": "NOR",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 55,
+    "positional_rank": {
+      "3B": 6
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 91,
+      "HR": 18,
+      "RBI": 67,
+      "SB": 28,
+      "AVG": 0.279,
+      "OBP": 0.371
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Millbrook",
+    "team": "MES",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 56,
+    "positional_rank": {
+      "RF": 6,
+      "OF": 17
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 87,
+      "HR": 20,
+      "RBI": 83,
+      "SB": 11,
+      "AVG": 0.282,
+      "OBP": 0.374
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Woolridge",
+    "team": "DEL",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 57,
+    "positional_rank": {
+      "OF": 18,
+      "CF": 6
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 82,
+      "HR": 36,
+      "RBI": 77,
+      "SB": 3,
+      "AVG": 0.273,
+      "OBP": 0.358
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Drummond",
+    "team": "BAY",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 58,
+    "positional_rank": {
+      "SS": 6
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 84,
+      "HR": 18,
+      "RBI": 63,
+      "SB": 25,
+      "AVG": 0.27,
+      "OBP": 0.36
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Omari Shackleford",
+    "team": "IRN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 59,
+    "positional_rank": {
+      "RF": 7,
+      "OF": 19
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 80,
+      "HR": 37,
+      "RBI": 88,
+      "SB": 9,
+      "AVG": 0.257,
+      "OBP": 0.338
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Bexley",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 60,
+    "positional_rank": {
+      "SP": 18
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 162.2,
+      "GS": 29,
+      "K": 179,
+      "ERA": 3.6,
+      "WHIP": 1.13,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Chilcott",
+    "team": "NOR",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 61,
+    "positional_rank": {
+      "C": 2
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 77,
+      "HR": 23,
+      "RBI": 86,
+      "SB": 14,
+      "AVG": 0.289,
+      "OBP": 0.364
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Yosef Foxworth",
+    "team": "LAN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 62,
+    "positional_rank": {
+      "SP": 19
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 172.3,
+      "GS": 29,
+      "K": 176,
+      "ERA": 3.72,
+      "WHIP": 1.16,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.55,
+      "proj_QS": 16
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Somerfield",
+    "team": "IRN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 63,
+    "positional_rank": {
+      "2B": 7
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 78,
+      "HR": 22,
+      "RBI": 77,
+      "SB": 11,
+      "AVG": 0.276,
+      "OBP": 0.356
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fabian Marchetti",
+    "team": "CAP",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 64,
+    "positional_rank": {
+      "1B": 6
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 80,
+      "HR": 42,
+      "RBI": 91,
+      "SB": 5,
+      "AVG": 0.266,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Omari Banning",
+    "team": "IRN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 65,
+    "positional_rank": {
+      "OF": 20,
+      "CF": 7
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 77,
+      "HR": 39,
+      "RBI": 84,
+      "SB": 3,
+      "AVG": 0.271,
+      "OBP": 0.355
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Clemente Cobblewood",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 66,
+    "positional_rank": {
+      "SP": 20
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 162.8,
+      "GS": 28,
+      "K": 165,
+      "ERA": 3.49,
+      "WHIP": 1.19,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.55,
+      "proj_QS": 15
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Moises Larkspur",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 67,
+    "positional_rank": {
+      "SP": 21
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 145.4,
+      "GS": 24,
+      "K": 158,
+      "ERA": 3.4,
+      "WHIP": 1.15,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.7,
+      "proj_QS": 17
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Alderete",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 68,
+    "positional_rank": {
+      "SP": 22
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 151.2,
+      "GS": 27,
+      "K": 142,
+      "ERA": 3.5,
+      "WHIP": 1.19,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kofi Banning",
+    "team": "RIV",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 69,
+    "positional_rank": {
+      "OF": 21,
+      "LF": 7
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 75,
+      "HR": 30,
+      "RBI": 70,
+      "SB": 9,
+      "AVG": 0.273,
+      "OBP": 0.356
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hal Longacre",
+    "team": "MES",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 70,
+    "positional_rank": {
+      "SS": 7
+    },
+    "tier": 4,
+    "projected_stats": {
+      "R": 73,
+      "HR": 12,
+      "RBI": 47,
+      "SB": 38,
+      "AVG": 0.269,
+      "OBP": 0.366
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Keanu Foxworth",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 71,
+    "positional_rank": {
+      "SP": 23
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 160.1,
+      "GS": 27,
+      "K": 158,
+      "ERA": 3.7,
+      "WHIP": 1.15,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.55,
+      "proj_QS": 15
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cormac Arrowood",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 72,
+    "positional_rank": {
+      "SP": 24
+    },
+    "tier": 4,
+    "projected_stats": {
+      "IP": 165.0,
+      "GS": 30,
+      "K": 165,
+      "ERA": 3.76,
+      "WHIP": 1.19,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lachlan Lindqvist",
+    "team": "BAY",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 73,
+    "positional_rank": {
+      "3B": 7
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 80,
+      "HR": 44,
+      "RBI": 99,
+      "SB": 6,
+      "AVG": 0.251,
+      "OBP": 0.325
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Otis Woolridge",
+    "team": "HBR",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 74,
+    "positional_rank": {
+      "2B": 8
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 75,
+      "HR": 14,
+      "RBI": 53,
+      "SB": 37,
+      "AVG": 0.27,
+      "OBP": 0.348
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Clemente Woolridge",
+    "team": "RIV",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 75,
+    "positional_rank": {
+      "C": 3
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 76,
+      "HR": 22,
+      "RBI": 83,
+      "SB": 6,
+      "AVG": 0.297,
+      "OBP": 0.381
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dario Rutherglen",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 76,
+    "positional_rank": {
+      "SP": 25
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 164.0,
+      "GS": 29,
+      "K": 171,
+      "ERA": 3.75,
+      "WHIP": 1.17,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Abel Abernethy",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 77,
+    "positional_rank": {
+      "SP": 26
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 166.3,
+      "GS": 31,
+      "K": 183,
+      "ERA": 3.74,
+      "WHIP": 1.25,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Banning",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 78,
+    "positional_rank": {
+      "SP": 27
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 174.9,
+      "GS": 31,
+      "K": 181,
+      "ERA": 3.74,
+      "WHIP": 1.24,
+      "SV": 0,
+      "HLD": 0,
+      "W": 13,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Westerfield",
+    "team": "PRA",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 79,
+    "positional_rank": {
+      "SS": 8
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 71,
+      "HR": 26,
+      "RBI": 65,
+      "SB": 18,
+      "AVG": 0.26,
+      "OBP": 0.33
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Calder Dovecote",
+    "team": "RIV",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 80,
+    "positional_rank": {
+      "SS": 9
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 77,
+      "HR": 26,
+      "RBI": 70,
+      "SB": 17,
+      "AVG": 0.26,
+      "OBP": 0.346
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Brackett",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 81,
+    "positional_rank": {
+      "SP": 28
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 156.7,
+      "GS": 27,
+      "K": 155,
+      "ERA": 3.43,
+      "WHIP": 1.18,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.55,
+      "proj_QS": 15
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Paxton Valderrama",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 82,
+    "positional_rank": {
+      "SP": 29
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 151.7,
+      "GS": 27,
+      "K": 155,
+      "ERA": 3.69,
+      "WHIP": 1.18,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tadeo Tamarack",
+    "team": "PRA",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 83,
+    "positional_rank": {
+      "1B": 7
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 78,
+      "HR": 32,
+      "RBI": 91,
+      "SB": 13,
+      "AVG": 0.256,
+      "OBP": 0.336
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kenji Millbrook",
+    "team": "BAY",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 84,
+    "positional_rank": {
+      "OF": 22,
+      "LF": 8
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 77,
+      "HR": 17,
+      "RBI": 70,
+      "SB": 20,
+      "AVG": 0.271,
+      "OBP": 0.339
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Waverly",
+    "team": "DEL",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 85,
+    "positional_rank": {
+      "3B": 8
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 84,
+      "HR": 27,
+      "RBI": 74,
+      "SB": 18,
+      "AVG": 0.269,
+      "OBP": 0.344
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ira Shackleford",
+    "team": "BAY",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 86,
+    "positional_rank": {
+      "1B": 8
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 85,
+      "HR": 15,
+      "RBI": 65,
+      "SB": 19,
+      "AVG": 0.288,
+      "OBP": 0.361
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ephraim Redfern",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 87,
+    "positional_rank": {
+      "SP": 30
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 156.6,
+      "GS": 28,
+      "K": 144,
+      "ERA": 3.75,
+      "WHIP": 1.2,
+      "SV": 0,
+      "HLD": 0,
+      "W": 12,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Huckaby",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 88,
+    "positional_rank": {
+      "SP": 31
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 138.9,
+      "GS": 24,
+      "K": 153,
+      "ERA": 3.8,
+      "WHIP": 1.18,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.4,
+      "proj_QS": 10
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Cantrelle",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 89,
+    "positional_rank": {
+      "SP": 32
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 161.8,
+      "GS": 28,
+      "K": 167,
+      "ERA": 3.72,
+      "WHIP": 1.21,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Abel Underhill",
+    "team": "NOR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 90,
+    "positional_rank": {
+      "RP": 1
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 62.2,
+      "GS": 0,
+      "K": 81,
+      "ERA": 2.84,
+      "WHIP": 1.05,
+      "SV": 39,
+      "HLD": 3,
+      "W": 5,
+      "proj_SV": 39,
+      "proj_HLD": 3,
+      "proj_SVH": 42
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Niko Oleander",
+    "team": "RIV",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 91,
+    "positional_rank": {
+      "3B": 9
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 75,
+      "HR": 17,
+      "RBI": 54,
+      "SB": 30,
+      "AVG": 0.256,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dashiell Cantrelle",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 92,
+    "positional_rank": {
+      "RP": 2
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 51.8,
+      "GS": 0,
+      "K": 67,
+      "ERA": 2.64,
+      "WHIP": 1.0,
+      "SV": 40,
+      "HLD": 2,
+      "W": 4,
+      "proj_SV": 40,
+      "proj_HLD": 2,
+      "proj_SVH": 42
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Benicio Elderberry",
+    "team": "NOR",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 93,
+    "positional_rank": {
+      "RF": 8,
+      "OF": 23
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 73,
+      "HR": 27,
+      "RBI": 81,
+      "SB": 11,
+      "AVG": 0.256,
+      "OBP": 0.353
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Zane Zambrana",
+    "team": "DEL",
+    "positions": [
+      "1B",
+      "SS"
+    ],
+    "overall_rank": 94,
+    "positional_rank": {
+      "SS": 10,
+      "1B": 9
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 71,
+      "HR": 16,
+      "RBI": 59,
+      "SB": 34,
+      "AVG": 0.269,
+      "OBP": 0.347
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Rosales-Ortiz",
+    "team": "HBR",
+    "positions": [
+      "3B",
+      "SS"
+    ],
+    "overall_rank": 95,
+    "positional_rank": {
+      "SS": 11,
+      "3B": 10
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 71,
+      "HR": 31,
+      "RBI": 77,
+      "SB": 3,
+      "AVG": 0.267,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Sandoval-Reyes",
+    "team": "MES",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 96,
+    "positional_rank": {
+      "RP": 3
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 62.6,
+      "GS": 0,
+      "K": 80,
+      "ERA": 2.92,
+      "WHIP": 1.03,
+      "SV": 35,
+      "HLD": 1,
+      "W": 5,
+      "proj_SV": 35,
+      "proj_HLD": 1,
+      "proj_SVH": 36
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jasper Longacre",
+    "team": "CAP",
+    "positions": [
+      "SS",
+      "3B"
+    ],
+    "overall_rank": 97,
+    "positional_rank": {
+      "SS": 12,
+      "3B": 11
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 64,
+      "HR": 25,
+      "RBI": 70,
+      "SB": 17,
+      "AVG": 0.253,
+      "OBP": 0.32
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Hawksmoor",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 98,
+    "positional_rank": {
+      "RP": 4
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 73.9,
+      "GS": 0,
+      "K": 98,
+      "ERA": 2.51,
+      "WHIP": 1.13,
+      "SV": 37,
+      "HLD": 1,
+      "W": 3,
+      "proj_SV": 37,
+      "proj_HLD": 1,
+      "proj_SVH": 38
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Eastlake",
+    "team": "BAY",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 99,
+    "positional_rank": {
+      "2B": 9
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 71,
+      "HR": 19,
+      "RBI": 56,
+      "SB": 5,
+      "AVG": 0.274,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Orlando Stonebridge",
+    "team": "NOR",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 100,
+    "positional_rank": {
+      "2B": 10
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 58,
+      "HR": 20,
+      "RBI": 57,
+      "SB": 12,
+      "AVG": 0.275,
+      "OBP": 0.345
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Bram Winterbourne",
+    "team": "MES",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 101,
+    "positional_rank": {
+      "C": 4
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 82,
+      "HR": 32,
+      "RBI": 74,
+      "SB": 6,
+      "AVG": 0.279,
+      "OBP": 0.352
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wilder Delacourt",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 102,
+    "positional_rank": {
+      "SP": 33
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 147.6,
+      "GS": 27,
+      "K": 130,
+      "ERA": 3.89,
+      "WHIP": 1.23,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fabian Quintrell",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 103,
+    "positional_rank": {
+      "SP": 34
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 168.0,
+      "GS": 31,
+      "K": 169,
+      "ERA": 4.26,
+      "WHIP": 1.2,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Shackleford",
+    "team": "SUM",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 104,
+    "positional_rank": {
+      "C": 5
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 77,
+      "HR": 40,
+      "RBI": 96,
+      "SB": 3,
+      "AVG": 0.253,
+      "OBP": 0.333
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lucian Kirkbride",
+    "team": "CAP",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 105,
+    "positional_rank": {
+      "1B": 10
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 76,
+      "HR": 17,
+      "RBI": 62,
+      "SB": 8,
+      "AVG": 0.294,
+      "OBP": 0.368
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lucian Maldonaire",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 106,
+    "positional_rank": {
+      "SP": 35
+    },
+    "tier": 5,
+    "projected_stats": {
+      "IP": 140.1,
+      "GS": 26,
+      "K": 132,
+      "ERA": 3.78,
+      "WHIP": 1.2,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jasper Silverlake",
+    "team": "IRN",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 107,
+    "positional_rank": {
+      "C": 6
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 80,
+      "HR": 31,
+      "RBI": 78,
+      "SB": 4,
+      "AVG": 0.262,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Clemente Westerfield",
+    "team": "CAP",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 108,
+    "positional_rank": {
+      "RF": 9,
+      "OF": 24
+    },
+    "tier": 5,
+    "projected_stats": {
+      "R": 61,
+      "HR": 17,
+      "RBI": 57,
+      "SB": 14,
+      "AVG": 0.285,
+      "OBP": 0.366
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Thaddeus Castellan",
+    "team": "IRN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 109,
+    "positional_rank": {
+      "RF": 10,
+      "OF": 25
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 79,
+      "HR": 32,
+      "RBI": 71,
+      "SB": 4,
+      "AVG": 0.253,
+      "OBP": 0.337
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dario Sundberg",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 110,
+    "positional_rank": {
+      "C": 7
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 66,
+      "HR": 14,
+      "RBI": 62,
+      "SB": 42,
+      "AVG": 0.258,
+      "OBP": 0.34
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kaito Shackleford",
+    "team": "HBR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 111,
+    "positional_rank": {
+      "SP": 36
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 146.6,
+      "GS": 27,
+      "K": 127,
+      "ERA": 3.98,
+      "WHIP": 1.19,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Blackthorn",
+    "team": "CAP",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 112,
+    "positional_rank": {
+      "SS": 13
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 70,
+      "HR": 17,
+      "RBI": 57,
+      "SB": 9,
+      "AVG": 0.29,
+      "OBP": 0.35
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Desmond Brackett",
+    "team": "BAY",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 113,
+    "positional_rank": {
+      "OF": 26,
+      "CF": 8
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 66,
+      "HR": 23,
+      "RBI": 69,
+      "SB": 7,
+      "AVG": 0.267,
+      "OBP": 0.344
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Sagebrush",
+    "team": "DEL",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 114,
+    "positional_rank": {
+      "RP": 5
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 64.1,
+      "GS": 0,
+      "K": 77,
+      "ERA": 3.01,
+      "WHIP": 1.05,
+      "SV": 28,
+      "HLD": 2,
+      "W": 4,
+      "proj_SV": 28,
+      "proj_HLD": 2,
+      "proj_SVH": 30
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Otis Rookwood",
+    "team": "PRA",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 115,
+    "positional_rank": {
+      "RP": 6
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 59.0,
+      "GS": 0,
+      "K": 71,
+      "ERA": 2.76,
+      "WHIP": 1.0,
+      "SV": 28,
+      "HLD": 1,
+      "W": 4,
+      "proj_SV": 28,
+      "proj_HLD": 1,
+      "proj_SVH": 29
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Benicio Rookwood",
+    "team": "MES",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 116,
+    "positional_rank": {
+      "3B": 12
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 65,
+      "HR": 27,
+      "RBI": 70,
+      "SB": 12,
+      "AVG": 0.262,
+      "OBP": 0.346
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rocco Kettleman",
+    "team": "LAN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 117,
+    "positional_rank": {
+      "2B": 11
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 66,
+      "HR": 26,
+      "RBI": 63,
+      "SB": 13,
+      "AVG": 0.251,
+      "OBP": 0.325
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Vance Isherwood",
+    "team": "IRN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 118,
+    "positional_rank": {
+      "2B": 12
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 77,
+      "HR": 29,
+      "RBI": 80,
+      "SB": 4,
+      "AVG": 0.251,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Pennywhistle",
+    "team": "IRN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 119,
+    "positional_rank": {
+      "OF": 27,
+      "CF": 9
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 76,
+      "HR": 15,
+      "RBI": 58,
+      "SB": 19,
+      "AVG": 0.261,
+      "OBP": 0.334
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jasper Escarra",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 120,
+    "positional_rank": {
+      "SP": 37
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 157.4,
+      "GS": 28,
+      "K": 144,
+      "ERA": 3.9,
+      "WHIP": 1.29,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rocco Rookwood",
+    "team": "RIV",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 121,
+    "positional_rank": {
+      "SP": 38
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 135.1,
+      "GS": 24,
+      "K": 155,
+      "ERA": 3.68,
+      "WHIP": 1.22,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.4,
+      "proj_QS": 10
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Eamon Zielinsky",
+    "team": "BAY",
+    "positions": [
+      "2B",
+      "3B"
+    ],
+    "overall_rank": 122,
+    "positional_rank": {
+      "2B": 13,
+      "3B": 13
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 61,
+      "HR": 13,
+      "RBI": 60,
+      "SB": 26,
+      "AVG": 0.241,
+      "OBP": 0.325
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Stonebridge",
+    "team": "MES",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 123,
+    "positional_rank": {
+      "SS": 14
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 63,
+      "HR": 12,
+      "RBI": 60,
+      "SB": 23,
+      "AVG": 0.262,
+      "OBP": 0.337
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Chilcott",
+    "team": "PRA",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 124,
+    "positional_rank": {
+      "OF": 28,
+      "LF": 9
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 59,
+      "HR": 16,
+      "RBI": 64,
+      "SB": 27,
+      "AVG": 0.246,
+      "OBP": 0.305
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Santino Starling",
+    "team": "MES",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 125,
+    "positional_rank": {
+      "SS": 15
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 67,
+      "HR": 23,
+      "RBI": 61,
+      "SB": 7,
+      "AVG": 0.258,
+      "OBP": 0.334
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Vance Hollister",
+    "team": "RIV",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 126,
+    "positional_rank": {
+      "OF": 29,
+      "CF": 10
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 76,
+      "HR": 23,
+      "RBI": 67,
+      "SB": 4,
+      "AVG": 0.259,
+      "OBP": 0.34
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rocco Valderrama",
+    "team": "HBR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 127,
+    "positional_rank": {
+      "RP": 7
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 68.3,
+      "GS": 0,
+      "K": 79,
+      "ERA": 3.43,
+      "WHIP": 1.08,
+      "SV": 33,
+      "HLD": 3,
+      "W": 4,
+      "proj_SV": 33,
+      "proj_HLD": 3,
+      "proj_SVH": 36
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gideon Corriveau",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 128,
+    "positional_rank": {
+      "RP": 8
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 57.5,
+      "GS": 0,
+      "K": 70,
+      "ERA": 2.79,
+      "WHIP": 1.06,
+      "SV": 28,
+      "HLD": 2,
+      "W": 5,
+      "proj_SV": 28,
+      "proj_HLD": 2,
+      "proj_SVH": 30
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Keanu Carrizo",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 129,
+    "positional_rank": {
+      "SP": 39
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 160.6,
+      "GS": 29,
+      "K": 139,
+      "ERA": 4.33,
+      "WHIP": 1.26,
+      "SV": 0,
+      "HLD": 0,
+      "W": 11,
+      "QS_rate": 0.4,
+      "proj_QS": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Quentin Huckaby",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 130,
+    "positional_rank": {
+      "SP": 40
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 153.4,
+      "GS": 28,
+      "K": 137,
+      "ERA": 3.82,
+      "WHIP": 1.28,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jasper Huckaby",
+    "team": "HBR",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 131,
+    "positional_rank": {
+      "2B": 14
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 52,
+      "HR": 10,
+      "RBI": 39,
+      "SB": 29,
+      "AVG": 0.265,
+      "OBP": 0.343
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Isidro Ashdown",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 132,
+    "positional_rank": {
+      "SP": 41
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 130.7,
+      "GS": 24,
+      "K": 131,
+      "ERA": 4.17,
+      "WHIP": 1.23,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Carrizo",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 133,
+    "positional_rank": {
+      "RP": 9
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 55.9,
+      "GS": 0,
+      "K": 77,
+      "ERA": 2.87,
+      "WHIP": 1.05,
+      "SV": 33,
+      "HLD": 3,
+      "W": 3,
+      "proj_SV": 33,
+      "proj_HLD": 3,
+      "proj_SVH": 36
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Underhill",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 134,
+    "positional_rank": {
+      "SP": 42
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 144.2,
+      "GS": 27,
+      "K": 133,
+      "ERA": 4.1,
+      "WHIP": 1.27,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Marchetti",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 135,
+    "positional_rank": {
+      "SP": 43
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 155.3,
+      "GS": 28,
+      "K": 152,
+      "ERA": 4.19,
+      "WHIP": 1.27,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.4,
+      "proj_QS": 11
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Quentin Greenhalgh",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 136,
+    "positional_rank": {
+      "SP": 44
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 144.9,
+      "GS": 26,
+      "K": 133,
+      "ERA": 4.09,
+      "WHIP": 1.23,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.4,
+      "proj_QS": 10
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ulises Pemberton",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 137,
+    "positional_rank": {
+      "SP": 45
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 140.9,
+      "GS": 26,
+      "K": 132,
+      "ERA": 4.13,
+      "WHIP": 1.27,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Yosef Yellowhammer",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 138,
+    "positional_rank": {
+      "C": 8
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 75,
+      "HR": 21,
+      "RBI": 72,
+      "SB": 16,
+      "AVG": 0.255,
+      "OBP": 0.333
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Roman Galbreath",
+    "team": "HBR",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 139,
+    "positional_rank": {
+      "RF": 11,
+      "OF": 30
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 65,
+      "HR": 14,
+      "RBI": 54,
+      "SB": 13,
+      "AVG": 0.276,
+      "OBP": 0.361
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dario Fennimore",
+    "team": "LAN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 140,
+    "positional_rank": {
+      "RP": 10
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 67.8,
+      "GS": 0,
+      "K": 82,
+      "ERA": 3.3,
+      "WHIP": 1.08,
+      "SV": 31,
+      "HLD": 3,
+      "W": 3,
+      "proj_SV": 31,
+      "proj_HLD": 3,
+      "proj_SVH": 34
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Thaddeus Corriveau",
+    "team": "CAP",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 141,
+    "positional_rank": {
+      "OF": 31,
+      "LF": 10
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 77,
+      "HR": 25,
+      "RBI": 66,
+      "SB": 6,
+      "AVG": 0.261,
+      "OBP": 0.335
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Xavi Merriweather",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 142,
+    "positional_rank": {
+      "SP": 46
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 134.1,
+      "GS": 24,
+      "K": 120,
+      "ERA": 3.96,
+      "WHIP": 1.25,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.4,
+      "proj_QS": 10
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Elderberry",
+    "team": "MES",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 143,
+    "positional_rank": {
+      "RP": 11
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 56.0,
+      "GS": 0,
+      "K": 69,
+      "ERA": 3.71,
+      "WHIP": 1.14,
+      "SV": 29,
+      "HLD": 3,
+      "W": 5,
+      "proj_SV": 29,
+      "proj_HLD": 3,
+      "proj_SVH": 32
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cormac Oleander",
+    "team": "NOR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 144,
+    "positional_rank": {
+      "OF": 32,
+      "LF": 11
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 70,
+      "HR": 21,
+      "RBI": 61,
+      "SB": 11,
+      "AVG": 0.249,
+      "OBP": 0.31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Mateus Vandermeer",
+    "team": "DEL",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 145,
+    "positional_rank": {
+      "1B": 11
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 64,
+      "HR": 18,
+      "RBI": 58,
+      "SB": 16,
+      "AVG": 0.254,
+      "OBP": 0.33
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Winterbourne",
+    "team": "HBR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 146,
+    "positional_rank": {
+      "OF": 33,
+      "CF": 11
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 64,
+      "HR": 19,
+      "RBI": 61,
+      "SB": 12,
+      "AVG": 0.259,
+      "OBP": 0.338
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Mateus Valderrama",
+    "team": "SUM",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 147,
+    "positional_rank": {
+      "RP": 12
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 57.0,
+      "GS": 0,
+      "K": 75,
+      "ERA": 2.53,
+      "WHIP": 1.05,
+      "SV": 6,
+      "HLD": 18,
+      "W": 5,
+      "proj_SV": 6,
+      "proj_HLD": 18,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Nakashiro",
+    "team": "BAY",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 148,
+    "positional_rank": {
+      "OF": 34,
+      "LF": 12
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 59,
+      "HR": 16,
+      "RBI": 49,
+      "SB": 9,
+      "AVG": 0.277,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Vance Sandoval-Reyes",
+    "team": "PRA",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 149,
+    "positional_rank": {
+      "2B": 15
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 59,
+      "HR": 17,
+      "RBI": 60,
+      "SB": 12,
+      "AVG": 0.248,
+      "OBP": 0.312
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Vandermeer",
+    "team": "NOR",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 150,
+    "positional_rank": {
+      "SS": 16
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 53,
+      "HR": 21,
+      "RBI": 60,
+      "SB": 11,
+      "AVG": 0.243,
+      "OBP": 0.31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Bram Merriweather",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 151,
+    "positional_rank": {
+      "RP": 13
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 57.0,
+      "GS": 0,
+      "K": 76,
+      "ERA": 2.22,
+      "WHIP": 1.0,
+      "SV": 6,
+      "HLD": 33,
+      "W": 4,
+      "proj_SV": 6,
+      "proj_HLD": 33,
+      "proj_SVH": 39
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gideon Montclair",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 152,
+    "positional_rank": {
+      "SP": 47
+    },
+    "tier": 6,
+    "projected_stats": {
+      "IP": 146.7,
+      "GS": 28,
+      "K": 127,
+      "ERA": 3.94,
+      "WHIP": 1.3,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Balderas",
+    "team": "HBR",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 153,
+    "positional_rank": {
+      "3B": 14
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 68,
+      "HR": 27,
+      "RBI": 64,
+      "SB": 9,
+      "AVG": 0.256,
+      "OBP": 0.333
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Zane Oleander",
+    "team": "PIN",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 154,
+    "positional_rank": {
+      "1B": 12
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 57,
+      "HR": 28,
+      "RBI": 66,
+      "SB": 4,
+      "AVG": 0.257,
+      "OBP": 0.334
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jory Dovecote",
+    "team": "RIV",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 155,
+    "positional_rank": {
+      "3B": 15
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 59,
+      "HR": 13,
+      "RBI": 47,
+      "SB": 30,
+      "AVG": 0.257,
+      "OBP": 0.342
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cedric Hawksmoor",
+    "team": "LAN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 156,
+    "positional_rank": {
+      "3B": 16
+    },
+    "tier": 6,
+    "projected_stats": {
+      "R": 66,
+      "HR": 13,
+      "RBI": 56,
+      "SB": 10,
+      "AVG": 0.281,
+      "OBP": 0.361
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Idris Jessamy",
+    "team": "CAP",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 157,
+    "positional_rank": {
+      "1B": 13
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 73,
+      "HR": 14,
+      "RBI": 54,
+      "SB": 10,
+      "AVG": 0.273,
+      "OBP": 0.356
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Soren Trevanion",
+    "team": "LAN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 158,
+    "positional_rank": {
+      "RP": 14
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 60.2,
+      "GS": 0,
+      "K": 65,
+      "ERA": 3.19,
+      "WHIP": 1.15,
+      "SV": 31,
+      "HLD": 0,
+      "W": 3,
+      "proj_SV": 31,
+      "proj_HLD": 0,
+      "proj_SVH": 31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cormac Whitlock",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 159,
+    "positional_rank": {
+      "RP": 15
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 63.1,
+      "GS": 0,
+      "K": 66,
+      "ERA": 3.49,
+      "WHIP": 1.18,
+      "SV": 28,
+      "HLD": 2,
+      "W": 3,
+      "proj_SV": 28,
+      "proj_HLD": 2,
+      "proj_SVH": 30
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Quentin Elderberry",
+    "team": "RIV",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 160,
+    "positional_rank": {
+      "SP": 48
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 152.2,
+      "GS": 30,
+      "K": 127,
+      "ERA": 3.98,
+      "WHIP": 1.28,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Roman Ibarrola",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 161,
+    "positional_rank": {
+      "SP": 49
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 149.6,
+      "GS": 28,
+      "K": 146,
+      "ERA": 4.19,
+      "WHIP": 1.31,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Niko Okonjo",
+    "team": "IRN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 162,
+    "positional_rank": {
+      "RP": 16
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 63.9,
+      "GS": 0,
+      "K": 71,
+      "ERA": 3.59,
+      "WHIP": 1.15,
+      "SV": 27,
+      "HLD": 2,
+      "W": 6,
+      "proj_SV": 27,
+      "proj_HLD": 2,
+      "proj_SVH": 29
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kofi Whitlock",
+    "team": "MES",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 163,
+    "positional_rank": {
+      "OF": 35,
+      "LF": 13
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 56,
+      "HR": 23,
+      "RBI": 58,
+      "SB": 3,
+      "AVG": 0.257,
+      "OBP": 0.336
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Otis Cresswell",
+    "team": "SUM",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 164,
+    "positional_rank": {
+      "RP": 17
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 63.8,
+      "GS": 0,
+      "K": 70,
+      "ERA": 2.72,
+      "WHIP": 1.05,
+      "SV": 6,
+      "HLD": 16,
+      "W": 4,
+      "proj_SV": 6,
+      "proj_HLD": 16,
+      "proj_SVH": 22
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gideon Brackett",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 165,
+    "positional_rank": {
+      "SP": 50
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 139.9,
+      "GS": 25,
+      "K": 140,
+      "ERA": 4.25,
+      "WHIP": 1.27,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.4,
+      "proj_QS": 10
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Rutherglen",
+    "team": "HBR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 166,
+    "positional_rank": {
+      "OF": 36,
+      "LF": 14
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 64,
+      "HR": 17,
+      "RBI": 55,
+      "SB": 11,
+      "AVG": 0.264,
+      "OBP": 0.336
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ramiro Sagebrush",
+    "team": "PRA",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 167,
+    "positional_rank": {
+      "OF": 37,
+      "CF": 12
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 64,
+      "HR": 15,
+      "RBI": 46,
+      "SB": 5,
+      "AVG": 0.274,
+      "OBP": 0.341
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Inglewood",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 168,
+    "positional_rank": {
+      "SP": 51
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 150.3,
+      "GS": 29,
+      "K": 146,
+      "ERA": 4.3,
+      "WHIP": 1.26,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Pennywhistle",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 169,
+    "positional_rank": {
+      "RP": 18
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 56.2,
+      "GS": 0,
+      "K": 65,
+      "ERA": 3.29,
+      "WHIP": 1.12,
+      "SV": 28,
+      "HLD": 3,
+      "W": 3,
+      "proj_SV": 28,
+      "proj_HLD": 3,
+      "proj_SVH": 31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Reuben Stonebridge",
+    "team": "LAN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 170,
+    "positional_rank": {
+      "RF": 12,
+      "OF": 38
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 58,
+      "HR": 23,
+      "RBI": 53,
+      "SB": 3,
+      "AVG": 0.262,
+      "OBP": 0.328
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Otis Calloway",
+    "team": "PRA",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 171,
+    "positional_rank": {
+      "OF": 39,
+      "CF": 13
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 48,
+      "HR": 13,
+      "RBI": 38,
+      "SB": 30,
+      "AVG": 0.239,
+      "OBP": 0.316
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cormac Escarra",
+    "team": "SUM",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 172,
+    "positional_rank": {
+      "RP": 19
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 56.9,
+      "GS": 0,
+      "K": 78,
+      "ERA": 2.57,
+      "WHIP": 1.04,
+      "SV": 5,
+      "HLD": 23,
+      "W": 4,
+      "proj_SV": 5,
+      "proj_HLD": 23,
+      "proj_SVH": 28
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Westerfield",
+    "team": "CAP",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 173,
+    "positional_rank": {
+      "RP": 20
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 58.1,
+      "GS": 0,
+      "K": 78,
+      "ERA": 2.71,
+      "WHIP": 1.0,
+      "SV": 0,
+      "HLD": 24,
+      "W": 4,
+      "proj_SV": 0,
+      "proj_HLD": 24,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Oscar Amberley",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 174,
+    "positional_rank": {
+      "RP": 21
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 57.0,
+      "GS": 0,
+      "K": 60,
+      "ERA": 3.72,
+      "WHIP": 1.22,
+      "SV": 21,
+      "HLD": 1,
+      "W": 6,
+      "proj_SV": 21,
+      "proj_HLD": 1,
+      "proj_SVH": 22
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Westerfield",
+    "team": "RIV",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 175,
+    "positional_rank": {
+      "C": 9
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 71,
+      "HR": 13,
+      "RBI": 67,
+      "SB": 4,
+      "AVG": 0.267,
+      "OBP": 0.333
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jory Marchetti",
+    "team": "BAY",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 176,
+    "positional_rank": {
+      "SS": 17
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 68,
+      "HR": 12,
+      "RBI": 53,
+      "SB": 5,
+      "AVG": 0.252,
+      "OBP": 0.328
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kaito Wainscott",
+    "team": "LAN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 177,
+    "positional_rank": {
+      "SP": 52
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 119.7,
+      "GS": 22,
+      "K": 116,
+      "ERA": 4.13,
+      "WHIP": 1.29,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Kingfisher",
+    "team": "PRA",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 178,
+    "positional_rank": {
+      "RP": 22
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 59.3,
+      "GS": 0,
+      "K": 71,
+      "ERA": 2.54,
+      "WHIP": 1.0,
+      "SV": 2,
+      "HLD": 25,
+      "W": 3,
+      "proj_SV": 2,
+      "proj_HLD": 25,
+      "proj_SVH": 27
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Boone Figgins",
+    "team": "RIV",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 179,
+    "positional_rank": {
+      "OF": 40,
+      "CF": 14
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 58,
+      "HR": 13,
+      "RBI": 56,
+      "SB": 8,
+      "AVG": 0.268,
+      "OBP": 0.339
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Bramwell",
+    "team": "PIN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 180,
+    "positional_rank": {
+      "3B": 17
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 49,
+      "HR": 8,
+      "RBI": 43,
+      "SB": 35,
+      "AVG": 0.254,
+      "OBP": 0.324
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Silas Dandridge",
+    "team": "DEL",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 181,
+    "positional_rank": {
+      "RP": 23
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 54.9,
+      "GS": 0,
+      "K": 62,
+      "ERA": 3.0,
+      "WHIP": 1.18,
+      "SV": 26,
+      "HLD": 2,
+      "W": 4,
+      "proj_SV": 26,
+      "proj_HLD": 2,
+      "proj_SVH": 28
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Nakashiro",
+    "team": "CAP",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 182,
+    "positional_rank": {
+      "SP": 53
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 126.6,
+      "GS": 23,
+      "K": 119,
+      "ERA": 4.0,
+      "WHIP": 1.28,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.4,
+      "proj_QS": 9
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Longacre",
+    "team": "IRN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 183,
+    "positional_rank": {
+      "OF": 41,
+      "CF": 15
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 49,
+      "HR": 14,
+      "RBI": 53,
+      "SB": 9,
+      "AVG": 0.276,
+      "OBP": 0.345
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Nehemiah Carrizo",
+    "team": "HBR",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 184,
+    "positional_rank": {
+      "SS": 18
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 55,
+      "HR": 24,
+      "RBI": 65,
+      "SB": 0,
+      "AVG": 0.239,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kaito Birdsong",
+    "team": "NOR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 185,
+    "positional_rank": {
+      "OF": 42,
+      "LF": 15
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 61,
+      "HR": 11,
+      "RBI": 48,
+      "SB": 2,
+      "AVG": 0.27,
+      "OBP": 0.35
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Octavio Castellan",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 186,
+    "positional_rank": {
+      "RP": 24
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 61.0,
+      "GS": 0,
+      "K": 59,
+      "ERA": 3.9,
+      "WHIP": 1.2,
+      "SV": 20,
+      "HLD": 2,
+      "W": 5,
+      "proj_SV": 20,
+      "proj_HLD": 2,
+      "proj_SVH": 22
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Roman Yellowhammer",
+    "team": "RIV",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 187,
+    "positional_rank": {
+      "SP": 54
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 129.3,
+      "GS": 25,
+      "K": 120,
+      "ERA": 4.34,
+      "WHIP": 1.28,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ramiro Pennywhistle",
+    "team": "SUM",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 188,
+    "positional_rank": {
+      "3B": 18
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 63,
+      "HR": 15,
+      "RBI": 49,
+      "SB": 6,
+      "AVG": 0.278,
+      "OBP": 0.348
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ephraim Winterbourne",
+    "team": "HBR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 189,
+    "positional_rank": {
+      "SP": 55
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 131.8,
+      "GS": 27,
+      "K": 110,
+      "ERA": 4.37,
+      "WHIP": 1.31,
+      "SV": 0,
+      "HLD": 0,
+      "W": 9,
+      "QS_rate": 0.1,
+      "proj_QS": 3
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Felipe Kirkbride",
+    "team": "HBR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 190,
+    "positional_rank": {
+      "RP": 25
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 62.4,
+      "GS": 0,
+      "K": 58,
+      "ERA": 3.79,
+      "WHIP": 1.25,
+      "SV": 20,
+      "HLD": 0,
+      "W": 5,
+      "proj_SV": 20,
+      "proj_HLD": 0,
+      "proj_SVH": 20
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Niko Rosales-Ortiz",
+    "team": "SUM",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 191,
+    "positional_rank": {
+      "RF": 13,
+      "OF": 43
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 59,
+      "HR": 15,
+      "RBI": 50,
+      "SB": 11,
+      "AVG": 0.267,
+      "OBP": 0.349
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ignacio Calloway",
+    "team": "HBR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 192,
+    "positional_rank": {
+      "SP": 56
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 163.5,
+      "GS": 30,
+      "K": 136,
+      "ERA": 4.24,
+      "WHIP": 1.37,
+      "SV": 0,
+      "HLD": 0,
+      "W": 10,
+      "QS_rate": 0.2,
+      "proj_QS": 6
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rafael Quillfeather",
+    "team": "NOR",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 193,
+    "positional_rank": {
+      "2B": 16
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 56,
+      "HR": 12,
+      "RBI": 45,
+      "SB": 10,
+      "AVG": 0.244,
+      "OBP": 0.323
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Percy Cobblewood",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 194,
+    "positional_rank": {
+      "RP": 26
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 58.6,
+      "GS": 0,
+      "K": 63,
+      "ERA": 3.74,
+      "WHIP": 1.24,
+      "SV": 22,
+      "HLD": 3,
+      "W": 4,
+      "proj_SV": 22,
+      "proj_HLD": 3,
+      "proj_SVH": 25
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Millbrook",
+    "team": "LAN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 195,
+    "positional_rank": {
+      "RP": 27
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 56.4,
+      "GS": 0,
+      "K": 61,
+      "ERA": 3.56,
+      "WHIP": 1.19,
+      "SV": 19,
+      "HLD": 2,
+      "W": 4,
+      "proj_SV": 19,
+      "proj_HLD": 2,
+      "proj_SVH": 21
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Moises Balderas",
+    "team": "NOR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 196,
+    "positional_rank": {
+      "RP": 28
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 55.0,
+      "GS": 0,
+      "K": 61,
+      "ERA": 3.38,
+      "WHIP": 1.22,
+      "SV": 22,
+      "HLD": 2,
+      "W": 4,
+      "proj_SV": 22,
+      "proj_HLD": 2,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wendell Figgins",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 197,
+    "positional_rank": {
+      "SP": 57
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 117.0,
+      "GS": 20,
+      "K": 103,
+      "ERA": 4.18,
+      "WHIP": 1.31,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.4,
+      "proj_QS": 8
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Benicio Lindqvist",
+    "team": "MES",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 198,
+    "positional_rank": {
+      "1B": 14
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 63,
+      "HR": 18,
+      "RBI": 52,
+      "SB": 6,
+      "AVG": 0.262,
+      "OBP": 0.327
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Silverlake",
+    "team": "SUM",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 199,
+    "positional_rank": {
+      "RP": 29
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 58.6,
+      "GS": 0,
+      "K": 71,
+      "ERA": 2.93,
+      "WHIP": 1.06,
+      "SV": 3,
+      "HLD": 29,
+      "W": 4,
+      "proj_SV": 3,
+      "proj_HLD": 29,
+      "proj_SVH": 32
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Xavi Dovecote",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 200,
+    "positional_rank": {
+      "SP": 58
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 121.5,
+      "GS": 23,
+      "K": 112,
+      "ERA": 4.25,
+      "WHIP": 1.26,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Vance Redfern",
+    "team": "RIV",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 201,
+    "positional_rank": {
+      "C": 10
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 61,
+      "HR": 14,
+      "RBI": 51,
+      "SB": 8,
+      "AVG": 0.279,
+      "OBP": 0.353
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Santino Cobblewood",
+    "team": "NOR",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 202,
+    "positional_rank": {
+      "3B": 19
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 58,
+      "HR": 10,
+      "RBI": 43,
+      "SB": 25,
+      "AVG": 0.238,
+      "OBP": 0.311
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Soren Elderberry",
+    "team": "BAY",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 203,
+    "positional_rank": {
+      "2B": 17
+    },
+    "tier": 7,
+    "projected_stats": {
+      "R": 50,
+      "HR": 27,
+      "RBI": 42,
+      "SB": 2,
+      "AVG": 0.236,
+      "OBP": 0.3
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ira Kettleman",
+    "team": "CAP",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 204,
+    "positional_rank": {
+      "RP": 30
+    },
+    "tier": 7,
+    "projected_stats": {
+      "IP": 69.7,
+      "GS": 0,
+      "K": 74,
+      "ERA": 3.5,
+      "WHIP": 1.13,
+      "SV": 6,
+      "HLD": 19,
+      "W": 4,
+      "proj_SV": 6,
+      "proj_HLD": 19,
+      "proj_SVH": 25
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Orlando Starling",
+    "team": "RIV",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 205,
+    "positional_rank": {
+      "1B": 15
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 54,
+      "HR": 12,
+      "RBI": 52,
+      "SB": 7,
+      "AVG": 0.273,
+      "OBP": 0.352
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Fairweather",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 206,
+    "positional_rank": {
+      "SP": 59
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 128.6,
+      "GS": 23,
+      "K": 110,
+      "ERA": 4.77,
+      "WHIP": 1.35,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Birdsong",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 207,
+    "positional_rank": {
+      "SP": 60
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 127.9,
+      "GS": 24,
+      "K": 119,
+      "ERA": 4.66,
+      "WHIP": 1.35,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gustavo Escarra",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 208,
+    "positional_rank": {
+      "SP": 61
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 123.2,
+      "GS": 23,
+      "K": 104,
+      "ERA": 4.29,
+      "WHIP": 1.31,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Felipe Merriweather",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 209,
+    "positional_rank": {
+      "RP": 31
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 61.2,
+      "GS": 0,
+      "K": 82,
+      "ERA": 3.41,
+      "WHIP": 1.12,
+      "SV": 6,
+      "HLD": 23,
+      "W": 3,
+      "proj_SV": 6,
+      "proj_HLD": 23,
+      "proj_SVH": 29
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tadeo Cresswell",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 210,
+    "positional_rank": {
+      "SP": 62
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 128.8,
+      "GS": 24,
+      "K": 107,
+      "ERA": 4.57,
+      "WHIP": 1.35,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rafael Balderas",
+    "team": "RIV",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 211,
+    "positional_rank": {
+      "SS": 19
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 52,
+      "HR": 11,
+      "RBI": 34,
+      "SB": 1,
+      "AVG": 0.282,
+      "OBP": 0.348
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ruben Quintrell",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 212,
+    "positional_rank": {
+      "RP": 32
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 58.1,
+      "GS": 0,
+      "K": 78,
+      "ERA": 2.75,
+      "WHIP": 1.08,
+      "SV": 2,
+      "HLD": 26,
+      "W": 2,
+      "proj_SV": 2,
+      "proj_HLD": 26,
+      "proj_SVH": 28
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Leandro Stonebridge",
+    "team": "LAN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 213,
+    "positional_rank": {
+      "SS": 20
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 53,
+      "HR": 8,
+      "RBI": 43,
+      "SB": 11,
+      "AVG": 0.258,
+      "OBP": 0.332
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Roman Thackeray",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 214,
+    "positional_rank": {
+      "SP": 63
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 108.8,
+      "GS": 19,
+      "K": 90,
+      "ERA": 4.36,
+      "WHIP": 1.29,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.4,
+      "proj_QS": 8
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Escarra",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 215,
+    "positional_rank": {
+      "SP": 64
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 126.9,
+      "GS": 23,
+      "K": 115,
+      "ERA": 4.59,
+      "WHIP": 1.29,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Olin Yarborough",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 216,
+    "positional_rank": {
+      "RP": 33
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 58.1,
+      "GS": 0,
+      "K": 67,
+      "ERA": 3.08,
+      "WHIP": 1.16,
+      "SV": 4,
+      "HLD": 14,
+      "W": 4,
+      "proj_SV": 4,
+      "proj_HLD": 14,
+      "proj_SVH": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Reuben Garrison",
+    "team": "PRA",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 217,
+    "positional_rank": {
+      "RP": 34
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 50.0,
+      "GS": 0,
+      "K": 61,
+      "ERA": 2.72,
+      "WHIP": 1.06,
+      "SV": 1,
+      "HLD": 20,
+      "W": 2,
+      "proj_SV": 1,
+      "proj_HLD": 20,
+      "proj_SVH": 21
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Reuben Escarra",
+    "team": "BAY",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 218,
+    "positional_rank": {
+      "RP": 35
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 60.2,
+      "GS": 0,
+      "K": 73,
+      "ERA": 3.05,
+      "WHIP": 1.16,
+      "SV": 4,
+      "HLD": 19,
+      "W": 3,
+      "proj_SV": 4,
+      "proj_HLD": 19,
+      "proj_SVH": 23
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Silas Kingfisher",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 219,
+    "positional_rank": {
+      "C": 11
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 63,
+      "HR": 16,
+      "RBI": 52,
+      "SB": 7,
+      "AVG": 0.268,
+      "OBP": 0.351
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Halloway",
+    "team": "HBR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 220,
+    "positional_rank": {
+      "SP": 65
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 140.9,
+      "GS": 26,
+      "K": 116,
+      "ERA": 4.78,
+      "WHIP": 1.33,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gustavo Lockridge",
+    "team": "SUM",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 221,
+    "positional_rank": {
+      "3B": 20
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 54,
+      "HR": 10,
+      "RBI": 49,
+      "SB": 7,
+      "AVG": 0.269,
+      "OBP": 0.342
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Joaquin Fairweather",
+    "team": "CAP",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 222,
+    "positional_rank": {
+      "SS": 21
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 48,
+      "HR": 7,
+      "RBI": 36,
+      "SB": 15,
+      "AVG": 0.264,
+      "OBP": 0.328
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Emeka Kingfisher",
+    "team": "SUM",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 223,
+    "positional_rank": {
+      "C": 12
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 61,
+      "HR": 11,
+      "RBI": 46,
+      "SB": 7,
+      "AVG": 0.287,
+      "OBP": 0.363
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fletcher Lamplighter",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 224,
+    "positional_rank": {
+      "SP": 66
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 136.2,
+      "GS": 24,
+      "K": 115,
+      "ERA": 4.68,
+      "WHIP": 1.32,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Lindqvist",
+    "team": "DEL",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 225,
+    "positional_rank": {
+      "RP": 36
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 58.6,
+      "GS": 0,
+      "K": 59,
+      "ERA": 3.92,
+      "WHIP": 1.24,
+      "SV": 16,
+      "HLD": 1,
+      "W": 4,
+      "proj_SV": 16,
+      "proj_HLD": 1,
+      "proj_SVH": 17
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dashiell Starling",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 226,
+    "positional_rank": {
+      "SP": 67
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 124.5,
+      "GS": 24,
+      "K": 118,
+      "ERA": 4.6,
+      "WHIP": 1.34,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Eamon Pennywhistle",
+    "team": "IRN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 227,
+    "positional_rank": {
+      "2B": 18
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 46,
+      "HR": 9,
+      "RBI": 32,
+      "SB": 12,
+      "AVG": 0.243,
+      "OBP": 0.312
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kenji Galbreath",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 228,
+    "positional_rank": {
+      "SP": 68
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 121.1,
+      "GS": 23,
+      "K": 111,
+      "ERA": 4.62,
+      "WHIP": 1.35,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Galbreath",
+    "team": "DEL",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 229,
+    "positional_rank": {
+      "RP": 37
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 49.4,
+      "GS": 0,
+      "K": 57,
+      "ERA": 3.22,
+      "WHIP": 1.21,
+      "SV": 3,
+      "HLD": 15,
+      "W": 5,
+      "proj_SV": 3,
+      "proj_HLD": 15,
+      "proj_SVH": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ephraim Whitlock",
+    "team": "LAN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 230,
+    "positional_rank": {
+      "OF": 44,
+      "LF": 16
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 57,
+      "HR": 15,
+      "RBI": 42,
+      "SB": 9,
+      "AVG": 0.252,
+      "OBP": 0.34
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Rosales-Ortiz",
+    "team": "HBR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 231,
+    "positional_rank": {
+      "RP": 38
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 53.2,
+      "GS": 0,
+      "K": 53,
+      "ERA": 3.9,
+      "WHIP": 1.18,
+      "SV": 22,
+      "HLD": 2,
+      "W": 3,
+      "proj_SV": 22,
+      "proj_HLD": 2,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Caspian Shackleford",
+    "team": "MES",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 232,
+    "positional_rank": {
+      "RP": 39
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 62.1,
+      "GS": 0,
+      "K": 77,
+      "ERA": 3.03,
+      "WHIP": 1.17,
+      "SV": 1,
+      "HLD": 17,
+      "W": 6,
+      "proj_SV": 1,
+      "proj_HLD": 17,
+      "proj_SVH": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Joaquin Quintrell",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 233,
+    "positional_rank": {
+      "SP": 69
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 109.7,
+      "GS": 20,
+      "K": 93,
+      "ERA": 4.64,
+      "WHIP": 1.34,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ulises Tamarack",
+    "team": "RIV",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 234,
+    "positional_rank": {
+      "SP": 70
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 116.0,
+      "GS": 22,
+      "K": 101,
+      "ERA": 4.64,
+      "WHIP": 1.33,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Octavio Nightingale",
+    "team": "SUM",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 235,
+    "positional_rank": {
+      "RP": 40
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 56.0,
+      "GS": 0,
+      "K": 47,
+      "ERA": 4.11,
+      "WHIP": 1.24,
+      "SV": 21,
+      "HLD": 4,
+      "W": 4,
+      "proj_SV": 21,
+      "proj_HLD": 4,
+      "proj_SVH": 25
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fletcher Larkspur",
+    "team": "HBR",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 236,
+    "positional_rank": {
+      "1B": 16
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 60,
+      "HR": 15,
+      "RBI": 67,
+      "SB": 13,
+      "AVG": 0.241,
+      "OBP": 0.321
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ignacio Fennimore",
+    "team": "LAN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 237,
+    "positional_rank": {
+      "RP": 41
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 62.4,
+      "GS": 0,
+      "K": 67,
+      "ERA": 3.47,
+      "WHIP": 1.21,
+      "SV": 2,
+      "HLD": 17,
+      "W": 5,
+      "proj_SV": 2,
+      "proj_HLD": 17,
+      "proj_SVH": 19
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Rutherglen",
+    "team": "IRN",
+    "positions": [
+      "2B",
+      "3B"
+    ],
+    "overall_rank": 238,
+    "positional_rank": {
+      "2B": 19,
+      "3B": 21
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 54,
+      "HR": 10,
+      "RBI": 45,
+      "SB": 4,
+      "AVG": 0.257,
+      "OBP": 0.332
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Ravenscroft",
+    "team": "LAN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 239,
+    "positional_rank": {
+      "2B": 20
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 46,
+      "HR": 9,
+      "RBI": 39,
+      "SB": 3,
+      "AVG": 0.266,
+      "OBP": 0.327
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Moises Barrowclough",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 240,
+    "positional_rank": {
+      "RP": 42
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 58.4,
+      "GS": 0,
+      "K": 59,
+      "ERA": 3.84,
+      "WHIP": 1.22,
+      "SV": 4,
+      "HLD": 19,
+      "W": 4,
+      "proj_SV": 4,
+      "proj_HLD": 19,
+      "proj_SVH": 23
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Greenhalgh",
+    "team": "IRN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 241,
+    "positional_rank": {
+      "RP": 43
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 59.5,
+      "GS": 0,
+      "K": 60,
+      "ERA": 3.24,
+      "WHIP": 1.21,
+      "SV": 2,
+      "HLD": 10,
+      "W": 4,
+      "proj_SV": 2,
+      "proj_HLD": 10,
+      "proj_SVH": 12
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Xavi Kettleman",
+    "team": "PRA",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 242,
+    "positional_rank": {
+      "1B": 17
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 54,
+      "HR": 13,
+      "RBI": 43,
+      "SB": 8,
+      "AVG": 0.256,
+      "OBP": 0.316
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Sundberg",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 243,
+    "positional_rank": {
+      "SP": 71
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 123.7,
+      "GS": 23,
+      "K": 99,
+      "ERA": 4.62,
+      "WHIP": 1.38,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Palomares",
+    "team": "HBR",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 244,
+    "positional_rank": {
+      "RF": 14,
+      "OF": 45
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 73,
+      "HR": 19,
+      "RBI": 59,
+      "SB": 4,
+      "AVG": 0.243,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Eamon Bexley",
+    "team": "DEL",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 245,
+    "positional_rank": {
+      "SS": 22
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 39,
+      "HR": 3,
+      "RBI": 32,
+      "SB": 19,
+      "AVG": 0.25,
+      "OBP": 0.315
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Quentin Lindqvist",
+    "team": "CAP",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 246,
+    "positional_rank": {
+      "OF": 46,
+      "CF": 16
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 56,
+      "HR": 28,
+      "RBI": 63,
+      "SB": 3,
+      "AVG": 0.223,
+      "OBP": 0.297
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Bramwell",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 247,
+    "positional_rank": {
+      "RP": 44
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 64.7,
+      "GS": 0,
+      "K": 67,
+      "ERA": 3.66,
+      "WHIP": 1.29,
+      "SV": 4,
+      "HLD": 16,
+      "W": 4,
+      "proj_SV": 4,
+      "proj_HLD": 16,
+      "proj_SVH": 20
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cedric Merriweather",
+    "team": "DEL",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 248,
+    "positional_rank": {
+      "RF": 15,
+      "OF": 47
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 50,
+      "HR": 16,
+      "RBI": 45,
+      "SB": 4,
+      "AVG": 0.24,
+      "OBP": 0.311
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Kingfisher",
+    "team": "RIV",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 249,
+    "positional_rank": {
+      "RP": 45
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 71.6,
+      "GS": 0,
+      "K": 69,
+      "ERA": 4.09,
+      "WHIP": 1.29,
+      "SV": 21,
+      "HLD": 3,
+      "W": 3,
+      "proj_SV": 21,
+      "proj_HLD": 3,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Barrowclough",
+    "team": "NOR",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 250,
+    "positional_rank": {
+      "SS": 23
+    },
+    "tier": 8,
+    "projected_stats": {
+      "R": 47,
+      "HR": 10,
+      "RBI": 34,
+      "SB": 5,
+      "AVG": 0.253,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Pennywhistle",
+    "team": "BAY",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 251,
+    "positional_rank": {
+      "SP": 72
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 122.7,
+      "GS": 22,
+      "K": 107,
+      "ERA": 4.61,
+      "WHIP": 1.38,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Teo Zambrana",
+    "team": "PRA",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 252,
+    "positional_rank": {
+      "SP": 73
+    },
+    "tier": 8,
+    "projected_stats": {
+      "IP": 117.4,
+      "GS": 21,
+      "K": 99,
+      "ERA": 4.72,
+      "WHIP": 1.38,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ulises Arrowood",
+    "team": "LAN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 253,
+    "positional_rank": {
+      "SS": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 45,
+      "HR": 9,
+      "RBI": 40,
+      "SB": 3,
+      "AVG": 0.256,
+      "OBP": 0.332
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wendell Waverly",
+    "team": "PIN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 254,
+    "positional_rank": {
+      "RP": 46
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 67.7,
+      "GS": 0,
+      "K": 72,
+      "ERA": 3.76,
+      "WHIP": 1.27,
+      "SV": 3,
+      "HLD": 17,
+      "W": 3,
+      "proj_SV": 3,
+      "proj_HLD": 17,
+      "proj_SVH": 20
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Paxton Castellan",
+    "team": "BAY",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 255,
+    "positional_rank": {
+      "SS": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 6,
+      "RBI": 36,
+      "SB": 13,
+      "AVG": 0.237,
+      "OBP": 0.292
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jory Ibarrola",
+    "team": "HBR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 256,
+    "positional_rank": {
+      "OF": 48,
+      "CF": 17
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 7,
+      "RBI": 34,
+      "SB": 18,
+      "AVG": 0.248,
+      "OBP": 0.318
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Olin Eastlake",
+    "team": "SUM",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 257,
+    "positional_rank": {
+      "2B": 21
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 48,
+      "HR": 4,
+      "RBI": 34,
+      "SB": 5,
+      "AVG": 0.267,
+      "OBP": 0.339
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Zambrana",
+    "team": "SUM",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 258,
+    "positional_rank": {
+      "RF": 16,
+      "OF": 49
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 64,
+      "HR": 21,
+      "RBI": 63,
+      "SB": 5,
+      "AVG": 0.226,
+      "OBP": 0.299
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Reuben Shackleford",
+    "team": "NOR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 259,
+    "positional_rank": {
+      "SP": 74
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 120.0,
+      "GS": 23,
+      "K": 111,
+      "ERA": 4.67,
+      "WHIP": 1.34,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Bonaventura",
+    "team": "MES",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 260,
+    "positional_rank": {
+      "C": 13
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 50,
+      "HR": 11,
+      "RBI": 38,
+      "SB": 12,
+      "AVG": 0.273,
+      "OBP": 0.342
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gustavo Somerfield",
+    "team": "DEL",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 261,
+    "positional_rank": {
+      "RP": 47
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 58.6,
+      "GS": 0,
+      "K": 62,
+      "ERA": 3.94,
+      "WHIP": 1.2,
+      "SV": 0,
+      "HLD": 16,
+      "W": 3,
+      "proj_SV": 0,
+      "proj_HLD": 16,
+      "proj_SVH": 16
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Milo Merriweather",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 262,
+    "positional_rank": {
+      "SP": 75
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 110.7,
+      "GS": 21,
+      "K": 84,
+      "ERA": 4.63,
+      "WHIP": 1.36,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Linus Zambrana",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 263,
+    "positional_rank": {
+      "SP": 76
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 126.1,
+      "GS": 23,
+      "K": 101,
+      "ERA": 4.51,
+      "WHIP": 1.39,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Barrowclough",
+    "team": "LAN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 264,
+    "positional_rank": {
+      "RP": 48
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 57.4,
+      "GS": 0,
+      "K": 70,
+      "ERA": 3.44,
+      "WHIP": 1.21,
+      "SV": 2,
+      "HLD": 22,
+      "W": 4,
+      "proj_SV": 2,
+      "proj_HLD": 22,
+      "proj_SVH": 24
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tadeo Kirkbride",
+    "team": "DEL",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 265,
+    "positional_rank": {
+      "SP": 77
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 114.3,
+      "GS": 21,
+      "K": 96,
+      "ERA": 4.57,
+      "WHIP": 1.41,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Desmond Rookwood",
+    "team": "HBR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 266,
+    "positional_rank": {
+      "OF": 50,
+      "LF": 17
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 49,
+      "HR": 12,
+      "RBI": 47,
+      "SB": 7,
+      "AVG": 0.24,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Octavio Yarborough",
+    "team": "DEL",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 267,
+    "positional_rank": {
+      "RF": 17,
+      "OF": 51
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 40,
+      "HR": 9,
+      "RBI": 39,
+      "SB": 14,
+      "AVG": 0.25,
+      "OBP": 0.323
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wendell Delacourt",
+    "team": "LAN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 268,
+    "positional_rank": {
+      "SS": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 47,
+      "HR": 6,
+      "RBI": 36,
+      "SB": 12,
+      "AVG": 0.234,
+      "OBP": 0.312
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tobias Merriweather",
+    "team": "MES",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 269,
+    "positional_rank": {
+      "RP": 49
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 52.8,
+      "GS": 0,
+      "K": 54,
+      "ERA": 4.23,
+      "WHIP": 1.27,
+      "SV": 3,
+      "HLD": 15,
+      "W": 5,
+      "proj_SV": 3,
+      "proj_HLD": 15,
+      "proj_SVH": 18
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Leandro Yarborough",
+    "team": "MES",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 270,
+    "positional_rank": {
+      "SS": 27
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 52,
+      "HR": 21,
+      "RBI": 47,
+      "SB": 3,
+      "AVG": 0.228,
+      "OBP": 0.31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Alton Moonan",
+    "team": "RIV",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 271,
+    "positional_rank": {
+      "SP": 78
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 127.9,
+      "GS": 24,
+      "K": 110,
+      "ERA": 4.84,
+      "WHIP": 1.38,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Banning",
+    "team": "MES",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 272,
+    "positional_rank": {
+      "RP": 50
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 58.0,
+      "GS": 0,
+      "K": 68,
+      "ERA": 3.58,
+      "WHIP": 1.28,
+      "SV": 2,
+      "HLD": 13,
+      "W": 5,
+      "proj_SV": 2,
+      "proj_HLD": 13,
+      "proj_SVH": 15
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Idris Westerfield",
+    "team": "PRA",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 273,
+    "positional_rank": {
+      "RP": 51
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 60.9,
+      "GS": 0,
+      "K": 70,
+      "ERA": 3.4,
+      "WHIP": 1.24,
+      "SV": 2,
+      "HLD": 17,
+      "W": 3,
+      "proj_SV": 2,
+      "proj_HLD": 17,
+      "proj_SVH": 19
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Milo Blackthorn",
+    "team": "HBR",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 274,
+    "positional_rank": {
+      "SP": 79
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 116.4,
+      "GS": 22,
+      "K": 94,
+      "ERA": 4.74,
+      "WHIP": 1.39,
+      "SV": 0,
+      "HLD": 0,
+      "W": 8,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Bastian Thistlewood",
+    "team": "PIN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 275,
+    "positional_rank": {
+      "SP": 80
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 122.7,
+      "GS": 23,
+      "K": 93,
+      "ERA": 4.98,
+      "WHIP": 1.38,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Thackeray",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 276,
+    "positional_rank": {
+      "SP": 81
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 120.9,
+      "GS": 24,
+      "K": 104,
+      "ERA": 4.64,
+      "WHIP": 1.44,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Bexley",
+    "team": "SUM",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 277,
+    "positional_rank": {
+      "SP": 82
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 137.1,
+      "GS": 24,
+      "K": 111,
+      "ERA": 4.69,
+      "WHIP": 1.35,
+      "SV": 0,
+      "HLD": 0,
+      "W": 7,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Maxim Montclair",
+    "team": "BAY",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 278,
+    "positional_rank": {
+      "3B": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 49,
+      "HR": 16,
+      "RBI": 47,
+      "SB": 7,
+      "AVG": 0.236,
+      "OBP": 0.316
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Greenhalgh",
+    "team": "RIV",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 279,
+    "positional_rank": {
+      "SS": 28
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 44,
+      "HR": 9,
+      "RBI": 36,
+      "SB": 3,
+      "AVG": 0.262,
+      "OBP": 0.324
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Reuben Larkspur",
+    "team": "LAN",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 280,
+    "positional_rank": {
+      "1B": 18
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 55,
+      "HR": 21,
+      "RBI": 42,
+      "SB": 3,
+      "AVG": 0.235,
+      "OBP": 0.313
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Xavi Huckaby",
+    "team": "DEL",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 281,
+    "positional_rank": {
+      "OF": 52,
+      "LF": 18
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 44,
+      "HR": 8,
+      "RBI": 35,
+      "SB": 15,
+      "AVG": 0.24,
+      "OBP": 0.309
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Bastian Fairweather",
+    "team": "IRN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 282,
+    "positional_rank": {
+      "RF": 18,
+      "OF": 53
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 43,
+      "HR": 4,
+      "RBI": 34,
+      "SB": 11,
+      "AVG": 0.249,
+      "OBP": 0.32
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Octavio Fennimore",
+    "team": "IRN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 283,
+    "positional_rank": {
+      "OF": 54,
+      "CF": 18
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 44,
+      "HR": 20,
+      "RBI": 44,
+      "SB": 4,
+      "AVG": 0.23,
+      "OBP": 0.301
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Milo Quintrell",
+    "team": "IRN",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 284,
+    "positional_rank": {
+      "RP": 52
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 64.2,
+      "GS": 0,
+      "K": 69,
+      "ERA": 3.82,
+      "WHIP": 1.21,
+      "SV": 2,
+      "HLD": 12,
+      "W": 3,
+      "proj_SV": 2,
+      "proj_HLD": 12,
+      "proj_SVH": 14
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Hollister",
+    "team": "RIV",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 285,
+    "positional_rank": {
+      "OF": 55,
+      "CF": 19
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 44,
+      "HR": 19,
+      "RBI": 42,
+      "SB": 0,
+      "AVG": 0.236,
+      "OBP": 0.315
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Marchetti",
+    "team": "MES",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 286,
+    "positional_rank": {
+      "SP": 83
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 123.3,
+      "GS": 22,
+      "K": 104,
+      "ERA": 4.82,
+      "WHIP": 1.4,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 4
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tobias Alderete",
+    "team": "LAN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 287,
+    "positional_rank": {
+      "2B": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 43,
+      "HR": 13,
+      "RBI": 39,
+      "SB": 4,
+      "AVG": 0.231,
+      "OBP": 0.308
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Santino Oleander",
+    "team": "DEL",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 288,
+    "positional_rank": {
+      "2B": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 32,
+      "HR": 4,
+      "RBI": 29,
+      "SB": 0,
+      "AVG": 0.274,
+      "OBP": 0.336
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Oscar Merriweather",
+    "team": "HBR",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 289,
+    "positional_rank": {
+      "RF": 19,
+      "OF": 56
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 42,
+      "HR": 6,
+      "RBI": 30,
+      "SB": 7,
+      "AVG": 0.244,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Calder Oakenfold",
+    "team": "NOR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 290,
+    "positional_rank": {
+      "RP": 53
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 54.6,
+      "GS": 0,
+      "K": 57,
+      "ERA": 3.43,
+      "WHIP": 1.24,
+      "SV": 3,
+      "HLD": 17,
+      "W": 2,
+      "proj_SV": 3,
+      "proj_HLD": 17,
+      "proj_SVH": 20
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Oleander",
+    "team": "NOR",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 291,
+    "positional_rank": {
+      "1B": 19
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 52,
+      "HR": 17,
+      "RBI": 52,
+      "SB": 4,
+      "AVG": 0.228,
+      "OBP": 0.295
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Milo Waverly",
+    "team": "IRN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 292,
+    "positional_rank": {
+      "OF": 57,
+      "CF": 20
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 8,
+      "RBI": 25,
+      "SB": 22,
+      "AVG": 0.232,
+      "OBP": 0.305
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Jory Carrizo",
+    "team": "RIV",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 293,
+    "positional_rank": {
+      "OF": 58,
+      "LF": 19
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 39,
+      "HR": 11,
+      "RBI": 36,
+      "SB": 1,
+      "AVG": 0.268,
+      "OBP": 0.349
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Oscar Starling",
+    "team": "PIN",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 294,
+    "positional_rank": {
+      "C": 14
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 48,
+      "HR": 6,
+      "RBI": 34,
+      "SB": 17,
+      "AVG": 0.241,
+      "OBP": 0.301
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Boone Lamplighter",
+    "team": "HBR",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 295,
+    "positional_rank": {
+      "OF": 59,
+      "LF": 20
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 33,
+      "HR": 6,
+      "RBI": 37,
+      "SB": 13,
+      "AVG": 0.241,
+      "OBP": 0.306
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fabian Banning",
+    "team": "LAN",
+    "positions": [
+      "SP"
+    ],
+    "overall_rank": 296,
+    "positional_rank": {
+      "SP": 84
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 127.7,
+      "GS": 24,
+      "K": 101,
+      "ERA": 5.04,
+      "WHIP": 1.36,
+      "SV": 0,
+      "HLD": 0,
+      "W": 6,
+      "QS_rate": 0.2,
+      "proj_QS": 5
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Milo Pemberton",
+    "team": "PRA",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 297,
+    "positional_rank": {
+      "OF": 60,
+      "CF": 21
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 47,
+      "HR": 7,
+      "RBI": 31,
+      "SB": 6,
+      "AVG": 0.247,
+      "OBP": 0.329
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Delacourt",
+    "team": "HBR",
+    "positions": [
+      "RP"
+    ],
+    "overall_rank": 298,
+    "positional_rank": {
+      "RP": 54
+    },
+    "tier": 9,
+    "projected_stats": {
+      "IP": 52.7,
+      "GS": 0,
+      "K": 53,
+      "ERA": 4.01,
+      "WHIP": 1.29,
+      "SV": 3,
+      "HLD": 18,
+      "W": 3,
+      "proj_SV": 3,
+      "proj_HLD": 18,
+      "proj_SVH": 21
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tobias Amberley",
+    "team": "PIN",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 299,
+    "positional_rank": {
+      "OF": 61,
+      "CF": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 48,
+      "HR": 8,
+      "RBI": 29,
+      "SB": 5,
+      "AVG": 0.234,
+      "OBP": 0.289
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Aurelio Halloway",
+    "team": "MES",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 300,
+    "positional_rank": {
+      "RF": 20,
+      "OF": 62
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 35,
+      "HR": 9,
+      "RBI": 27,
+      "SB": 16,
+      "AVG": 0.25,
+      "OBP": 0.317
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Quentin Okonjo",
+    "team": "RIV",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 301,
+    "positional_rank": {
+      "RF": 21,
+      "OF": 63
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 36,
+      "HR": 7,
+      "RBI": 32,
+      "SB": 4,
+      "AVG": 0.248,
+      "OBP": 0.318
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Bellweather",
+    "team": "PIN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 302,
+    "positional_rank": {
+      "3B": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 45,
+      "HR": 14,
+      "RBI": 38,
+      "SB": 3,
+      "AVG": 0.233,
+      "OBP": 0.294
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Foxworth",
+    "team": "IRN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 303,
+    "positional_rank": {
+      "3B": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 48,
+      "HR": 9,
+      "RBI": 45,
+      "SB": 2,
+      "AVG": 0.252,
+      "OBP": 0.309
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Alton Amberley",
+    "team": "IRN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 304,
+    "positional_rank": {
+      "SS": 29
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 7,
+      "RBI": 30,
+      "SB": 3,
+      "AVG": 0.242,
+      "OBP": 0.327
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rufus Fairweather",
+    "team": "PIN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 305,
+    "positional_rank": {
+      "OF": 64,
+      "LF": 21
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 38,
+      "HR": 14,
+      "RBI": 33,
+      "SB": 1,
+      "AVG": 0.234,
+      "OBP": 0.311
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Asa Sagebrush",
+    "team": "HBR",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 306,
+    "positional_rank": {
+      "RF": 22,
+      "OF": 65
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 11,
+      "RBI": 36,
+      "SB": 5,
+      "AVG": 0.229,
+      "OBP": 0.306
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Dandridge",
+    "team": "LAN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 307,
+    "positional_rank": {
+      "RF": 23,
+      "OF": 66
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 9,
+      "RBI": 34,
+      "SB": 8,
+      "AVG": 0.253,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Thaddeus Somerfield",
+    "team": "PRA",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 308,
+    "positional_rank": {
+      "RF": 24,
+      "OF": 67
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 40,
+      "HR": 6,
+      "RBI": 23,
+      "SB": 10,
+      "AVG": 0.252,
+      "OBP": 0.311
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Felipe Bramwell",
+    "team": "PRA",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 309,
+    "positional_rank": {
+      "OF": 68,
+      "LF": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 35,
+      "HR": 9,
+      "RBI": 30,
+      "SB": 8,
+      "AVG": 0.237,
+      "OBP": 0.311
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rafael Foxworth",
+    "team": "SUM",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 310,
+    "positional_rank": {
+      "1B": 20
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 41,
+      "HR": 11,
+      "RBI": 37,
+      "SB": 9,
+      "AVG": 0.243,
+      "OBP": 0.309
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Kofi Blackthorn",
+    "team": "RIV",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 311,
+    "positional_rank": {
+      "OF": 69,
+      "CF": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 45,
+      "HR": 12,
+      "RBI": 37,
+      "SB": 2,
+      "AVG": 0.225,
+      "OBP": 0.294
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Beckett Eastlake",
+    "team": "RIV",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 312,
+    "positional_rank": {
+      "C": 15
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 42,
+      "HR": 7,
+      "RBI": 36,
+      "SB": 14,
+      "AVG": 0.244,
+      "OBP": 0.324
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Moises Carrizo",
+    "team": "MES",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 313,
+    "positional_rank": {
+      "C": 16
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 55,
+      "HR": 7,
+      "RBI": 37,
+      "SB": 9,
+      "AVG": 0.248,
+      "OBP": 0.317
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Calder Pemberton",
+    "team": "SUM",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 314,
+    "positional_rank": {
+      "1B": 21
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 39,
+      "HR": 8,
+      "RBI": 32,
+      "SB": 5,
+      "AVG": 0.261,
+      "OBP": 0.332
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Alderete",
+    "team": "DEL",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 315,
+    "positional_rank": {
+      "C": 17
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 60,
+      "HR": 12,
+      "RBI": 44,
+      "SB": 6,
+      "AVG": 0.234,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Tobias Montclair",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 316,
+    "positional_rank": {
+      "C": 18
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 42,
+      "HR": 6,
+      "RBI": 27,
+      "SB": 22,
+      "AVG": 0.23,
+      "OBP": 0.295
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Esteban Castellan",
+    "team": "BAY",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 317,
+    "positional_rank": {
+      "RF": 25,
+      "OF": 70
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 14,
+      "RBI": 43,
+      "SB": 4,
+      "AVG": 0.229,
+      "OBP": 0.299
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Mateus Wainscott",
+    "team": "NOR",
+    "positions": [
+      "SS",
+      "2B"
+    ],
+    "overall_rank": 318,
+    "positional_rank": {
+      "SS": 30,
+      "2B": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 7,
+      "RBI": 22,
+      "SB": 7,
+      "AVG": 0.233,
+      "OBP": 0.284
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Isherwood",
+    "team": "DEL",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 319,
+    "positional_rank": {
+      "1B": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 35,
+      "HR": 4,
+      "RBI": 32,
+      "SB": 11,
+      "AVG": 0.24,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Beckett Somerfield",
+    "team": "PRA",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 320,
+    "positional_rank": {
+      "OF": 71,
+      "CF": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 36,
+      "HR": 11,
+      "RBI": 35,
+      "SB": 0,
+      "AVG": 0.227,
+      "OBP": 0.302
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Fairweather",
+    "team": "CAP",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 321,
+    "positional_rank": {
+      "3B": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 42,
+      "HR": 10,
+      "RBI": 30,
+      "SB": 0,
+      "AVG": 0.252,
+      "OBP": 0.312
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Felipe Bellweather",
+    "team": "IRN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 322,
+    "positional_rank": {
+      "OF": 72,
+      "LF": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 43,
+      "HR": 9,
+      "RBI": 37,
+      "SB": 3,
+      "AVG": 0.236,
+      "OBP": 0.286
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lachlan Somerfield",
+    "team": "MES",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 323,
+    "positional_rank": {
+      "C": 19
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 46,
+      "HR": 7,
+      "RBI": 45,
+      "SB": 3,
+      "AVG": 0.252,
+      "OBP": 0.323
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hal Palomares",
+    "team": "CAP",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 324,
+    "positional_rank": {
+      "OF": 73,
+      "LF": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 41,
+      "HR": 11,
+      "RBI": 43,
+      "SB": 1,
+      "AVG": 0.233,
+      "OBP": 0.302
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Marchetti",
+    "team": "CAP",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 325,
+    "positional_rank": {
+      "1B": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 39,
+      "HR": 7,
+      "RBI": 42,
+      "SB": 0,
+      "AVG": 0.246,
+      "OBP": 0.304
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Davor Shackleford",
+    "team": "LAN",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 326,
+    "positional_rank": {
+      "2B": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 40,
+      "HR": 10,
+      "RBI": 29,
+      "SB": 1,
+      "AVG": 0.217,
+      "OBP": 0.282
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Maxim Stonebridge",
+    "team": "PIN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 327,
+    "positional_rank": {
+      "SS": 31
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 32,
+      "HR": 4,
+      "RBI": 23,
+      "SB": 4,
+      "AVG": 0.248,
+      "OBP": 0.323
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dov Birdsong",
+    "team": "PIN",
+    "positions": [
+      "SS"
+    ],
+    "overall_rank": 328,
+    "positional_rank": {
+      "SS": 32
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 34,
+      "HR": 5,
+      "RBI": 27,
+      "SB": 9,
+      "AVG": 0.245,
+      "OBP": 0.312
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Otis Hawksmoor",
+    "team": "LAN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 329,
+    "positional_rank": {
+      "3B": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 37,
+      "HR": 8,
+      "RBI": 29,
+      "SB": 8,
+      "AVG": 0.245,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Rosales-Ortiz",
+    "team": "PRA",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 330,
+    "positional_rank": {
+      "C": 20
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 51,
+      "HR": 8,
+      "RBI": 36,
+      "SB": 0,
+      "AVG": 0.261,
+      "OBP": 0.336
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Somerfield",
+    "team": "HBR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 331,
+    "positional_rank": {
+      "OF": 74,
+      "CF": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 35,
+      "HR": 7,
+      "RBI": 31,
+      "SB": 3,
+      "AVG": 0.245,
+      "OBP": 0.316
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Haruto Hollister",
+    "team": "MES",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 332,
+    "positional_rank": {
+      "2B": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 36,
+      "HR": 9,
+      "RBI": 28,
+      "SB": 3,
+      "AVG": 0.224,
+      "OBP": 0.298
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lachlan Escarra",
+    "team": "MES",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 333,
+    "positional_rank": {
+      "OF": 75,
+      "CF": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 35,
+      "HR": 13,
+      "RBI": 29,
+      "SB": 4,
+      "AVG": 0.23,
+      "OBP": 0.303
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ignacio Stonebridge",
+    "team": "DEL",
+    "positions": [
+      "1B",
+      "2B"
+    ],
+    "overall_rank": 334,
+    "positional_rank": {
+      "2B": 27,
+      "1B": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 43,
+      "HR": 6,
+      "RBI": 32,
+      "SB": 0,
+      "AVG": 0.253,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Quintrell",
+    "team": "CAP",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 335,
+    "positional_rank": {
+      "OF": 76,
+      "LF": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 37,
+      "HR": 8,
+      "RBI": 30,
+      "SB": 0,
+      "AVG": 0.237,
+      "OBP": 0.302
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Thackeray",
+    "team": "NOR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 336,
+    "positional_rank": {
+      "OF": 77,
+      "CF": 27
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 39,
+      "HR": 5,
+      "RBI": 37,
+      "SB": 3,
+      "AVG": 0.239,
+      "OBP": 0.309
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Lazaro Underhill",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 337,
+    "positional_rank": {
+      "C": 21
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 10,
+      "RBI": 34,
+      "SB": 8,
+      "AVG": 0.241,
+      "OBP": 0.294
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Joaquin Carrizo",
+    "team": "HBR",
+    "positions": [
+      "2B",
+      "1B"
+    ],
+    "overall_rank": 338,
+    "positional_rank": {
+      "2B": 28,
+      "1B": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 38,
+      "HR": 7,
+      "RBI": 22,
+      "SB": 0,
+      "AVG": 0.237,
+      "OBP": 0.309
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rafael Whitlock",
+    "team": "IRN",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 339,
+    "positional_rank": {
+      "1B": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 27,
+      "HR": 6,
+      "RBI": 26,
+      "SB": 18,
+      "AVG": 0.225,
+      "OBP": 0.307
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fletcher Briarwood",
+    "team": "PIN",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 340,
+    "positional_rank": {
+      "3B": 27
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 42,
+      "HR": 9,
+      "RBI": 30,
+      "SB": 3,
+      "AVG": 0.224,
+      "OBP": 0.298
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Xavi Underhill",
+    "team": "SUM",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 341,
+    "positional_rank": {
+      "OF": 78,
+      "LF": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 40,
+      "HR": 13,
+      "RBI": 29,
+      "SB": 3,
+      "AVG": 0.227,
+      "OBP": 0.286
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Clemente Maldonaire",
+    "team": "PRA",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 342,
+    "positional_rank": {
+      "C": 22
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 47,
+      "HR": 6,
+      "RBI": 33,
+      "SB": 4,
+      "AVG": 0.248,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fabian Drummond",
+    "team": "HBR",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 343,
+    "positional_rank": {
+      "1B": 27
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 32,
+      "HR": 5,
+      "RBI": 29,
+      "SB": 6,
+      "AVG": 0.247,
+      "OBP": 0.294
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Elio Lamplighter",
+    "team": "HBR",
+    "positions": [
+      "CF",
+      "OF"
+    ],
+    "overall_rank": 344,
+    "positional_rank": {
+      "OF": 79,
+      "CF": 28
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 33,
+      "HR": 4,
+      "RBI": 23,
+      "SB": 1,
+      "AVG": 0.253,
+      "OBP": 0.331
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Hugo Valderrama",
+    "team": "CAP",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 345,
+    "positional_rank": {
+      "3B": 28
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 44,
+      "HR": 6,
+      "RBI": 26,
+      "SB": 7,
+      "AVG": 0.224,
+      "OBP": 0.302
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Enzo Kingfisher",
+    "team": "SUM",
+    "positions": [
+      "1B"
+    ],
+    "overall_rank": 346,
+    "positional_rank": {
+      "1B": 28
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 33,
+      "HR": 8,
+      "RBI": 34,
+      "SB": 4,
+      "AVG": 0.249,
+      "OBP": 0.314
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Edison Greenhalgh",
+    "team": "LAN",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 347,
+    "positional_rank": {
+      "C": 23
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 37,
+      "HR": 6,
+      "RBI": 29,
+      "SB": 19,
+      "AVG": 0.229,
+      "OBP": 0.308
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Wilder Oakenfold",
+    "team": "SUM",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 348,
+    "positional_rank": {
+      "2B": 29
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 4,
+      "RBI": 26,
+      "SB": 0,
+      "AVG": 0.237,
+      "OBP": 0.307
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ignacio Longacre",
+    "team": "CAP",
+    "positions": [
+      "1B",
+      "SS"
+    ],
+    "overall_rank": 349,
+    "positional_rank": {
+      "SS": 33,
+      "1B": 29
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 39,
+      "HR": 9,
+      "RBI": 32,
+      "SB": 1,
+      "AVG": 0.227,
+      "OBP": 0.284
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ramiro Kirkbride",
+    "team": "NOR",
+    "positions": [
+      "2B"
+    ],
+    "overall_rank": 350,
+    "positional_rank": {
+      "2B": 30
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 24,
+      "HR": 1,
+      "RBI": 17,
+      "SB": 0,
+      "AVG": 0.272,
+      "OBP": 0.337
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Ezekiel Valderrama",
+    "team": "IRN",
+    "positions": [
+      "LF",
+      "OF"
+    ],
+    "overall_rank": 351,
+    "positional_rank": {
+      "OF": 80,
+      "LF": 27
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 34,
+      "HR": 3,
+      "RBI": 17,
+      "SB": 0,
+      "AVG": 0.256,
+      "OBP": 0.319
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Arrowood",
+    "team": "MES",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 352,
+    "positional_rank": {
+      "3B": 29
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 30,
+      "HR": 5,
+      "RBI": 29,
+      "SB": 0,
+      "AVG": 0.231,
+      "OBP": 0.306
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Dashiell Sundberg",
+    "team": "MES",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 353,
+    "positional_rank": {
+      "RF": 26,
+      "OF": 81
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 28,
+      "HR": 7,
+      "RBI": 27,
+      "SB": 0,
+      "AVG": 0.221,
+      "OBP": 0.288
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Omari Rookwood",
+    "team": "PIN",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 354,
+    "positional_rank": {
+      "C": 24
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 38,
+      "HR": 7,
+      "RBI": 23,
+      "SB": 0,
+      "AVG": 0.235,
+      "OBP": 0.301
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Fabian Foxworth",
+    "team": "PRA",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 355,
+    "positional_rank": {
+      "3B": 30
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 33,
+      "HR": 10,
+      "RBI": 29,
+      "SB": 0,
+      "AVG": 0.234,
+      "OBP": 0.31
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Rocco Bexley",
+    "team": "IRN",
+    "positions": [
+      "RF",
+      "OF"
+    ],
+    "overall_rank": 356,
+    "positional_rank": {
+      "RF": 27,
+      "OF": 82
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 29,
+      "HR": 4,
+      "RBI": 22,
+      "SB": 0,
+      "AVG": 0.239,
+      "OBP": 0.308
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Anders Quillfeather",
+    "team": "SUM",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 357,
+    "positional_rank": {
+      "3B": 31
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 31,
+      "HR": 3,
+      "RBI": 22,
+      "SB": 0,
+      "AVG": 0.246,
+      "OBP": 0.303
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Cedric Figgins",
+    "team": "CAP",
+    "positions": [
+      "3B"
+    ],
+    "overall_rank": 358,
+    "positional_rank": {
+      "3B": 32
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 38,
+      "HR": 2,
+      "RBI": 27,
+      "SB": 1,
+      "AVG": 0.236,
+      "OBP": 0.322
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Gustavo Lamplighter",
+    "team": "CAP",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 359,
+    "positional_rank": {
+      "C": 25
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 32,
+      "HR": 5,
+      "RBI": 25,
+      "SB": 2,
+      "AVG": 0.224,
+      "OBP": 0.28
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  },
+  {
+    "name": "Vance Longacre",
+    "team": "MES",
+    "positions": [
+      "C"
+    ],
+    "overall_rank": 360,
+    "positional_rank": {
+      "C": 26
+    },
+    "tier": 9,
+    "projected_stats": {
+      "R": 30,
+      "HR": 5,
+      "RBI": 25,
+      "SB": 0,
+      "AVG": 0.227,
+      "OBP": 0.308
+    },
+    "notes": "Invented sample player",
+    "drafted": false,
+    "drafted_by": null,
+    "draft_round": null,
+    "draft_pick": null
+  }
+]

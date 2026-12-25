@@ -6,6 +6,8 @@ to recommend the right player at the right time.
 Called via: python draft_cheat_sheet.py [round] [--position N]
 """
 
+from __future__ import annotations
+
 import json
 import sys
 from pathlib import Path
