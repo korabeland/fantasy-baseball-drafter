@@ -43,7 +43,7 @@ abbr { text-decoration: none; }
 /* Whose turn it is */
 
 .top { position: sticky; top: 0; z-index: 20; }
-.turn { display: grid; grid-template-columns: minmax(128px, auto) 1fr 152px; gap: 18px; align-items: center; padding: 12px 24px; background: var(--field); color: #fff; }
+.turn { display: grid; grid-template-columns: minmax(128px, auto) 1fr 140px; gap: 14px; align-items: center; padding: 12px 24px; background: var(--field); color: #fff; }
 .turn[hidden] { display: none; }
 .turn h1 { margin: 0; font-size: 23px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; white-space: nowrap; }
 .turn p { color: var(--field-soft); }
@@ -52,9 +52,9 @@ abbr { text-decoration: none; }
 .btn.on-dark:hover { background: #235643; color: #fff; }
 
 .round { --cells: 12; display: grid; grid-template-columns: repeat(var(--cells), minmax(0, 1fr)); margin: 0; padding: 1px 0 0 1px; list-style: none; }
-.round li { display: grid; margin: -1px 0 0 -1px; padding: 5px 5px 6px; border: 1px solid var(--field-line); min-width: 0; line-height: 1.35; }
+.round li { display: grid; margin: -1px 0 0 -1px; padding: 5px 3px 6px 4px; border: 1px solid var(--field-line); min-width: 0; line-height: 1.35; }
 .round span { font-size: 11px; color: var(--field-soft); font-variant-numeric: tabular-nums; }
-.round b { font-size: 12px; font-weight: 600; letter-spacing: -0.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.round b { font-size: 12px; font-weight: 600; letter-spacing: -0.03em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .round .mine b { color: var(--lamp); }
 .round .gap b { font-style: italic; font-weight: 400; }
 .round .now { background: var(--lamp); border-color: var(--lamp); }

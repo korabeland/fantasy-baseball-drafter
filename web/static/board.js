@@ -130,7 +130,7 @@ function drawTurn() {
     const pick = log[at - 1];
     const now = turn && at === number;
     const kind = [now && "now", team === board.position && "mine", pick && !pick.name && "gap"].filter(Boolean).join(" ");
-    return html`<li class="${kind}" ${now && html`aria-current="step"`}>
+    return html`<li class="${kind}" ${now && html`aria-current="step"`} ${pick?.name && html`title="${pick.name}"`}>
       <span>${at}</span>
       <b>${pick ? pick.short ?? "Missed" : crowded && team !== board.position ? html`<abbr title="Team ${team}">T${team}</abbr>` : who(at)}</b>
     </li>`;
