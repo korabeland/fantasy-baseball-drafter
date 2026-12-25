@@ -53,20 +53,24 @@ class Player:
         return cls(**{k: v for k, v in data.items() if k in cls.__dataclass_fields__})
 
 
+class UnlistedPlayer(Player):
+    """Someone drafted who is not in the ranked list, so has no rank or projection."""
+
+
 @dataclass
 class DraftPick:
     """A single pick in the draft."""
 
     pick_number: int
     round_number: int
-    player: Player
+    player: Player | None  # None when the pick went by without its player being recorded
     drafter: str  # "me" or team name / "opponent"
 
     def to_dict(self) -> dict:
         return {
             "pick_number": self.pick_number,
             "round_number": self.round_number,
-            "player_name": self.player.name,
-            "player_team": self.player.team,
+            "player_name": self.player.name if self.player else None,
+            "player_team": self.player.team if self.player else None,
             "drafter": self.drafter,
         }

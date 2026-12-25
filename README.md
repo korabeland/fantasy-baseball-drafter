@@ -2,6 +2,10 @@
 
 A configurable fantasy baseball draft assistant for **snake drafts**. It runs with Python 3.9 or later using only the standard library: no packages to install.
 
+![The draft-day board on the invented sample league. It is your pick in round 5. The board names one player with three reasons and a Draft button, then two alternatives, with your team and category totals beside them.](docs/board.png)
+
+*Every player in this picture is invented.*
+
 ## Try the Sample Draft
 
 From a fresh download, run one command:
@@ -10,9 +14,9 @@ From a fresh download, run one command:
 python demo.py
 ```
 
-This opens a 12-team snake draft with **360 invented players** (222 hitters, 138 pitchers) across **12 invented teams**. Everything in `sample/` is fictional and zero full names match public 2025 or 2026 MLB player lists. Running the demo leaves your own league files in `config/` and `data/` untouched.
+This opens the draft-day board in your web browser, on a 12-team snake draft with **360 invented players** (222 hitters, 138 pitchers) across **12 invented teams**. Everything in `sample/` is fictional and zero full names match public 2025 or 2026 MLB player lists. Running the demo leaves your own league files untouched.
 
-Inside the draft screen, try `board`, `rec`, `me`, `pick`, `status`, `roster`, `undo`, and `quit`.
+Press **Draft** to take the suggested player, then record what the other teams pick. Your sample draft is saved: close the program with Ctrl+C, run the command again, and carry on. **Start over** at the foot of the page begins a new one.
 
 ## Requirements
 
@@ -69,16 +73,40 @@ python research/verify_rankings.py
 
 ### 4. Run your draft
 
-**Interactive CLI:**
 ```bash
-python cli.py
+python board.py
 ```
 
-**Non-interactive helper (for Claude Code or scripts):**
+The board opens in your web browser. It works without internet, and it answers this computer only.
+
+- **Your next pick** is the largest thing on the page, with three reasons and two alternatives. One click drafts a player for you.
+- **Everyone else's picks** go in one at a time, in order. Type part of a name and press Enter, or click **Taken** beside the player. The turn and the round move forward by themselves.
+- **Not on my list** counts a pick of a player you did not import, so the turn stays right.
+- **Fix pick number** goes back to an earlier pick, changes one pick, or skips ahead when you missed some.
+- **Undo last pick** takes back one pick at a time.
+- **My team, category totals, open spots on every team, and positions running out** update after every pick.
+
+The whole draft works with the mouse alone or the keyboard alone. Every pick is saved as you make it, so you can close the board and open it again.
+
+**A league kept in another folder.** The folder needs the same `config/` and `data/` folders that setup and import create here:
+
 ```bash
-python draft_helper.py init 6    # Your draft position
-python draft_helper.py rec       # Get pick recommendation
+python board.py --league /path/to/my-league
 ```
+
+**Typed commands (for Claude Code or scripts).** These share one saved draft with the board, so a pick made in one shows in the other:
+
+```bash
+python draft_helper.py init 6                  # Your draft position
+python draft_helper.py pick "First Player"     # Another team's pick
+python draft_helper.py pick "New Guy" --unlisted   # A player who is not on your list
+python draft_helper.py me "Second Player"      # Your pick
+python draft_helper.py rec                     # Get pick recommendation
+```
+
+For a league kept in another folder, run them from inside that folder.
+
+**Typed draft screen:** `python cli.py` is the older screen that runs in the terminal. It keeps its own separate record of the draft. `python cli.py --sample` opens it on the invented league.
 
 **Round-by-round cheat sheet:**
 ```bash
@@ -96,13 +124,14 @@ python draft_cheat_sheet.py gameplan --position 6 # Opening 4 rounds
 ## Architecture
 
 ```text
-sample/players.csv  -->  python demo.py (invented sample draft, isolated from your league)
+sample/  -->  python demo.py (the board on an invented league, isolated from yours)
 
 setup.py  -->  config/league_config.json  -->  config/derived_config.json (gitignored)
                                                         |
 my_players.csv  -->  import_data.py --csv ... --build  -->  data/ranked_players.json
                                                                       |
-                                                            cli.py / draft_helper.py
+                                                   board.py (web page) / draft_helper.py
+                                                       sharing data/draft_state.json
                                                                       |
                                                             Orchestrator (3 agents)
                                                                       |
@@ -116,3 +145,7 @@ Run the test suite on macOS, Windows, or Linux with Python 3.9 or later:
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Bundled Component
+
+The board's buttons, boxes and tables use [Basecoat](https://basecoatui.com) 1.4.5 (MIT License). Its style file is included in `web/static/vendor/basecoat/`, with its license and checksum, so the board loads nothing from the internet.

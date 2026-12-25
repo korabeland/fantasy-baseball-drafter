@@ -58,6 +58,10 @@ class LeagueConfig:
         self._data["draft_position"] = value
 
     @property
+    def league_name(self) -> str:
+        return self._data.get("league_name", "")
+
+    @property
     def my_team_name(self) -> str:
         return self._data.get("my_team_name", "My Team")
 
@@ -78,15 +82,26 @@ class LeagueConfig:
         if self.draft_position is None:
             raise ValueError("Draft position not set")
 
-        if self.draft_type in ("snake", "live-standard"):
-            if round_number % 2 == 1:
-                pick_in_round = self.draft_position
-            else:
-                pick_in_round = self.team_count - self.draft_position + 1
+        if self._runs_backwards(round_number):
+            pick_in_round = self.team_count - self.draft_position + 1
         else:
             pick_in_round = self.draft_position
 
         return (round_number - 1) * self.team_count + pick_in_round
+
+    def _runs_backwards(self, round_number: int) -> bool:
+        return self.draft_type in ("snake", "live-standard") and round_number % 2 == 0
+
+    def round_of(self, pick_number: int) -> int:
+        """The round an overall pick number falls in."""
+        return (pick_number - 1) // self.team_count + 1
+
+    def team_picking(self, pick_number: int) -> int:
+        """Whose turn an overall pick number is, as that team's draft position."""
+        place = (pick_number - 1) % self.team_count + 1
+        if self._runs_backwards(self.round_of(pick_number)):
+            place = self.team_count - place + 1
+        return place
 
     def picks_until_mine(self, current_pick: int, round_number: int) -> int:
         """How many picks until my next pick."""

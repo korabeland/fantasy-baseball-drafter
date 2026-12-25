@@ -12,7 +12,7 @@ A configurable fantasy baseball draft assistant for **snake drafts**. Uses only 
 
 Two main systems:
 1. **Research pipeline** (`research/`) -- gathers and merges player data into `data/ranked_players.json`
-2. **Draft-day CLI** (`cli.py` / `draft_helper.py`) -- interactive/non-interactive draft tracking and recommendations
+2. **Draft day** (`board.py` in the browser, `draft_helper.py` as typed commands) -- draft tracking and recommendations on one shared saved draft. `cli.py` is the older terminal screen with its own separate log
 
 ## First-Time Setup
 
@@ -30,7 +30,7 @@ Check for available MCP tools at the start:
 ## Commands
 
 ```bash
-# Try the invented sample draft (leaves config/ and data/ untouched)
+# Try the board on the invented sample draft (leaves your own league files untouched)
 python demo.py
 
 # Initial setup (writes only gitignored config/league_config.json and config/derived_config.json)
@@ -48,11 +48,13 @@ python research/build_rankings.py   # Generate ranked_players.json
 python research/verify_rankings.py  # Validate the deliverable
 
 # Draft day
-python cli.py                       # Interactive CLI
-python draft_helper.py init 6       # Non-interactive: set draft position
+python board.py                     # The board, in the browser
+python board.py --league FOLDER     # The board for a league kept in another folder
+python draft_helper.py init 6       # Typed commands: set draft position
 python draft_helper.py rec          # Get recommendation
 python draft_cheat_sheet.py         # Round-by-round cheat sheet
 python draft_cheat_sheet.py gameplan --position 6  # Opening gameplan
+python cli.py                       # Older terminal screen, separate log
 
 # Tests
 python -m unittest discover -s tests -v
@@ -72,12 +74,20 @@ Layer 3: data/raw/*.json               -- user provides (rankings + projections)
 ### Data Flow
 
 ```
-Rankings JSON --> build_rankings.py --> data/ranked_players.json --> cli.py / draft_helper.py
+Rankings JSON --> build_rankings.py --> data/ranked_players.json --> board.py / draft_helper.py
 Projections CSV/JSON -+
 SV+H data (optional) -+
 OF mappings (optional) -+
 Strategic adjustments (optional) -+
 ```
+
+### The Saved Draft
+
+`models/draft.py` owns the draft: whose pick it is, every team's picks in exact order, undo, and `data/draft_state.json` (the sample uses `data/sample_draft_state.json`). The board and `draft_helper.py` both go through it, so they always agree. Change the draft rules there, not in a front end.
+
+### The Board
+
+`web/view.py` turns the draft into what the page shows, `web/reasons.py` writes the reasons, and `web/app.py` carries out one action at a time. None of the three needs `web/server.py`, which serves them to this computer only and refuses requests from other websites. The page in `web/static/` loads nothing from the internet.
 
 ### Agent System (runtime)
 
@@ -99,8 +109,13 @@ All agents read their constants from `DerivedConfig` (no hardcoded values).
 | `setup.py` | Interactive setup + config derivation |
 | `import_data.py` | CSV/JSON data import |
 | `config_loader.py` | `LeagueConfig` + `DerivedConfig` classes |
-| `cli.py` | Interactive draft CLI |
-| `draft_helper.py` | Non-interactive CLI for Claude Code workflow |
+| `board.py` | Opens the draft-day board for a league folder |
+| `demo.py` | Opens the board on the invented sample league |
+| `web/` | The board: its facts, reasons, local server and page |
+| `web/static/vendor/basecoat/` | Bundled Basecoat style file, unchanged (version and checksum in its README) |
+| `models/draft.py` | The draft and its saved file, shared by the board and `draft_helper.py` |
+| `draft_helper.py` | Typed commands for the Claude Code workflow |
+| `cli.py` | Older interactive terminal screen, with its own log |
 | `draft_cheat_sheet.py` | Pre-computed round-by-round targets |
 | `research/build_rankings.py` | Main data merge + ranking pipeline |
 | `research/compiler.py` | Shared helpers for player creation and I/O |
@@ -115,6 +130,7 @@ All agents read their constants from `DerivedConfig` (no hardcoded values).
 ```bash
 python draft_helper.py init 6              # Set draft position
 python draft_helper.py pick "Player1" "Player2"  # Record opponent picks
+python draft_helper.py pick "Name" --unlisted    # Count a pick of a player not on the list
 python draft_helper.py me "Soto"           # Record my pick
 python draft_helper.py rec                 # Get recommendation
 python draft_helper.py status              # Quick summary
@@ -125,11 +141,11 @@ python draft_helper.py resume              # Full context for new session
 
 User sends draft board screenshots. Claude Code:
 1. Reads screenshot, extracts player names
-2. Runs `pick` and `round` commands
+2. Runs `pick` with the names in the order they were picked (the round moves by itself; `round` corrects it)
 3. Runs `rec` to get recommendation
 4. Reports the pick to user
 
 ### Session Management
 
 Restart sessions every ~8-10 rounds. Use `resume` command to restore full context.
-All state persists to `data/draft_state.json`.
+All state persists to `data/draft_state.json`. An open board shows each typed pick within a few seconds.

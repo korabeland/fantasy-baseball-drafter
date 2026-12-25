@@ -1,0 +1,2 @@
+# Bundled components keep the exact bytes their recorded checksum names.
+web/static/vendor/** -text

@@ -8,90 +8,82 @@ from __future__ import annotations
 
 import argparse
 import sys
-from pathlib import Path
 
-from config_loader import LeagueConfig, DerivedConfig
-from models.roster import Roster
-from models.draft_board import DraftBoard
 from agents.orchestrator import Orchestrator
+from models.draft import Draft, LeagueFiles, SavedDraftError
+from models.draft_board import PlayerNotFoundError
+from models.player import DraftPick, Player, UnlistedPlayer
 
 
-CONFIG_PATH = Path("config/league_config.json")
-DERIVED_CONFIG_PATH = Path("config/derived_config.json")
-PLAYERS_PATH = Path("data/ranked_players.json")
-STATE_PATH = Path("data/draft_state.json")
-DRAFT_LOG_PATH = Path("data/draft_log.json")
+def _positions(pick: DraftPick) -> str:
+    if isinstance(pick.player, UnlistedPlayer) and not pick.player.positions:
+        return "not on list"
+    return "/".join(pick.player.positions)
 
 
 class DraftHelper:
     """Stateless draft helper -- loads from disk, acts, saves."""
 
-    def __init__(self):
-        self.config = LeagueConfig(CONFIG_PATH)
-        self.derived = DerivedConfig(DERIVED_CONFIG_PATH)
-        self.board = DraftBoard.from_json(PLAYERS_PATH)
-        self.roster = Roster(self.config.roster_slots, self.derived.flex_eligibility_sets)
-        self.current_round = 1
-        self.draft_position = self.config.draft_position
+    def __init__(self, resume: bool = True):
+        self.files = LeagueFiles.in_folder()
+        self.draft = Draft(self.files, resume=resume)
 
-        if STATE_PATH.exists():
-            state = self.board.load_state(STATE_PATH)
-            self.draft_position = state.get("draft_position", self.draft_position)
-            self.current_round = state.get("current_round", 1)
-            if self.draft_position is not None:
-                self.config.draft_position = self.draft_position
-
-            for pick in self.board.draft_log:
-                if pick.drafter == "me":
-                    slot = self.roster.best_slot_for(pick.player)
-                    if slot:
-                        self.roster.add_player(pick.player, slot)
-
-    def save(self):
-        self.board.save_state(STATE_PATH, self.draft_position, self.current_round)
+    def _find(self, name: str, unlisted: bool) -> Player:
+        if unlisted:
+            return self.draft.unlisted_player(name)
+        try:
+            return self.draft.board.find_player(name)
+        except PlayerNotFoundError as e:
+            raise ValueError(f"{e}. If the name is right, count the pick by adding --unlisted") from e
 
     def cmd_init(self, position: int):
-        if STATE_PATH.exists():
-            STATE_PATH.unlink()
+        self.draft.start(position)
+        self.draft.save()
+        print(f"Draft initialized. Position: {position}/{self.draft.team_count}")
+        print(f"Players loaded: {len(self.draft.board.players)}")
 
-        self.board = DraftBoard.from_json(PLAYERS_PATH)
-        self.roster = Roster(self.config.roster_slots, self.derived.flex_eligibility_sets)
-        self.current_round = 1
-        self.draft_position = position
-        self.config.draft_position = position
-
-        self.save()
-        print(f"Draft initialized. Position: {position}/{self.config.team_count}")
-        print(f"Players loaded: {len(self.board.players)}")
-
-    def cmd_pick(self, names: list[str]):
+    def cmd_pick(self, names: list[str], unlisted: bool = False):
+        recorded = 0
         results = []
-        for name in names:
+        for i, name in enumerate(names):
             try:
-                player = self.board.record_pick(name, drafter="opponent", round_number=self.current_round)
-                results.append(f"  Drafted: {player.name} ({'/'.join(player.positions)}) [opponent]")
+                player = self._find(name, unlisted)
             except ValueError as e:
                 results.append(f"  Error: {e}")
+                # Skipping a pick would hand every later name to the wrong team.
+                if names[i + 1:]:
+                    results.append(f"  Not recorded, to keep the picks in order: {', '.join(names[i + 1:])}")
+                break
+            try:
+                pick = self.draft.record_for(player, mine=False)
+            except ValueError as e:
+                results.append(f"  Error: {e}")
+                continue
+            recorded += 1
+            results.append(f"  Drafted: {player.name} ({_positions(pick)}) [opponent]")
 
-        self.save()
-        print(f"Recorded {len(names)} pick(s):")
+        self.draft.save()
+        print(f"Recorded {recorded} pick(s):")
         print("\n".join(results))
 
-    def cmd_me(self, name: str):
-        player = self.board.record_pick(name, drafter="me", round_number=self.current_round)
-        slot = self.roster.best_slot_for(player)
-        if slot:
-            self.roster.add_player(player, slot)
-            print(f"My pick: {player.name} ({'/'.join(player.positions)}) -> {slot}")
-        else:
-            print(f"My pick: {player.name} ({'/'.join(player.positions)}) [no open slot!]")
+    def cmd_me(self, name: str, unlisted: bool = False):
+        expected = self.draft.next_number
+        pick = self.draft.record_for(self._find(name, unlisted), mine=True)
+        filled = self.draft.roster.slots.items()
+        slot = next((pos for pos, slot in filled if any(p is pick.player for p in slot.filled)), None)
+        print(f"My pick: {pick.player.name} ({_positions(pick)}) {f'-> {slot}' if slot else '[no open slot!]'}")
+        if pick.pick_number > expected:
+            print(f"  Recorded as pick {pick.pick_number}, so {expected} to {pick.pick_number - 1} are marked missed.")
+        elif pick.pick_number < expected:
+            print(f"  Recorded as pick {pick.pick_number}, which was marked missed.")
 
-        self.save()
+        self.draft.save()
         self._print_needs_and_targets()
 
     def _print_needs_and_targets(self):
-        needs = self.roster.needs()
-        urgency = self.roster.urgency()
+        roster = self.draft.roster
+        needs = roster.needs()
+        urgency = roster.urgency()
         critical = [p for p in needs if urgency.get(p) == "critical"]
         moderate = [p for p in needs if urgency.get(p) == "moderate"]
 
@@ -104,28 +96,26 @@ class DraftHelper:
         if other:
             print(f"  Open: {', '.join(other)}")
 
-        next_round = self.current_round + 1
-        team_count = self.config.team_count
-        if next_round % 2 == 1:
-            pick_in_round = self.draft_position
-        else:
-            pick_in_round = team_count - self.draft_position + 1
-        next_pick_number = (next_round - 1) * team_count + pick_in_round
+        next_pick_number = self.draft.my_next_number
+        if next_pick_number is None:
+            print("\n--- TARGETS ---")
+            print("  None. Your last pick is made.")
+            return
 
-        available = self.board.available()
-        picks_before_us = next_pick_number - len(self.board.draft_log)
+        available = self.draft.board.available()
+        picks_before_us = next_pick_number - len(self.draft.log)
         adp_cutoff = next_pick_number - int(picks_before_us * 0.7)
 
-        picks_left = self.board.my_picks_left(self.roster.total_slots, self.current_round)
+        picks_left = self.draft.board.my_picks_left(roster.total_slots, self.draft.current_round)
 
         scored = []
         for p in available:
-            if p.overall_rank < adp_cutoff or not self.roster.has_room_for(p, picks_left):
+            if p.overall_rank < adp_cutoff or not roster.has_room_for(p, picks_left):
                 continue
 
             if any(pos in critical for pos in p.positions):
                 need_level = "critical"
-            elif self.roster.starting_spots_for(p):
+            elif roster.starting_spots_for(p):
                 need_level = "moderate"
             else:
                 need_level = "none"
@@ -138,7 +128,7 @@ class DraftHelper:
 
         scored.sort(key=sort_key)
         targets = scored[:5]
-        print(f"\n--- TARGETS (Round {next_round}, Pick ~{next_pick_number}) ---")
+        print(f"\n--- TARGETS (Round {self.draft.config.round_of(next_pick_number)}, Pick ~{next_pick_number}) ---")
         for i, t in enumerate(targets, 1):
             p = t["player"]
             positions = "/".join(p.positions)
@@ -150,12 +140,12 @@ class DraftHelper:
             print(f"  {i}. {p.name} ({positions}) - Rank {p.overall_rank}, Tier {p.tier}{tag}")
 
     def cmd_rec(self):
-        if self.draft_position is None:
+        if self.draft.position is None:
             print("Error: Draft position not set. Run: draft_helper.py init <position>")
             return
 
-        orchestrator = Orchestrator(self.config, self.derived)
-        recommendations = orchestrator.recommend(self.roster, self.board, self.current_round)
+        orchestrator = Orchestrator(self.draft.config, self.draft.derived)
+        recommendations = orchestrator.recommend(self.draft.roster, self.draft.board, self.draft.current_round)
 
         if not recommendations:
             print("No recommendations available.")
@@ -167,7 +157,7 @@ class DraftHelper:
         print(f"    Why: {best.rationale}")
 
     def cmd_board(self, position: str | None = None):
-        best = self.board.best_available(15, position=position)
+        best = self.draft.board.best_available(15, position=position)
         header = "Best available" + (f" at {position}" if position else "")
         print(header)
         for i, p in enumerate(best, 1):
@@ -175,25 +165,35 @@ class DraftHelper:
             print(f"  {i:2}. {p.name} ({positions}) - Rank {p.overall_rank}, Tier {p.tier}")
 
     def cmd_roster(self):
-        print(self.roster.summary())
+        print(self.draft.roster.summary())
 
     def cmd_status(self):
-        available = len(self.board.available())
-        drafted = len(self.board.draft_log)
-        my_picks = sum(1 for p in self.board.draft_log if p.drafter == "me")
-        needs = self.roster.needs()
+        available = len(self.draft.board.available())
+        drafted = len(self.draft.log)
+        my_picks = sum(1 for p in self.draft.log if p.drafter == "me")
+        roster = self.draft.roster
+        needs = roster.needs()
 
-        print(f"Round: {self.current_round} | Position: {self.draft_position or 'not set'}")
+        print(f"Round: {self.draft.current_round} | Position: {self.draft.position or 'not set'}")
         print(f"Picks: {drafted} total, {my_picks} mine | Available: {available}")
-        print(f"Roster: {self.roster.total_filled}/{self.roster.total_slots} filled | Open needs: {len(needs)}")
+        print(f"Roster: {roster.total_filled}/{roster.total_slots} filled | Open needs: {len(needs)}")
+        if self.draft.is_over:
+            print("Next: none, every pick is recorded")
+        elif self.draft.position:
+            whose = "mine" if self.draft.is_mine(self.draft.next_number) else (
+                f"team {self.draft.config.team_picking(self.draft.next_number)}"
+            )
+            print(f"Next: pick {self.draft.next_number}, {whose}")
+        if self.draft.missed:
+            print(f"Missed picks: {', '.join(str(pick.pick_number) for pick in self.draft.missed)}")
 
-        urgency = self.roster.urgency()
+        urgency = roster.urgency()
         critical = [p for p, l in urgency.items() if l == "critical"]
         if critical:
             print(f"Critical needs: {', '.join(critical)}")
 
     def cmd_resume(self):
-        if not STATE_PATH.exists():
+        if not self.files.state.exists():
             print("No draft in progress. Run: draft_helper.py init <position>")
             return
 
@@ -207,15 +207,15 @@ class DraftHelper:
         print("=" * 50)
         self.cmd_roster()
 
-        recent = self.board.draft_log[-12:]
+        recent = self.draft.log[-12:]
         if recent:
             print(f"\n{'=' * 50}")
             print(f"LAST {len(recent)} PICKS")
             print("=" * 50)
             for pick in recent:
                 tag = "ME" if pick.drafter == "me" else "opp"
-                positions = "/".join(pick.player.positions)
-                print(f"  [{tag}] {pick.player.name} ({positions}) - Rd {pick.round_number}")
+                who = f"{pick.player.name} ({_positions(pick)})" if pick.player else "(missed)"
+                print(f"  [{tag}] {who} - Rd {pick.round_number}")
 
         print(f"\n{'=' * 50}")
         print("RECOMMENDATION")
@@ -223,31 +223,16 @@ class DraftHelper:
         self.cmd_rec()
 
     def cmd_round(self, n: int):
-        self.current_round = n
-        self.save()
+        self.draft.set_round(n)
+        self.draft.save()
         print(f"Round set to {n}")
 
     def cmd_undo(self, count: int = 1):
         undone = []
-        for _ in range(count):
-            if not self.board.draft_log:
-                break
-            last_pick = self.board.draft_log.pop()
-            last_pick.player.drafted = False
-            last_pick.player.drafted_by = None
-            last_pick.player.draft_round = None
-            last_pick.player.draft_pick = None
-            self.board._pick_counter -= 1
+        while len(undone) < count and self.draft.log:
+            undone += [pick.player.name for pick in self.draft.undo() if pick.player]
 
-            if last_pick.drafter == "me":
-                for slot in self.roster.slots.values():
-                    if last_pick.player in slot.filled:
-                        slot.filled.remove(last_pick.player)
-                        break
-
-            undone.append(last_pick.player.name)
-
-        self.save()
+        self.draft.save()
         if undone:
             print(f"Undone {len(undone)} pick(s): {', '.join(undone)}")
         else:
@@ -264,10 +249,12 @@ def build_parser() -> argparse.ArgumentParser:
     init_p.add_argument("position", type=int, help="Draft position")
 
     pick_p = subparsers.add_parser("pick", help="Record opponent picks")
-    pick_p.add_argument("names", nargs="+", help="Player name(s)")
+    pick_p.add_argument("names", nargs="+", help="Player name(s), in the order they were picked")
+    pick_p.add_argument("--unlisted", action="store_true", help="Count names that are not on your list")
 
     me_p = subparsers.add_parser("me", help="Record my pick")
     me_p.add_argument("name", help="Player name")
+    me_p.add_argument("--unlisted", action="store_true", help="Count a name that is not on your list")
 
     subparsers.add_parser("rec", help="Get pick recommendations")
 
@@ -296,18 +283,22 @@ def main():
         sys.exit(1)
 
     try:
-        helper = DraftHelper()
+        # Starting over must work even when the saved draft cannot be read.
+        helper = DraftHelper(resume=args.command != "init")
     except FileNotFoundError as e:
         print(f"Error loading data: {e}")
+        sys.exit(1)
+    except SavedDraftError as e:
+        print(f"Error: {e} Start over with: draft_helper.py init <position>")
         sys.exit(1)
 
     try:
         if args.command == "init":
             helper.cmd_init(args.position)
         elif args.command == "pick":
-            helper.cmd_pick(args.names)
+            helper.cmd_pick(args.names, args.unlisted)
         elif args.command == "me":
-            helper.cmd_me(args.name)
+            helper.cmd_me(args.name, args.unlisted)
         elif args.command == "rec":
             helper.cmd_rec()
         elif args.command == "board":
