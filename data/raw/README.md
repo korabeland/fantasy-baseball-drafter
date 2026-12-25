@@ -31,8 +31,8 @@ Stat projections. Object with `hitters` and `pitchers` arrays:
 }
 ```
 
-### `svh_relievers.json` (only for SV+H leagues)
-Saves + Holds projections for relievers:
+### `svh_relievers.json` (optional, only for SV+H leagues)
+Saves + Holds projections for relievers. When `fangraphs_projections.json` already has `SV` and `HLD` columns (such as from CSV import), `build_rankings.py` computes saves plus holds automatically; entries here override matched relievers and add notes:
 ```json
 [
     {"name": "Andres Munoz", "team": "SEA", "role": "CL", "proj_sv": 30, "proj_hld": 3, "proj_svh": 33, "notes": "Elite closer"}

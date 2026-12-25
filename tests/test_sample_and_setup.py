@@ -6,6 +6,7 @@ across macOS, Windows, and Linux without installing third-party packages.
 
 from __future__ import annotations
 
+import csv
 import json
 import os
 import re
@@ -174,6 +175,100 @@ class TestCsvImport(unittest.TestCase):
             self.assertTrue(ranked_path.exists(), "Expected data/ranked_players.json to be created")
             ranked = json.loads(ranked_path.read_text(encoding="utf-8"))
             self.assertEqual(len(ranked), 360)
+
+            # Every imported reliever in an SV+H league gets the combined SV + HLD total the advice reads.
+            with open(sample_csv, "r", encoding="utf-8", newline="") as f:
+                expected_rp = {
+                    row["name"]: (int(row["SV"]), int(row["HLD"]))
+                    for row in csv.DictReader(f)
+                    if "RP" in row["positions"].split("/")
+                }
+            self.assertEqual(len(expected_rp), 54)
+            by_name = {p["name"]: p for p in ranked}
+            for name, (sv, hld) in expected_rp.items():
+                stats = by_name[name]["projected_stats"]
+                self.assertEqual(stats.get("proj_SV"), sv, name)
+                self.assertEqual(stats.get("proj_HLD"), hld, name)
+                self.assertEqual(stats.get("proj_SVH"), sv + hld, name)
+            for p in ranked:
+                if "RP" not in p["positions"]:
+                    self.assertNotIn("proj_SVH", p["projected_stats"], p["name"])
+
+            check_advice = (
+                "from pathlib import Path\n"
+                "from models.draft import Draft, LeagueFiles\n"
+                "from web.view import board_facts\n"
+                "draft = Draft(LeagueFiles.in_folder(Path('.')), resume=False)\n"
+                "draft.start(6)\n"
+                "rp = draft.board.find_player('Abel Underhill')\n"
+                "draft.record_for(rp, mine=True)\n"
+                "facts = board_facts(draft)\n"
+                "svh = next(c for c in facts['categories'] if c['name'] == 'Saves and holds')\n"
+                "assert svh['total'] == '42', svh\n"
+                "next_rp = next(p for p in facts['players'] if p['name'] == 'Dashiell Cantrelle')\n"
+                "assert {'name': 'SV+H', 'value': '42'} in next_rp['stats'], next_rp['stats']\n"
+            )
+            advice_proc = _run(["-c", check_advice], cwd=work)
+            self.assertEqual(advice_proc.returncode, 0, f"stdout={advice_proc.stdout}\nstderr={advice_proc.stderr}")
+
+    def test_svh_import_handles_decimals_blanks_overrides_tags_and_sv_only_leagues(self) -> None:
+        """CSV import in SV+H leagues must preserve proj_SVH for category balance and setup-man tags."""
+        csv_body = (
+            "rank,name,team,positions,R,HR,RBI,SB,AVG,OBP,IP,GS,K,ERA,WHIP,SV,HLD,W\n"
+            "1,Abel Closer,HBR,RP,,,,,,,65.0,0,82,2.70,1.02,28.4,2.2,4\n"
+            "2,Bram Setup,PIN,RP,,,,,,,60.0,0,75,2.90,1.05,,25,5\n"
+            "3,Cal Middle,MES,RP,,,,,,,55.0,0,50,3.80,1.22,,,3\n"
+            "4,Dario Swing,RIV,SP/RP,,,,,,,120.0,15,115,3.60,1.18,2,10,8\n"
+            "5,Elio Starter,CAP,SP,,,,,,,190.0,32,210,3.10,1.06,0,0,15\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            (work / "config").mkdir(exist_ok=True)
+            shutil.copy2(work / "sample" / "league_config.json", work / "config" / "league_config.json")
+            shutil.copy2(work / "sample" / "derived_config.json", work / "config" / "derived_config.json")
+            csv_path = work / "relievers.csv"
+            csv_path.write_text(csv_body, encoding="utf-8")
+            (work / "research" / "strategic_adjustments.json").write_text(
+                json.dumps({"boost_config": {}, "rank_adjustments": {}, "player_flags": {}, "positional_cliffs": {}}),
+                encoding="utf-8",
+            )
+
+            proc = _run(["import_data.py", "--csv", str(csv_path), "--build"], cwd=work)
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+            by_name = {p["name"]: p for p in json.loads((work / "data" / "ranked_players.json").read_text(encoding="utf-8"))}
+
+            self.assertEqual(by_name["Abel Closer"]["projected_stats"]["proj_SVH"], 30.6)
+            self.assertEqual(by_name["Bram Setup"]["projected_stats"]["proj_SV"], 0)
+            self.assertEqual(by_name["Bram Setup"]["projected_stats"]["proj_HLD"], 25)
+            self.assertEqual(by_name["Bram Setup"]["projected_stats"]["proj_SVH"], 25)
+            self.assertIn("SVH_value", by_name["Bram Setup"]["projected_stats"].get("category_tags", []))
+            self.assertEqual(by_name["Cal Middle"]["projected_stats"]["proj_SVH"], 0)
+            self.assertEqual(by_name["Dario Swing"]["projected_stats"]["proj_SVH"], 12)
+            self.assertIn("proj_QS", by_name["Dario Swing"]["projected_stats"])
+            self.assertNotIn("proj_SVH", by_name["Elio Starter"]["projected_stats"])
+
+            # Explicit svh_relievers.json still overrides a matched reliever without erasing others.
+            (work / "data" / "raw" / "svh_relievers.json").write_text(
+                json.dumps([{"name": "Abel Closer", "proj_sv": 31, "proj_hld": 4, "proj_svh": 35, "notes": "Closer"}]),
+                encoding="utf-8",
+            )
+            rebuild = _run(["research/build_rankings.py"], cwd=work)
+            self.assertEqual(rebuild.returncode, 0, f"stdout={rebuild.stdout}\nstderr={rebuild.stderr}")
+            by_name = {p["name"]: p for p in json.loads((work / "data" / "ranked_players.json").read_text(encoding="utf-8"))}
+            self.assertEqual(by_name["Abel Closer"]["projected_stats"]["proj_SVH"], 35)
+            self.assertEqual(by_name["Abel Closer"]["notes"], "Closer")
+            self.assertEqual(by_name["Bram Setup"]["projected_stats"]["proj_SVH"], 25)
+
+            # A league that scores SV only (not SV+H) must not attach proj_SVH.
+            (work / "data" / "raw" / "svh_relievers.json").unlink()
+            sv_only = json.loads((work / "config" / "league_config.json").read_text(encoding="utf-8"))
+            sv_only["scoring_categories"]["pitching"] = ["W", "K", "ERA", "WHIP", "SV"]
+            (work / "config" / "league_config.json").write_text(json.dumps(sv_only), encoding="utf-8")
+            self.assertEqual(_run(["setup.py", "--derive"], cwd=work).returncode, 0)
+            self.assertEqual(_run(["research/build_rankings.py"], cwd=work).returncode, 0)
+            by_name = {p["name"]: p for p in json.loads((work / "data" / "ranked_players.json").read_text(encoding="utf-8"))}
+            for name in ("Abel Closer", "Bram Setup", "Cal Middle", "Dario Swing", "Elio Starter"):
+                self.assertNotIn("proj_SVH", by_name[name]["projected_stats"], name)
 
 
 class TestSetupIsolation(unittest.TestCase):
