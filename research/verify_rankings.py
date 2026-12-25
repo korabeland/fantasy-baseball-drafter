@@ -108,10 +108,27 @@ def verify():
     # 4. Position coverage
     if min_position_counts:
         print("\n  Position coverage:")
+        flex_sets = {
+            "IF": {"C", "1B", "2B", "3B", "SS"},
+            "OF": {"LF", "CF", "RF", "OF"},
+            "MI": {"2B", "SS"},
+            "CI": {"1B", "3B"},
+            "P": {"SP", "RP"},
+        }
+        try:
+            derived = DerivedConfig(DERIVED_CONFIG_PATH)
+            flex_sets.update(derived.flex_eligibility_sets)
+        except FileNotFoundError:
+            pass
+
         pos_counts = Counter()
         for p in players:
-            for pos in p.positions:
+            player_pos_set = set(p.positions)
+            for pos in player_pos_set:
                 pos_counts[pos] += 1
+            for flex_pos, eligible in flex_sets.items():
+                if flex_pos not in player_pos_set and (player_pos_set & eligible):
+                    pos_counts[flex_pos] += 1
 
         for pos, min_count in min_position_counts.items():
             count = pos_counts.get(pos, 0)

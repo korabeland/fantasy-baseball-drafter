@@ -13,6 +13,8 @@ Usage:
     python research/build_rankings.py
 """
 
+from __future__ import annotations
+
 import json
 import sys
 from difflib import SequenceMatcher
@@ -431,7 +433,7 @@ def build_rankings():
             fg_match = fuzzy_match(name, list(fg_pitchers.keys()))
             if fg_match:
                 fg = fg_pitchers[fg_match]
-                for stat in ("IP", "GS", "K", "ERA", "WHIP", "SV", "W"):
+                for stat in ("IP", "GS", "K", "ERA", "WHIP", "SV", "HLD", "W"):
                     if stat in fg:
                         projected_stats[stat] = fg[stat]
                 # Estimate QS for starters if league uses QS

@@ -1,0 +1,156 @@
+{
+  "team_count": 12,
+  "season_targets": {
+    "R": 684,
+    "HR": 171,
+    "RBI": 656,
+    "SB": 95,
+    "AVG": 0.252,
+    "K": 1282,
+    "ERA": 4.15,
+    "WHIP": 1.27,
+    "proj_QS": 81,
+    "proj_SVH": 71
+  },
+  "counting_stats": [
+    "R",
+    "HR",
+    "RBI",
+    "SB",
+    "K",
+    "proj_QS",
+    "proj_SVH"
+  ],
+  "ratio_stats": [
+    "AVG",
+    "ERA",
+    "WHIP"
+  ],
+  "inverted_stats": [
+    "ERA",
+    "WHIP"
+  ],
+  "hitting_cats": [
+    "R",
+    "HR",
+    "RBI",
+    "SB",
+    "AVG"
+  ],
+  "pitching_cats": [
+    "K",
+    "ERA",
+    "WHIP",
+    "proj_QS",
+    "proj_SVH"
+  ],
+  "tracked_positions": [
+    "C",
+    "1B",
+    "2B",
+    "3B",
+    "SS",
+    "IF",
+    "LF",
+    "CF",
+    "RF",
+    "OF",
+    "SP",
+    "RP",
+    "P"
+  ],
+  "tag_to_category": {
+    "elite_R": "R",
+    "elite_HR": "HR",
+    "elite_RBI": "RBI",
+    "elite_SB": "SB",
+    "elite_AVG": "AVG",
+    "high_K": "K",
+    "QS_workhorse": "proj_QS",
+    "SVH_value": "proj_SVH",
+    "elite_ratios": "ERA"
+  },
+  "above_avg_thresholds": {
+    "R": 80,
+    "HR": 22,
+    "RBI": 75,
+    "SB": 12,
+    "AVG": 0.265,
+    "K": 160,
+    "ERA": 3.5,
+    "WHIP": 1.15,
+    "proj_QS": 14,
+    "proj_SVH": 20
+  },
+  "flex_eligibility": {
+    "IF": [
+      "C",
+      "1B",
+      "2B",
+      "3B",
+      "SS"
+    ],
+    "OF": [
+      "LF",
+      "CF",
+      "RF",
+      "OF"
+    ],
+    "P": [
+      "SP",
+      "RP"
+    ]
+  },
+  "tier_boundaries": [
+    12,
+    24,
+    48,
+    72,
+    108,
+    156,
+    204,
+    252
+  ],
+  "category_tag_thresholds": {
+    "elite_SB": 25,
+    "elite_HR": 35,
+    "elite_AVG": 0.29,
+    "elite_OBP": 0.37,
+    "elite_R": 90,
+    "elite_RBI": 90,
+    "QS_workhorse": 18,
+    "high_K": 200,
+    "elite_SV": 30,
+    "SVH_value": 25,
+    "HLD_value": 20,
+    "high_W": 14,
+    "elite_ratios_ERA": 3.0,
+    "elite_ratios_WHIP": 1.05
+  },
+  "target_counts": {
+    "C": 1,
+    "1B": 1,
+    "2B": 1,
+    "3B": 1,
+    "SS": 1,
+    "IF": 1,
+    "LF": 1,
+    "CF": 1,
+    "RF": 1,
+    "OF": 1,
+    "SP": 8,
+    "RP": 4
+  },
+  "scarcity_deadlines": {
+    "C": 5,
+    "1B": 8,
+    "2B": 5,
+    "3B": 5,
+    "SS": 10,
+    "LF": 8,
+    "CF": 8,
+    "RF": 8,
+    "SP": 8,
+    "RP": 8
+  }
+}

@@ -5,8 +5,9 @@ Two modes:
     python setup.py --derive     # Re-derive: reads existing league_config.json, regenerates derived_config.json
 """
 
+from __future__ import annotations
+
 import json
-import subprocess
 import sys
 from pathlib import Path
 
@@ -149,64 +150,18 @@ BASE_TAG_THRESHOLDS = {
 
 
 def preflight_check() -> bool:
-    """Verify Python version, pip, and required packages."""
+    """Verify Python 3.9+ is installed. No third-party packages are required."""
     print("=== PREFLIGHT CHECK ===")
-    all_ok = True
-
-    # Python version
     v = sys.version_info
-    if v.major >= 3 and v.minor >= 11:
+    if v.major >= 3 and v.minor >= 9:
         print(f"[OK] Python {v.major}.{v.minor}.{v.micro}")
-    else:
-        print(f"[FAIL] Python {v.major}.{v.minor}.{v.micro} (need 3.11+)")
-        all_ok = False
+        print("[OK] No third-party packages required (standard library only)")
+        print("\nReady to proceed.\n")
+        return True
 
-    # pip
-    try:
-        subprocess.run([sys.executable, "-m", "pip", "--version"],
-                       capture_output=True, check=True)
-        print("[OK] pip available")
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        print("[FAIL] pip not available")
-        all_ok = False
-
-    # Required packages
-    for pkg in ["pandas", "numpy"]:
-        try:
-            __import__(pkg)
-            print(f"[OK] {pkg} installed")
-        except ImportError:
-            print(f"[FAIL] {pkg} not installed")
-            all_ok = False
-
-    # Optional packages
-    for pkg in ["matplotlib", "seaborn"]:
-        try:
-            __import__(pkg)
-            print(f"[OK] {pkg} installed (optional)")
-        except ImportError:
-            print(f"[!!] {pkg} not installed (optional -- charts disabled)")
-
-    print()
-    if not all_ok:
-        print("Missing required tools. Install them and re-run setup.")
-        missing_pkgs = []
-        for pkg in ["pandas", "numpy"]:
-            try:
-                __import__(pkg)
-            except ImportError:
-                missing_pkgs.append(pkg)
-        if missing_pkgs:
-            print(f"\n  pip install {' '.join(missing_pkgs)}")
-            resp = input("\nInstall missing packages now? [Y/n] ").strip().lower()
-            if resp in ("", "y", "yes"):
-                subprocess.run([sys.executable, "-m", "pip", "install"] + missing_pkgs, check=True)
-                print("Packages installed. Re-running preflight...")
-                return preflight_check()
-        return False
-
-    print("Required tools: All present. Ready to proceed.\n")
-    return True
+    print(f"[FAIL] Python {v.major}.{v.minor}.{v.micro} (need 3.9+)")
+    print("Install Python 3.9 or later and re-run setup.")
+    return False
 
 
 def prompt_choice(prompt: str, options: list[str], default: str | None = None) -> str:
@@ -253,7 +208,7 @@ def interactive_setup() -> dict:
     # Scoring format
     scoring_format = prompt_choice(
         "Scoring format?",
-        ["head-to-head-categories", "roto", "head-to-head-points"],
+        ["head-to-head-categories", "roto"],
         default="head-to-head-categories",
     )
 
@@ -291,12 +246,9 @@ def interactive_setup() -> dict:
         parts = [f"{pos}:{count}" for pos, count in roster_slots.items()]
         print(f"  Slots: {', '.join(parts)}")
 
-    # Draft type
-    draft_type = prompt_choice(
-        "Draft type?",
-        ["snake", "live-standard", "auction"],
-        default="snake",
-    )
+    # Draft type (snake drafts only)
+    draft_type = "snake"
+    print("\nDraft type: snake (only snake drafts are supported)")
 
     # Draft position (optional)
     print("\nDraft position (optional, can set later):")
@@ -493,54 +445,6 @@ def derive_config(league_config: dict) -> dict:
     }
 
 
-def generate_claude_md(league_config: dict) -> None:
-    """Append league-specific section to CLAUDE.md."""
-    claude_md_path = Path("CLAUDE.md")
-    if not claude_md_path.exists():
-        return
-
-    content = claude_md_path.read_text(encoding="utf-8")
-
-    # Remove existing generated section if present
-    marker = "<!-- GENERATED: League-Specific Context -->"
-    if marker in content:
-        idx = content.index(marker)
-        content = content[:idx].rstrip() + "\n"
-
-    batting = ", ".join(league_config["scoring_categories"]["batting"])
-    pitching = ", ".join(league_config["scoring_categories"]["pitching"])
-    slots = ", ".join(f"{k} x{v}" for k, v in league_config["roster_slots"].items())
-    team_count = league_config["team_count"]
-
-    section = f"""
-{marker}
-
-## League-Specific Context
-
-This league uses the following configuration:
-- **Teams**: {team_count}
-- **Format**: {league_config["scoring_format"]}
-- **Batting categories**: {batting}
-- **Pitching categories**: {pitching}
-- **Roster slots**: {slots}
-- **Draft type**: {league_config["draft_type"]}
-"""
-
-    # Add category-specific notes
-    if "QS" in league_config["scoring_categories"]["pitching"]:
-        section += "- **QS** (Quality Starts) instead of W -- favors durable starters with low ERA over guys on winning teams\n"
-    if "SV+H" in league_config["scoring_categories"]["pitching"]:
-        section += "- **SV+H** (Saves + Holds) instead of SV -- makes high-leverage setup men draftable, not just closers\n"
-
-    has_lf_cf_rf = all(pos in league_config["roster_slots"] for pos in ("LF", "CF", "RF"))
-    if has_lf_cf_rf:
-        section += "- **LF/CF/RF** roster slots instead of generic OF -- position eligibility matters for outfielders\n"
-
-    content += section
-    claude_md_path.write_text(content, encoding="utf-8")
-    print(f"Updated CLAUDE.md with league-specific context.")
-
-
 def save_config(config: dict, path: Path) -> None:
     """Write config dict to JSON file."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -576,11 +480,10 @@ def main():
     derived = derive_config(league_config)
     save_config(derived, DERIVED_CONFIG_PATH)
 
-    generate_claude_md(league_config)
-
-    print("\nSetup complete! Next steps:")
-    print("  1. Import player data: python import_data.py --csv projections.csv")
-    print("  2. Build rankings: python research/build_rankings.py")
+    print("\nSetup complete! Both saved files are ignored by Git. Next steps:")
+    print("  1. Copy sample/players.csv, replace rows with your players, and run:")
+    print("     python import_data.py --csv my_players.csv --build")
+    print("  2. Verify rankings: python research/verify_rankings.py")
     print("  3. Run the draft CLI: python cli.py")
 
 

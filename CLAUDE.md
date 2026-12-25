@@ -4,11 +4,11 @@ This file provides guidance to Claude Code when working with this repository.
 
 ## What This Is
 
-A configurable fantasy baseball draft assistant. Supports any league format:
+A configurable fantasy baseball draft assistant for **snake drafts**. Uses only Python 3.9+ standard library modules (no third-party packages required). Supports:
 - Any team count (8-30)
-- Any scoring categories (5x5, 6x6, custom)
-- Any roster configuration (standard OF, LF/CF/RF, MI/CI, etc.)
-- Snake, auction, or keeper drafts
+- Any H2H Categories or Roto scoring categories (5x5, 6x6, custom)
+- Any roster configuration (standard OF, LF/CF/RF, MI/CI, IF, P, etc.)
+- Snake drafts only (auction, keeper, and points leagues are not supported)
 
 Two main systems:
 1. **Research pipeline** (`research/`) -- gathers and merges player data into `data/ranked_players.json`
@@ -30,15 +30,20 @@ Check for available MCP tools at the start:
 ## Commands
 
 ```bash
-# Initial setup
+# Try the invented sample draft (leaves config/ and data/ untouched)
+python demo.py
+
+# Initial setup (writes only gitignored config/league_config.json and config/derived_config.json)
 python setup.py              # Interactive league configuration
 python setup.py --derive     # Regenerate derived config from existing league_config
 
-# Import data
-python import_data.py --csv projections.csv    # Import from CSV
-python import_data.py --rankings rankings.json  # Import rankings JSON
+# Import data (sample/players.csv is also the blank form)
+python import_data.py --csv my_players.csv --build   # Import and build ranked_players.json
+python import_data.py --csv hitters.csv              # Merge hitters without erasing pitchers
+python import_data.py --csv pitchers.csv             # Merge pitchers without erasing hitters
+python import_data.py --rankings rankings.json       # Import rankings JSON
 
-# Build pipeline
+# Build and verify pipeline
 python research/build_rankings.py   # Generate ranked_players.json
 python research/verify_rankings.py  # Validate the deliverable
 
@@ -48,6 +53,9 @@ python draft_helper.py init 6       # Non-interactive: set draft position
 python draft_helper.py rec          # Get recommendation
 python draft_cheat_sheet.py         # Round-by-round cheat sheet
 python draft_cheat_sheet.py gameplan --position 6  # Opening gameplan
+
+# Tests
+python -m unittest discover -s tests -v
 ```
 
 ## Architecture

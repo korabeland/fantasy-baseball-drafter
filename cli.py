@@ -1,5 +1,8 @@
 """Fantasy Baseball Draft Assistant -- CLI entry point."""
 
+from __future__ import annotations
+
+import argparse
 import sys
 from pathlib import Path
 
@@ -14,12 +17,26 @@ DERIVED_CONFIG_PATH = Path("config/derived_config.json")
 PLAYERS_PATH = Path("data/ranked_players.json")
 DRAFT_LOG_PATH = Path("data/draft_log.json")
 
+SAMPLE_DIR = Path(__file__).resolve().parent / "sample"
+SAMPLE_LOG_PATH = Path("data/sample_draft_log.json")
 
-def main():
+
+def run_cli(
+    config_path: Path = CONFIG_PATH,
+    derived_config_path: Path = DERIVED_CONFIG_PATH,
+    players_path: Path = PLAYERS_PATH,
+    draft_log_path: Path = DRAFT_LOG_PATH,
+    draft_position: int | None = None,
+    banner: str | None = None,
+):
+    if banner:
+        print(banner)
+        print("-" * 50)
+
     # Load config
     print("Loading league config...", end=" ")
     try:
-        config = LeagueConfig(CONFIG_PATH)
+        config = LeagueConfig(config_path)
     except (FileNotFoundError, ValueError) as e:
         print(f"\nError: {e}")
         sys.exit(1)
@@ -28,18 +45,18 @@ def main():
     # Load derived config
     print("Loading derived config...", end=" ")
     try:
-        derived = DerivedConfig(DERIVED_CONFIG_PATH)
+        derived = DerivedConfig(derived_config_path)
     except FileNotFoundError:
-        print(f"\nError: {DERIVED_CONFIG_PATH} not found. Run 'python setup.py --derive' first.")
+        print(f"\nError: {derived_config_path} not found. Run 'python setup.py --derive' first.")
         sys.exit(1)
     print("done")
 
     # Load player pool
     print("Loading ranked players...", end=" ")
     try:
-        board = DraftBoard.from_json(PLAYERS_PATH)
+        board = DraftBoard.from_json(players_path)
     except FileNotFoundError:
-        print(f"\nError: {PLAYERS_PATH} not found. Run pre-draft research first.")
+        print(f"\nError: {players_path} not found. Run pre-draft research first.")
         sys.exit(1)
     print(f"done ({len(board.players)} players)")
 
@@ -47,8 +64,10 @@ def main():
     roster = Roster(config.roster_slots, derived.flex_eligibility_sets)
     orchestrator = Orchestrator(config, derived)
 
-    # Get draft position if not set
-    if config.draft_position is None:
+    # Set or prompt for draft position
+    if draft_position is not None:
+        config.draft_position = draft_position
+    elif config.draft_position is None:
         while True:
             pos = input("Draft position? ").strip()
             if pos.isdigit() and 1 <= int(pos) <= config.team_count:
@@ -78,8 +97,9 @@ def main():
 
         try:
             if cmd == "quit" or cmd == "exit":
-                board.save_draft_log(DRAFT_LOG_PATH)
-                print(f"Draft log saved to {DRAFT_LOG_PATH}. Goodbye!")
+                draft_log_path.parent.mkdir(parents=True, exist_ok=True)
+                board.save_draft_log(draft_log_path)
+                print(f"Draft log saved to {draft_log_path}. Goodbye!")
                 break
 
             elif cmd == "pick":
@@ -150,8 +170,9 @@ def main():
                     print("  Nothing to undo.")
 
             elif cmd == "save":
-                board.save_draft_log(DRAFT_LOG_PATH)
-                print(f"  Saved to {DRAFT_LOG_PATH}")
+                draft_log_path.parent.mkdir(parents=True, exist_ok=True)
+                board.save_draft_log(draft_log_path)
+                print(f"  Saved to {draft_log_path}")
 
             elif cmd == "help":
                 print("Commands:")
@@ -171,6 +192,32 @@ def main():
 
         except ValueError as e:
             print(f"  Error: {e}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Fantasy Baseball Draft Assistant CLI")
+    parser.add_argument(
+        "--sample",
+        action="store_true",
+        help="Run with the invented sample league (leaves your own league untouched)",
+    )
+    parser.add_argument("--position", type=int, default=None, help="Draft position (1 to team count)")
+    args = parser.parse_args()
+
+    if args.sample:
+        run_cli(
+            config_path=SAMPLE_DIR / "league_config.json",
+            derived_config_path=SAMPLE_DIR / "derived_config.json",
+            players_path=SAMPLE_DIR / "ranked_players.json",
+            draft_log_path=SAMPLE_LOG_PATH,
+            draft_position=args.position,
+            banner=(
+                "INVENTED SAMPLE DRAFT (12 teams, 360 fictional players)\n"
+                "Your own league files in config/ and data/ are untouched."
+            ),
+        )
+    else:
+        run_cli(draft_position=args.position)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,229 @@
+"""Tests for Piece 1: sample draft demo, CSV import, setup isolation, and verification.
+
+Uses only the Python standard library (unittest) so tests run on Python 3.9+
+across macOS, Windows, and Linux without installing third-party packages.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _run(args: list[str], cwd: Path, stdin_text: str | None = None) -> subprocess.CompletedProcess:
+    env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
+    return subprocess.run(
+        [sys.executable] + args,
+        cwd=str(cwd),
+        input=stdin_text,
+        text=True,
+        capture_output=True,
+        env=env,
+        timeout=30,
+    )
+
+
+def _copy_repo_for_fresh_test(dst: Path) -> Path:
+    """Copy tracked-style source files into a temporary directory."""
+    target = dst / "repo"
+    shutil.copytree(
+        REPO_ROOT,
+        target,
+        ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc", ".claude"),
+    )
+    return target
+
+
+class TestDemoFromFreshCopy(unittest.TestCase):
+    """Intent: a fresh download opens a sample draft with one command without touching user league files."""
+
+    def test_demo_runs_and_leaves_own_league_untouched(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            fresh = _copy_repo_for_fresh_test(Path(tmp))
+            demo_script = fresh / "demo.py"
+            self.assertTrue(demo_script.exists(), "demo.py does not exist yet")
+
+            # Seed fake personal league files to prove demo does not overwrite them.
+            config_dir = fresh / "config"
+            data_dir = fresh / "data"
+            config_dir.mkdir(exist_ok=True)
+            data_dir.mkdir(exist_ok=True)
+            personal_league = {"team_count": 8, "league_name": "My Private League"}
+            personal_state = {"draft_position": 2, "current_round": 3, "picks": []}
+            (config_dir / "league_config.json").write_text(json.dumps(personal_league), encoding="utf-8")
+            (data_dir / "draft_state.json").write_text(json.dumps(personal_state), encoding="utf-8")
+
+            proc = _run(["demo.py"], cwd=fresh, stdin_text="board\nrec\nquit\n")
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+            self.assertIn("invented", (proc.stdout + proc.stderr).lower())
+            self.assertIn("Best available", proc.stdout)
+
+            # Personal league files must be untouched.
+            self.assertEqual(
+                json.loads((config_dir / "league_config.json").read_text(encoding="utf-8")),
+                personal_league,
+            )
+            self.assertEqual(
+                json.loads((data_dir / "draft_state.json").read_text(encoding="utf-8")),
+                personal_state,
+            )
+
+
+class TestCsvImport(unittest.TestCase):
+    """Intent: separate hitter/pitcher files merge, decimals work, bad rows name their line, blank form builds rankings."""
+
+    def test_pitchers_do_not_erase_hitters(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            hitters_csv = work / "hitters.csv"
+            pitchers_csv = work / "pitchers.csv"
+
+            hitters_csv.write_text(
+                "Name,Team,R,HR,RBI,SB,AVG,ERA\n"
+                "Arlo Abernethy,HBR,90,28,85,12,0.275,\n",
+                encoding="utf-8",
+            )
+            pitchers_csv.write_text(
+                "Name,Team,IP,GS,SO,ERA,WHIP,SV,W,HR,RBI\n"
+                "Bram Banning,PIN,185.2,31,210,3.15,1.08,0,14,,\n",
+                encoding="utf-8",
+            )
+
+            p1 = _run(["import_data.py", "--csv", str(hitters_csv)], cwd=work)
+            self.assertEqual(p1.returncode, 0, f"stdout={p1.stdout}\nstderr={p1.stderr}")
+
+            p2 = _run(["import_data.py", "--csv", str(pitchers_csv)], cwd=work)
+            self.assertEqual(p2.returncode, 0, f"stdout={p2.stdout}\nstderr={p2.stderr}")
+
+            out = json.loads((work / "data" / "raw" / "fangraphs_projections.json").read_text(encoding="utf-8"))
+            hitter_names = [h["name"] for h in out["hitters"]]
+            pitcher_names = [p["name"] for p in out["pitchers"]]
+            self.assertIn("Arlo Abernethy", hitter_names)
+            self.assertIn("Bram Banning", pitcher_names)
+
+    def test_decimals_import(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            csv_path = work / "decimals.csv"
+            csv_path.write_text(
+                "Name,Team,R,HR,RBI,SB,AVG,OBP,IP,GS,SO,ERA,WHIP,SV,HLD,W\n"
+                "Cedric Calloway,MES,98.7,31.4,92.2,14.5,0.281,0.362,0,0,0,0,0,0,0,0\n"
+                "Dario Drummond,RIV,0,0,0,0,0,0,182.5,30.2,199.4,3.22,1.11,0.5,0.2,13.6\n",
+                encoding="utf-8",
+            )
+
+            proc = _run(["import_data.py", "--csv", str(csv_path)], cwd=work)
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+
+            out = json.loads((work / "data" / "raw" / "fangraphs_projections.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(out["hitters"]), 1)
+            self.assertEqual(out["hitters"][0]["R"], 98.7)
+            self.assertEqual(len(out["pitchers"]), 1)
+            self.assertEqual(out["pitchers"][0]["IP"], 182.5)
+            self.assertEqual(out["pitchers"][0]["GS"], 30.2)
+
+    def test_bad_row_names_line_number(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            csv_path = work / "bad.csv"
+            csv_path.write_text(
+                "rank,name,team,positions,R,HR,RBI,SB,AVG,OBP,IP,GS,K,ERA,WHIP,SV,HLD,W\n"
+                "1,Arlo Abernethy,HBR,OF,85,24,78,10,0.270,0.340,,,,,,,,\n"
+                "2,Bram Banning,PIN,1B,notanumber,22,70,5,0.260,0.330,,,,,,,,\n",
+                encoding="utf-8",
+            )
+
+            proc = _run(["import_data.py", "--csv", str(csv_path)], cwd=work)
+            self.assertNotEqual(proc.returncode, 0, "Expected non-zero exit code on bad row")
+            combined = (proc.stdout + proc.stderr).lower()
+            self.assertIn("line 3", combined, f"Expected 'line 3' in output: {combined}")
+
+    def test_sample_spreadsheet_builds_ranked_players_in_one_command(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            sample_csv = work / "sample" / "players.csv"
+            self.assertTrue(sample_csv.exists(), "sample/players.csv does not exist yet")
+
+            # Use the sample league config so build_rankings has a config in config/.
+            (work / "config").mkdir(exist_ok=True)
+            shutil.copy2(work / "sample" / "league_config.json", work / "config" / "league_config.json")
+            shutil.copy2(work / "sample" / "derived_config.json", work / "config" / "derived_config.json")
+
+            proc = _run(["import_data.py", "--csv", str(sample_csv), "--build"], cwd=work)
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+
+            ranked_path = work / "data" / "ranked_players.json"
+            self.assertTrue(ranked_path.exists(), "Expected data/ranked_players.json to be created")
+            ranked = json.loads(ranked_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(ranked), 360)
+
+
+class TestSetupIsolation(unittest.TestCase):
+    """Intent: setup writes league settings only to gitignored files, never to shared CLAUDE.md."""
+
+    def test_setup_does_not_modify_claude_md(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            claude_md = work / "CLAUDE.md"
+            before = claude_md.read_text(encoding="utf-8")
+
+            # Run setup.py's generate function directly if present, or full interactive flow.
+            script = (
+                "import setup\n"
+                "cfg = {\n"
+                "  'team_count': 12,\n"
+                "  'roster_slots': {'C': 1, '1B': 1, 'OF': 3, 'SP': 2, 'RP': 2, 'BN': 3},\n"
+                "  'scoring_format': 'head-to-head-categories',\n"
+                "  'scoring_categories': {'batting': ['R','HR','RBI','SB','AVG'], 'pitching': ['W','K','ERA','WHIP','SV']},\n"
+                "  'draft_type': 'snake',\n"
+                "}\n"
+                "if hasattr(setup, 'generate_claude_md'):\n"
+                "    setup.generate_claude_md(cfg)\n"
+            )
+            proc = _run(["-c", script], cwd=work)
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+            after = claude_md.read_text(encoding="utf-8")
+            self.assertEqual(before, after, "setup.py modified tracked CLAUDE.md")
+
+
+class TestSampleFolderAndVerify(unittest.TestCase):
+    """Intent: sample folder holds 360 invented players (222 hitters, 138 pitchers), 12 teams, and verifies with 0 warnings."""
+
+    def test_sample_contents_and_verify_no_false_warnings(self) -> None:
+        sample_dir = REPO_ROOT / "sample"
+        self.assertTrue(sample_dir.is_dir(), "sample/ directory missing")
+
+        teams = json.loads((sample_dir / "teams.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(teams["teams"]), 12)
+
+        players = json.loads((sample_dir / "ranked_players.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(players), 360)
+        hitters = [p for p in players if any(pos not in ("SP", "RP", "P") for pos in p["positions"])]
+        pitchers = [p for p in players if any(pos in ("SP", "RP", "P") for pos in p["positions"])]
+        self.assertEqual(len(hitters), 222)
+        self.assertEqual(len(pitchers), 138)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            work = _copy_repo_for_fresh_test(Path(tmp))
+            (work / "config").mkdir(exist_ok=True)
+            (work / "data").mkdir(exist_ok=True)
+            shutil.copy2(work / "sample" / "league_config.json", work / "config" / "league_config.json")
+            shutil.copy2(work / "sample" / "derived_config.json", work / "config" / "derived_config.json")
+            shutil.copy2(work / "sample" / "ranked_players.json", work / "data" / "ranked_players.json")
+
+            proc = _run(["research/verify_rankings.py"], cwd=work)
+            self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
+            self.assertIn("RESULT: PASS (0 warnings)", proc.stdout)
+
+
+if __name__ == "__main__":
+    unittest.main()

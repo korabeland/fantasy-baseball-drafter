@@ -1,0 +1,54 @@
+{
+  "_notice": "INVENTED SAMPLE DATA. All teams are fictional.",
+  "seed": 2027,
+  "teams": [
+    {
+      "code": "HBR",
+      "name": "Harbor Gulls"
+    },
+    {
+      "code": "PIN",
+      "name": "Pinecrest Owls"
+    },
+    {
+      "code": "MES",
+      "name": "Mesa Coyotes"
+    },
+    {
+      "code": "RIV",
+      "name": "River City Otters"
+    },
+    {
+      "code": "CAP",
+      "name": "Capital Larks"
+    },
+    {
+      "code": "IRN",
+      "name": "Ironton Forge"
+    },
+    {
+      "code": "BAY",
+      "name": "Bayside Herons"
+    },
+    {
+      "code": "PRA",
+      "name": "Prairie Bison"
+    },
+    {
+      "code": "SUM",
+      "name": "Summit Rams"
+    },
+    {
+      "code": "DEL",
+      "name": "Delta Kingfishers"
+    },
+    {
+      "code": "LAN",
+      "name": "Lantern Foxes"
+    },
+    {
+      "code": "NOR",
+      "name": "Norland Moose"
+    }
+  ]
+}
