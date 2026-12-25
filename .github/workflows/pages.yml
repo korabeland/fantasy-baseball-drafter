@@ -1,0 +1,47 @@
+name: Online sample
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and play a whole draft
+    # This image comes with Chrome and a matching chromedriver.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Build the page
+        run: python web/online/build.py
+      - name: Play a whole draft on it
+        run: python -m unittest discover -s tests -p online_draft.py -v
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/online
+
+  publish:
+    name: Publish
+    needs: build
+    # A fork gets no failed runs from this: the page is published only where Pages is turned on.
+    if: >-
+      github.event_name != 'pull_request'
+      && github.ref_name == github.event.repository.default_branch
+      && github.event.repository.has_pages
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.published.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - id: published
+        uses: actions/deploy-pages@v5
