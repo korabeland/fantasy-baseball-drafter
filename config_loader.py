@@ -4,10 +4,6 @@ import json
 from pathlib import Path
 
 
-# Positions that count as pitcher slots
-PITCHER_POSITIONS = {"SP", "RP", "P"}
-
-
 class LeagueConfig:
     """Loads and validates league configuration."""
 
@@ -38,10 +34,6 @@ class LeagueConfig:
         return self._data["roster_slots"]
 
     @property
-    def scoring_format(self) -> str:
-        return self._data["scoring_format"]
-
-    @property
     def scoring_categories(self) -> dict[str, list[str]]:
         return self._data["scoring_categories"]
 
@@ -62,32 +54,12 @@ class LeagueConfig:
         return self._data.get("league_name", "")
 
     @property
-    def my_team_name(self) -> str:
-        return self._data.get("my_team_name", "My Team")
-
-    @property
     def total_roster_size(self) -> int:
         return sum(self.roster_slots.values())
 
     @property
     def total_draft_rounds(self) -> int:
         return self.total_roster_size
-
-    @property
-    def min_innings_per_week(self) -> int | None:
-        return self._data.get("min_innings_per_week")
-
-    def pick_order(self, round_number: int) -> int:
-        """Calculate my pick position in a given round (snake draft aware)."""
-        if self.draft_position is None:
-            raise ValueError("Draft position not set")
-
-        if self._runs_backwards(round_number):
-            pick_in_round = self.team_count - self.draft_position + 1
-        else:
-            pick_in_round = self.draft_position
-
-        return (round_number - 1) * self.team_count + pick_in_round
 
     def _runs_backwards(self, round_number: int) -> bool:
         return self.draft_type in ("snake", "live-standard") and round_number % 2 == 0
@@ -102,13 +74,6 @@ class LeagueConfig:
         if self._runs_backwards(self.round_of(pick_number)):
             place = self.team_count - place + 1
         return place
-
-    def picks_until_mine(self, current_pick: int, round_number: int) -> int:
-        """How many picks until my next pick."""
-        my_pick = self.pick_order(round_number)
-        if current_pick >= my_pick:
-            my_pick = self.pick_order(round_number + 1)
-        return my_pick - current_pick
 
 
 class DerivedConfig:
@@ -164,10 +129,6 @@ class DerivedConfig:
         return self._data["above_avg_thresholds"]
 
     @property
-    def flex_eligibility(self) -> dict[str, list[str]]:
-        return self._data["flex_eligibility"]
-
-    @property
     def flex_eligibility_sets(self) -> dict[str, set[str]]:
         return {k: set(v) for k, v in self._data["flex_eligibility"].items()}
 
@@ -178,10 +139,6 @@ class DerivedConfig:
     @property
     def category_tag_thresholds(self) -> dict[str, float]:
         return self._data["category_tag_thresholds"]
-
-    @property
-    def target_counts(self) -> dict[str, int]:
-        return self._data.get("target_counts", {})
 
     @property
     def scarcity_deadlines(self) -> dict[str, int]:

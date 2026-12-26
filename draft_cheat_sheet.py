@@ -14,7 +14,6 @@ from models.draft import Draft, LeagueFiles, SavedDraftError
 
 # Position groups for eligibility checking
 HITTER_POSITIONS = {"C", "1B", "2B", "3B", "SS", "LF", "CF", "RF", "OF"}
-PITCHER_POSITIONS = {"SP", "RP"}
 
 
 def players_with_room(draft: Draft | None = None):
@@ -81,8 +80,6 @@ def build_round_strategy(draft_pos, team_count, total_rounds, scarcity_deadlines
     # Determine if league uses SV+H (setup men matter) or SV (just closers)
     pitching_cats = scoring_cats.get("pitching", [])
     has_svh = "SV+H" in pitching_cats
-    has_qs = "QS" in pitching_cats
-    closer_label = "setup" if has_svh else "closer"
 
     # Sort positions by deadline urgency
     urgent_positions = sorted(

@@ -299,7 +299,6 @@ def derive_config(league_config: dict) -> dict:
 
     internal_batting = [to_internal(c) for c in batting_cats]
     internal_pitching = [to_internal(c) for c in pitching_cats]
-    internal_all = internal_batting + internal_pitching
 
     # Stat classifications
     counting_stats = []
@@ -389,26 +388,6 @@ def derive_config(league_config: dict) -> dict:
                       # Tier 9: everything after
     ]
 
-    # Target counts: how many of each position to draft
-    target_counts = {}
-    for pos, count in roster_slots.items():
-        if pos in ("BN", "IL"):
-            continue
-        if pos == "UTIL":
-            continue
-        if pos == "P":
-            # P slots can be SP or RP; don't set specific targets
-            continue
-        target_counts[pos] = count
-    # SP typically gets bench streaming slots
-    sp_count = roster_slots.get("SP", 0) + roster_slots.get("P", 0)
-    if sp_count > 0:
-        target_counts["SP"] = sp_count + min(roster_slots.get("BN", 0), 2)
-    # RP gets P flex slots
-    rp_count = roster_slots.get("RP", 0) + roster_slots.get("P", 0)
-    if rp_count > 0:
-        target_counts["RP"] = min(rp_count, 4)
-
     # Scarcity deadlines: generic defaults based on position depth
     scarcity_deadlines = {}
     shallow_positions = {"C", "2B", "3B"}
@@ -440,7 +419,6 @@ def derive_config(league_config: dict) -> dict:
         "flex_eligibility": flex_elig,
         "tier_boundaries": tier_boundaries,
         "category_tag_thresholds": cat_tag_thresholds,
-        "target_counts": target_counts,
         "scarcity_deadlines": scarcity_deadlines,
     }
 
