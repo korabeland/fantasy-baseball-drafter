@@ -1,5 +1,4 @@
 from models.roster import Roster
-from models.player import Player
 from config_loader import DerivedConfig
 
 

@@ -157,7 +157,6 @@ def compute_category_tags(player, thresholds: dict, scoring_cats: dict) -> list[
         # Multi-cat contributor
         above_avg = 0
         for cat in batting_cats:
-            threshold_key = f"above_avg_{cat}"
             # Use base thresholds for multi-cat check
             base = {"R": 80, "HR": 22, "RBI": 75, "SB": 12, "AVG": 0.265, "OBP": 0.340}
             thresh = base.get(cat, 0)
@@ -221,7 +220,6 @@ def apply_strategic_adjustments(players: list, tier_boundaries: list[int],
     cliffs = adjustments.get("positional_cliffs", {})
     boost_config = adjustments.get("boost_config", {})
 
-    name_map = {p.name: p for p in players}
     adjusted_up = 0
     adjusted_down = 0
 
@@ -380,7 +378,6 @@ def build_rankings():
         projections = load_json(PROJECTIONS_PATH)
         fg_hitters = {h["name"]: h for h in projections.get("hitters", [])}
         fg_pitchers = {p["name"]: p for p in projections.get("pitchers", [])}
-        fg_all_names = list(fg_hitters.keys()) + list(fg_pitchers.keys())
         print(f"  Projections: {len(fg_hitters)} hitters, {len(fg_pitchers)} pitchers")
     except FileNotFoundError:
         fg_hitters = {}
