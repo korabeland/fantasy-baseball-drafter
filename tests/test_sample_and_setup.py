@@ -272,17 +272,16 @@ class TestCsvImport(unittest.TestCase):
 
 
 class TestSetupIsolation(unittest.TestCase):
-    """Intent: setup writes league settings only to gitignored files, never to shared CLAUDE.md."""
+    """Intent: setup writes league settings only to gitignored config files, never to the tracked AGENTS.md."""
 
-    def test_setup_does_not_modify_claude_md(self) -> None:
+    def test_setup_does_not_modify_agents_md(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             work = _copy_repo_for_fresh_test(Path(tmp))
-            claude_md = work / "CLAUDE.md"
-            before = claude_md.read_text(encoding="utf-8")
+            agents_md = work / "AGENTS.md"
+            before = agents_md.read_text(encoding="utf-8")
 
-            # Run setup.py's generate function directly if present, or full interactive flow.
             script = (
-                "import setup\n"
+                "import pathlib, setup\n"
                 "cfg = {\n"
                 "  'team_count': 12,\n"
                 "  'roster_slots': {'C': 1, '1B': 1, 'OF': 3, 'SP': 2, 'RP': 2, 'BN': 3},\n"
@@ -290,13 +289,14 @@ class TestSetupIsolation(unittest.TestCase):
                 "  'scoring_categories': {'batting': ['R','HR','RBI','SB','AVG'], 'pitching': ['W','K','ERA','WHIP','SV']},\n"
                 "  'draft_type': 'snake',\n"
                 "}\n"
-                "if hasattr(setup, 'generate_claude_md'):\n"
-                "    setup.generate_claude_md(cfg)\n"
+                "setup.save_config(cfg, pathlib.Path('config/league_config.json'))\n"
+                "setup.save_config(setup.derive_config(cfg), pathlib.Path('config/derived_config.json'))\n"
             )
             proc = _run(["-c", script], cwd=work)
             self.assertEqual(proc.returncode, 0, f"stdout={proc.stdout}\nstderr={proc.stderr}")
-            after = claude_md.read_text(encoding="utf-8")
-            self.assertEqual(before, after, "setup.py modified tracked CLAUDE.md")
+            self.assertTrue((work / "config" / "derived_config.json").exists())
+            after = agents_md.read_text(encoding="utf-8")
+            self.assertEqual(before, after, "setup.py modified tracked AGENTS.md")
 
 
 class TestSampleFolderAndVerify(unittest.TestCase):
