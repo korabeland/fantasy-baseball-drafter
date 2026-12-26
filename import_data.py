@@ -189,18 +189,6 @@ def parse_projections_csv(filepath: Path) -> tuple[dict, list[dict]]:
     return projections, rankings
 
 
-def parse_fangraphs_csv(filepath: Path) -> dict:
-    """Backward-compatible wrapper returning the projections dict."""
-    projections, _ = parse_projections_csv(filepath)
-    return projections
-
-
-def parse_generic_csv(filepath: Path) -> dict:
-    """Backward-compatible wrapper returning the projections dict."""
-    projections, _ = parse_projections_csv(filepath)
-    return projections
-
-
 def parse_rankings_json(filepath: Path) -> list[dict]:
     """Load rankings from JSON (expected format: list of {name, team, positions, overall_rank})."""
     with open(filepath, "r", encoding="utf-8") as f:
